@@ -1,24 +1,25 @@
-# US Market Morning Brief -- 27 Nov 2026, 16:52 SGT
+# US Market Morning Brief -- 30 Nov 2026, 16:47 SGT
 
 ## Markets
-- [Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say](https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html) — CNBC Top News
-- [The great aluminum squeeze: London supply crunch deepens as warehouse stocks slide](https://www.cnbc.com/2026/11/26/lme-aluminum-squeeze-supply.html) — CNBC Top News
-- [Small Cap Stocks: Top performing US stocks with market capitalization under $1B](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvbUp4ajEyU0FsTW91WG1HVWxabTZmTURsdnFKMWI2b2otOHdSN1ZEdHJxNUJ6Q05lTWNnNEYwaGVrNTJ4WDdiRjNueDN2dlBCTkNybWR2dTBodlRQYTZGTU0zSmhlMDE1LXc?oc=5) — Yahoo Finance
+- [Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing](https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html) — CNBC Top News
+- [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html) — CNBC Top News
+- ['Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year](https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html) — CNBC Top News
+- [Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election](https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [Trump demands probe into ‘record setting error’ after third-quarter GDP data gets massive revision higher](https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html) — CNBC Top News
-- [Hawkish Fed poised to raise rates despite stock market turmoil](https://news.google.com/rss/articles/CBMihAFBVV95cUxNREd0RUx1TTJiVHRreUdrdTRYNk5HdVNmMFp4SURfa3c2S1NmalFseWJ5VnZqWkxJZ1gzR1FtZkNjZnJWRzRrU05hNUJCYVhOdGk2RzJRU1NiTVRnYXd4bThxWlhZSmpsMzlGMXZGc0lPaFo3R0FydU5fYkc0Y1c1U0pzSUY?oc=5) — Financial Times
+- [U.S. Treasury Yields Rise as Risk Sentiment Improves, Oil Gains](https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5) — WSJ
+- [BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWxMclFtTm9lc3R4RDZsVGs5SXNVQ2VLaFhvZk40Y2tWYUl0VnR5ZDEwN3prcG5FTEJJQm1WZGdIa0wyLXdpSEhwNTdnN3AtZmtpMjhzTnBzbC1SdmZkZkd1Zm1ISnRfbXZhNF9KUXhESkpQeDdYY0ZUYlh0V091ZlRwa3lMdnQ3d3pNaDM4ZW5CbzZzckRMS1VPU1FEVjNVTnJzSTlTQ2l0R0YwYkIyTjRobnhnZw?oc=5) — Bloomberg.com
+- [Steady US Job Growth Set to Keep the Fed’s Focus on Inflation](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5) — Bloomberg.com
+- [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html) — CNBC Economy
 
 ## Stocks & earnings
-- [SpaceX shares jump on alternative trading platform after Musk says he will expand on Trump Account share donations](https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html) — CNBC Top News
-- [Janus International Group (JBI) Stock Fair Value Falls After Analysts Cut Revenue Views](https://news.google.com/rss/articles/CBMiogFBVV95cUxQVURzUHBPUWpjd2dvSXVyVlgtb0lpSDdnU0RTUDZsMm9yY3NCQ2E3WTNxak9sdDBncnp3N3hNWmttY211M1dvWmlPTEJrVzNpdmlsdms2dGdEdEYzUldFSzFIVmJkckZCbURmVjNwdmp5dWF0aEMtazNuUXdBR0FpQUhPaDRoZmxiQmtmTURMaG5raU1UdjlpbllhRWdZbTdQRVE?oc=5) — Yahoo Finance
-- [Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs](https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html) — CNBC Finance
-- [FreightCar America: 3 Key Takeaways for Long-Term Investors](https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVBDNUdHa1dTalR3YlQ2bUhPNzJYc3B5MTg5bVFBNS1hOUVxLXhtb1VsdFF0bE1Sci12cHpmV25CMkphRHFLak8yS0VUblZIOW5NTGZraE9TVTJabk44WmlhbHZjMExVN2FkcHRFc1E0cllKM1loY1AzU3plcFRFN2NfOWtybEFjLXQwanZxOVBYZ1FaUVhnbU1QUEFlaDR4?oc=5) — Yahoo Finance
+- [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html) — CNBC Top News
+- [SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBGNy1JT1VxU09pQ1NVR1JsNHBDcElLTFRKa3lfbEw2Ml95bXM4a0p2NFo3ZHVNSDhTOURzRmZWVzM2QUUyNnhGcjY5ajdfWllVR2FOZTgwVXp3UU10SkdmMmhYNWpKdkZOUzBKQXluYm9ESDNacktSaXhOOEhUcVk2VUt3LUd0STB2ckY5S3hfVld0dzVKQW9nY2U2a24yUFdWZzJGdw?oc=5) — Business Insider
 
 ## Geopolitics
-- [Oil Prices Rise Ahead of OPEC+ Meeting as Middle East Supply Risks Persist](https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5) — WSJ
-- [Two Years After Trump’s Tariff Declaration, Canada Tries to Move On](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWdwNl9jTnFFSS10Z3BXNVZOWjR6N3ItM3d4MHhIcXZ1TGtyQS03UUV4a0FuYVdMd3FaZ0VVQ09QUTl6d3RDU1RJQW1fcVM3aGZMWURHanZmN3BQanNhT1FVa3Fwb0pUYmtmb3poMm5ZZ0gwelVieGVOQUozVHlXYlkxV1Q4azV5MlNfbEw1T1lSbnFyNndwNjlWUDVBWGFjZkZiUVJLY1dRcU9PU1QwQUZ4V2lnZ3IwNTNGcXMwQldueE5fVWc?oc=5) — Bloomberg.com
-- [Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’](https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html) — CNBC Top News
-- [OPEC+ likely to roll over oil output targets for Q1 as capacity disputes persist, sources say](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWNNN09tM1phcUhhRlFRRTlHaW0yYU5fQUxJUVFEZjl5cEdhaHRnOGNwRkl6QUZTWEhNeU16Vnk5bHhNQ3JSd0FXNDlHZkdDVTV4ZkVsbUpQUFV4VWdobEhfdlpHOUt4SEJadFRpNHlYZTZRZFdBaEZKYnUyTHJ0eHlyWjE1a1FjenhuYWtoZHJJSHVPYVhjSlprNF81NkNiMlpQNUpBcy1kcHd3eEFaRjZHczhHV3RIWlJRaHZOQlBXUQ?oc=5) — Reuters
+- [OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5) — WSJ
+- [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html) — CNBC Top News
+- [OPEC+ fails to make progress on key 2027 decisions as rifts emerge](https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNmo4b09tR1BBYlZOdndId29BSkxSd1BVcUxjeGxKRl9tbXFBVE94WXp1QjBKSEZib1JGUndiUnZTMVN4Rk41d3J2TURETHkwQTUxMUxzSjNiSmdNN1RMVmVDSTlQZ2txLTNuN3d30gFzQVVfeXFMUHpzWTAyYWxNZXVqeWI0cDhuUDR2RVRPRjUzSU5GNU55WEtSOGt2RFNOMGdwaFNWVjlzU3ZJanZTbFIya21UTzlQdzFqdUNNb2tEU3VGSnpNa2hDOGJrdG5IdmNYZWZCR041NlZRdnpUelpuWQ?oc=5) — CNBC
+- [Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDZYT0pHNjdlY0NzYUdoWjd5TFdfOWs2MVRWTE9VUTRydW5yTHFSSWltN2xVZERXUGVlY0x3cGJfTEtnTlNMWmxrcE1rSFQ5c1FlaVp4SW5zYXFicWZKeWxtQ0o1WEJ5S0hhYnBwRlFfRm1fRlVPamNiUENjX3YwTGYzUl9iMUxXd2NYY2c0NzhOQQ?oc=5) — Yahoo Finance
 
-_Sources: Google News + CNBC + Fed feeds (13 headlines, 20h window)._
+_Sources: Google News + CNBC + Fed feeds (14 headlines, 72h window)._
