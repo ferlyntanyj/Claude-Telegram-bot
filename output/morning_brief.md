@@ -1,25 +1,27 @@
-# US Market Morning Brief -- 30 Nov 2026, 16:47 SGT
+# US Market Morning Brief -- 2 Dec 2026, 00:21 SGT
 
 ## Markets
-- [Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing](https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html) — CNBC Top News
-- [Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets](https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html) — CNBC Top News
-- ['Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year](https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html) — CNBC Top News
-- [Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election](https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html) — CNBC Top News
+- [Wall St kicks off December on upbeat note as AI stocks continue to recover](https://news.google.com/rss/articles/CBMilgFBVV95cUxON1NSa1RqZS13R240YVRnWWlXQzVtdDVnVmh0dU5IZ3hfWnpNdk1WdThCU0Y5U0JaY3JxS0xLdl9ZX09oY0tqY0dhb0oxNURPd3B5S2N2c3F0bHg4dWVIZTFUZ29ZRVhQb3I2cXVfMXhSTHNPbWFSZXpqRjRuRXNHWm9TaFZiUnh2UjliS3NKSFVlRW04Umc?oc=5) — Reuters
+- [Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy](https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html) — CNBC Top News
+- [Prada rebrands as 1913 Group after Versace acquisition](https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html) — CNBC Top News
+- [Nvidia develops GPU system for space that will launch next year with SpaceX](https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [U.S. Treasury Yields Rise as Risk Sentiment Improves, Oil Gains](https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5) — WSJ
-- [BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWxMclFtTm9lc3R4RDZsVGs5SXNVQ2VLaFhvZk40Y2tWYUl0VnR5ZDEwN3prcG5FTEJJQm1WZGdIa0wyLXdpSEhwNTdnN3AtZmtpMjhzTnBzbC1SdmZkZkd1Zm1ISnRfbXZhNF9KUXhESkpQeDdYY0ZUYlh0V091ZlRwa3lMdnQ3d3pNaDM4ZW5CbzZzckRMS1VPU1FEVjNVTnJzSTlTQ2l0R0YwYkIyTjRobnhnZw?oc=5) — Bloomberg.com
-- [Steady US Job Growth Set to Keep the Fed’s Focus on Inflation](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5) — Bloomberg.com
-- [Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations](https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html) — CNBC Economy
+- [Black Friday and Cyber Monday spending stays strong despite inflation](https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html) — CNBC Top News
+- [S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions](https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html) — CNBC Top News
+- [Euro zone inflation eases from three-year high — but rate hike still looms](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html) — CNBC Economy
+- [S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally](https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzVsdWZKY0FhSDR0R0l4WVBqcVAtNHVLY21FckxKRWhqT0FxMDV0TkRTNE9JZ3FmUFdIdFRoc2c4dDJsS3l0a2trQUdBWGdON2I1VFJIOHV3Z0ZnODdXNmJabWZibkFhN093UDBwY1FtZS1pWmU2ZGcwaklVbGN6ejRLS2RDcW83SktjWWxn?oc=5) — Yahoo Finance
 
 ## Stocks & earnings
-- [Africa’s richest man is taking his mega-refinery public in a blockbuster IPO](https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html) — CNBC Top News
-- [SocGen says stocks won’t see a sustained rally until March, and shares 2 smart trades to make in the meantime](https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBGNy1JT1VxU09pQ1NVR1JsNHBDcElLTFRKa3lfbEw2Ml95bXM4a0p2NFo3ZHVNSDhTOURzRmZWVzM2QUUyNnhGcjY5ajdfWllVR2FOZTgwVXp3UU10SkdmMmhYNWpKdkZOUzBKQXluYm9ESDNacktSaXhOOEhUcVk2VUt3LUd0STB2ckY5S3hfVld0dzVKQW9nY2U2a24yUFdWZzJGdw?oc=5) — Business Insider
+- [Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains](https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html) — CNBC Top News
+- [Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder](https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html) — CNBC Top News
+- [Stock Market Today: S&P 500 Looks to Put Worst November Since 2008 Behind It as Nvidia Surges](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG9mZmtVeTVSN1VQNHB4LWxFS3IxODR1YTFJSGlsSV9Sa2NJaEpmWGxaM3lXbmhGTlNKWG5KSmRSaUdtTDZmaGZPdWhxT0EzTl9LY2ZxdDNUNnlGRHZRZERiQ1ZwVjg3UG04dDlQRzJta09hRkpuaHRQRjBicTRJY0RlVHFEbng4R05jSFFMTWRjWFU?oc=5) — Yahoo Finance
+- [Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWHdtdmgtdnZtSnB1U1kwN3FVM1dWR29XZElOQjF0YzZvRzlodXVFbXdJZWItcGg0SFVqLU5FM3hELWFhRGdSc3BiMlZTZkFxV1kyMnNTcXhDb1RrUWNTcjNIbkt4MVItWXlHZFJjeTBTSjEzRmFTZHZNTjBJenU1eXFWM2FzVmFpT1JVR2hZTGxBT2V4c214QjZXemhfLXZw?oc=5) — Yahoo Finance
 
 ## Geopolitics
-- [OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYS04NnhqaEJacTVIVlA4Y21VRElPTm0xcDJUajZiaFNqTl9QQ3NhblpTMThRN3BnUW5FdXdZNjJpS2dTWjU2RnZRZV9LMVp1ZW16cVVyRzhqZGw2WXBRTTFUX0t5dWJWVU1na0FGTUptN3ZONGtEamhTcEpIdDdNdlE5bHUzWE1mS0pWQVh4Uk9jbVNsb3VYNEFqT1U1OE1aLVV4em5NVzg?oc=5) — WSJ
-- [Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html) — CNBC Top News
-- [OPEC+ fails to make progress on key 2027 decisions as rifts emerge](https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNmo4b09tR1BBYlZOdndId29BSkxSd1BVcUxjeGxKRl9tbXFBVE94WXp1QjBKSEZib1JGUndiUnZTMVN4Rk41d3J2TURETHkwQTUxMUxzSjNiSmdNN1RMVmVDSTlQZ2txLTNuN3d30gFzQVVfeXFMUHpzWTAyYWxNZXVqeWI0cDhuUDR2RVRPRjUzSU5GNU55WEtSOGt2RFNOMGdwaFNWVjlzU3ZJanZTbFIya21UTzlQdzFqdUNNb2tEU3VGSnpNa2hDOGJrdG5IdmNYZWZCR041NlZRdnpUelpuWQ?oc=5) — CNBC
-- [Oil Prices Climb Overnight: OPEC Delays 2027 Output Goals Amid Iran War Uncertainty](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDZYT0pHNjdlY0NzYUdoWjd5TFdfOWs2MVRWTE9VUTRydW5yTHFSSWltN2xVZERXUGVlY0x3cGJfTEtnTlNMWmxrcE1rSFQ5c1FlaVp4SW5zYXFicWZKeWxtQ0o1WEJ5S0hhYnBwRlFfRm1fRlVPamNiUENjX3YwTGYzUl9iMUxXd2NYY2c0NzhOQQ?oc=5) — Yahoo Finance
+- [Oil Rises After Steep November Decline, With Focus on Supply and OPEC](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5) — WSJ
+- [Democrats Weigh Trump Tariff Clawback But Signal Some Will Stay](https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnpoT09wbnlVdmh3LVdkR3p1WTUySlNSM2FvanNrZDRVQ3JKMzk5Z08wS052Ujd2eUZsVEZrQW5vNGVMbHdPNk5qMnhRV0U0SnFOS010OXZneVlMZEFIVWVaRnRkWXBMTWp0NEdfRzg5aE5zaTNnMXZLWGk4a1RQZzdCeXNOdHhWTXdzcWtXOWhnTlVKRkx4aVJ3dG1xZnhZdEhiSnFJVUVWSjI2clk1amxEbFk?oc=5) — Bloomberg.com
+- [US Warns of Growing Risks for American Firms in China](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5) — Bloomberg.com
+- [Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5) — WSJ
 
-_Sources: Google News + CNBC + Fed feeds (14 headlines, 72h window)._
+_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
