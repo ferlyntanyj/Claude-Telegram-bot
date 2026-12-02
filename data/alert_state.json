@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-02T14:45:40.683504+00:00",
+  "last_run_utc": "2026-12-02T15:00:56.831853+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2133,7 +2133,7 @@
       "last_attempt_utc": "2026-11-03T20:04:21.520204+00:00"
     },
     "single:MRNA": {
-      "last_attempt_utc": "2026-11-30T20:32:07.603742+00:00"
+      "last_attempt_utc": "2026-12-02T15:02:35.982634+00:00"
     },
     "single:FIX": {
       "last_attempt_utc": "2026-12-01T20:47:20.614705+00:00"
@@ -2142,7 +2142,7 @@
       "last_attempt_utc": "2026-12-01T19:03:31.314603+00:00"
     },
     "single:ILMN": {
-      "last_attempt_utc": "2026-11-23T20:41:40.076072+00:00"
+      "last_attempt_utc": "2026-12-02T15:02:47.972718+00:00"
     },
     "single:FOXA": {
       "last_attempt_utc": "2026-11-03T20:04:00.479169+00:00"
