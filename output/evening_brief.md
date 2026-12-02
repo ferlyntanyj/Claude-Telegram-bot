@@ -1,20 +1,20 @@
-# Asia Market Evening Brief -- 1 Dec 2026, 07:24 SGT
+# Asia Market Evening Brief -- 2 Dec 2026, 15:59 SGT
 
 ## Macro & policy
-- [India beats GDP estimates again with 7.9% growth](https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth) — Nikkei Asia
-- [Japan's China imports to top $188bn in 2026, led by electronics and autos](https://asia.nikkei.com/economy/trade/japan-s-china-imports-to-top-188bn-in-2026-led-by-electronics-and-autos) — Nikkei Asia
-- [Japan's EV subsidy program runs dry, leaving dealers and drivers in lurch](https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-s-ev-subsidy-program-runs-dry-leaving-dealers-and-drivers-in-lurch) — Nikkei Asia
-- [Why South Korea Isn’t Afraid of an AI Reckoning](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllRQ0hSMTRaQVpWYXpSZEN0amtPUzd6YkJHTzZNdWFEbzRZMnFfT3lRTDByRi1lZVZOU0tlMy1jWEJRTnpOTmtzU3ZMTWluUk9mdGVESEJ4LUtiZE1vczcxTkZEOUVHU3VpREJ5NDI5MU5TVmhlTUFrRVFDMzFCU2c4OEJ0bmVjLUtiS1JmSktaMnYtQlpab3NVY3Q4eVRVSUdpZUZVQlFRSlpmRVhfcElDUmo?oc=5) — Bloomberg.com
-- [India’s GDP growth beats forecasts as consumers keep spending](https://www.straitstimes.com/business/economy/indias-gdp-growth-beats-forecasts-as-consumers-keep-spending) — The Straits Times
+- [JGB Yields Rise Across Curve as Chip Stocks Jump](https://news.google.com/rss/articles/CBMijgFBVV95cUxONlR0ZldnSGhSUGlpN2hhQy1nUnZ2aXFfTFVGS01KRmVVSXhsdm9Ec2tKLTh2S1JRYzVldkVpTnBNUGgwSThyWXk2N3hUdnNoY1JGWndpaDVMaU1iNFNBMjU2Q2pONVI4aW5zTUpYTU5DMXlOaGNtbnpqdllhMUMzNzNRMm5WVWlYRDZUUHlB?oc=5) — WSJ
+- [Indonesia’s rupiah hits record low as energy costs spike](https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike) — The Straits Times
+- [South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5) — Bloomberg.com
+- [South Korea’s Inflation Eases in November](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5) — WSJ
+- [South Korea November inflation softens to 7-month low](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5) — Reuters
 
 ## Markets
-- [Malaysia courts bigger IPOs in push for 45% rise in stock market value](https://asia.nikkei.com/business/markets/ipo/malaysia-courts-bigger-ipos-in-push-for-45-rise-in-stock-market-value) — Nikkei Asia
+- [Buffett’s big bet on Japan trading companies helped launch world-beating Nikkei rally](https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally) — The Straits Times
 
 ## Geopolitics
-- [US issues advisory saying China is riskier for business](https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5) — Reuters
-- [US Warns on Rising Risks as China Rules Target Supply Chains](https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5) — Bloomberg.com
+- [North Korea leader Kim praises Xi for China's rising global clout](https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout) — Nikkei Asia
+- [Taiwan and India kick-start direct flights after more than 6-year hiatus](https://asia.nikkei.com/business/travel-leisure/taiwan-and-india-kick-start-direct-flights-after-more-than-6-year-hiatus) — Nikkei Asia
+- [North Korea's Kim Jong Un arrives in Beijing on state visit](https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit) — Nikkei Asia
 - [ASEAN's Myanmar opening collides with ICJ genocide ruling](https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling) — Nikkei Asia
-- [China to impose export controls on certain robots](https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots) — Nikkei Asia
-- [Papua New Guinea traded Taiwan for China's support on Bougainville: Marape](https://asia.nikkei.com/politics/international-relations/papua-new-guinea-traded-taiwan-for-china-s-support-on-bougainville-marape) — Nikkei Asia
+- [Xi’s Robot Curbs Show Trump That China Has More Cards to Play](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT3ZOdEg1aDJ6WmNCQWhkZnpuM1p1b0ZkbmVrMGlKanZIdUJSZVRudnA2c1M3U05aZjRZSjc0X3lkWm81clQ3dEJfVjBWeGIzZjR5ZkNJTkE2NW5hZjI1dmdFdDl4TTJHcE5yT3JCSldveVg1MHdLX3ZrNmtGVldTNDNPLUpWaS1iNnlCMGpzY0pUWERGOXduYzNFeVY2QWRVZ3oxTjJR?oc=5) — Bloomberg.com
 
 _Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (11 headlines, 14h window)._
