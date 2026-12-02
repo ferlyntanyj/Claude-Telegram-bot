@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-02T12:00:57.870863+00:00",
+  "last_run_utc": "2026-12-02T12:15:38.015062+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4234,6 +4234,9 @@
     },
     "single:BTRW.L": {
       "last_attempt_utc": "2026-12-02T08:16:53.398155+00:00"
+    },
+    "premarket:EG": {
+      "last_attempt_utc": "2026-12-02T12:17:32.013719+00:00"
     }
   }
 }
