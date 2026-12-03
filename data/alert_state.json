@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-03T15:01:05.065248+00:00",
+  "last_run_utc": "2026-12-03T15:15:38.734524+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2103,7 +2103,7 @@
       "last_attempt_utc": "2026-11-19T19:17:44.108235+00:00"
     },
     "single:LDOS": {
-      "last_attempt_utc": "2026-11-03T20:17:52.038541+00:00"
+      "last_attempt_utc": "2026-12-03T15:17:13.792426+00:00"
     },
     "single:BALL": {
       "last_attempt_utc": "2026-11-04T20:40:57.276987+00:00"
