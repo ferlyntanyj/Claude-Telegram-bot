@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-03T09:15:36.524505+00:00",
+  "last_run_utc": "2026-12-03T09:30:49.380994+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3831,7 +3831,7 @@
       "last_attempt_utc": "2026-12-03T09:04:20.235515+00:00"
     },
     "premarket:HOOD": {
-      "last_attempt_utc": "2026-12-01T13:47:44.001145+00:00"
+      "last_attempt_utc": "2026-12-03T09:33:21.778574+00:00"
     },
     "single:TSN": {
       "last_attempt_utc": "2026-11-16T19:17:52.782189+00:00"
@@ -4258,6 +4258,9 @@
     },
     "premarket:CRM": {
       "last_attempt_utc": "2026-12-03T09:04:09.150861+00:00"
+    },
+    "premarket:FTNT": {
+      "last_attempt_utc": "2026-12-03T09:33:10.125201+00:00"
     }
   }
 }
