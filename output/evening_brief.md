@@ -1,20 +1,21 @@
-# Asia Market Evening Brief -- 2 Dec 2026, 15:59 SGT
+# Asia Market Evening Brief -- 3 Dec 2026, 20:37 SGT
 
 ## Macro & policy
-- [JGB Yields Rise Across Curve as Chip Stocks Jump](https://news.google.com/rss/articles/CBMijgFBVV95cUxONlR0ZldnSGhSUGlpN2hhQy1nUnZ2aXFfTFVGS01KRmVVSXhsdm9Ec2tKLTh2S1JRYzVldkVpTnBNUGgwSThyWXk2N3hUdnNoY1JGWndpaDVMaU1iNFNBMjU2Q2pONVI4aW5zTUpYTU5DMXlOaGNtbnpqdllhMUMzNzNRMm5WVWlYRDZUUHlB?oc=5) — WSJ
-- [Indonesia’s rupiah hits record low as energy costs spike](https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike) — The Straits Times
-- [South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZISzBQckVjNVV5UnVLQmhBMUpZb3ZuQlJnal82dklJbDhWcGZIMzFHN3ZGRUMyb3Z4Z2hSR2tBREZEZUFFekR0ZE9FQ29yVDRwYzg3MVlmOUgwY2c2REI1eWRpalYzNHZxMWI3ODhuUjFPdUVob1NUQUhDbHVacFN3SURMQjJic3pPVmViTHpYM0s5cGZheGppdlg4ZmtxOVRiT0J6NWExM2U1ODlRTHVqV3podw?oc=5) — Bloomberg.com
-- [South Korea’s Inflation Eases in November](https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5) — WSJ
-- [South Korea November inflation softens to 7-month low](https://news.google.com/rss/articles/CBMipAFBVV95cUxNa21FN01QMmNtQ0MwMjA2dWN2NUx4V3F6Zk5aeUVXeG9nbWVXN1dIVUsxemtaWHpqZElJLVZSZ2dJbFNiUDRqOXBENXgxMG9tX01Ba0t1emdBZU8xNmlBbkpGa3BsQjdyR0t1dklZbjlVMzJtbjNWNm9zQTcxWkRCbEVseG93M2JXS3JycmwxNGxpWXROVlJzMXlWZV9WdWJ1MW9zZA?oc=5) — Reuters
+- [India’s RBI Set for a Second Consecutive Interest-Rate Hike](https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3psNlVCcjNsckNVSWtXdTZvcHJHOVg5dVU5S1REV2tGSDFSTXNqcGZlWmYtU3JfSldsYS1DTGFfTlZjMzQ1QWxyX1NzckRGWENBZmFjQkFRV1plWkhyNGZUby1mWU5pa2FMUXUtMjdWblpBemlOZFRNMDJWa09qSW9Bb2tSLTIxLS1kNXRoMTJ1NmhYQU95eXJacVo3OUpleHJBTFN4QTB2dTFzd3Y4?oc=5) — Bloomberg.com
+- [Honda debuts first India-made EV, planning exports to other Asian markets](https://asia.nikkei.com/business/automobiles/electric-vehicles/honda-debuts-first-india-made-ev-planning-exports-to-other-asian-markets) — Nikkei Asia
+- [Yen falls past 161 to dollar as strong US economy bolsters greenback-buying](https://asia.nikkei.com/business/markets/currencies/yen-falls-past-161-to-dollar-as-strong-us-economy-bolsters-greenback-buying) — Nikkei Asia
+- [Japan’s 10-Year Bond Sale Demand In-Line With 12-Month Average](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFQyM1I1dzRCbGxiVVRKeTlxMnFhT01zdTFkamJQWF9Iend1UW9DamlxdnVRLWdzZnhaYXBlMjFQRnNiam9ZT1RWOXd2Zm1UN3AzWkhsdS15aU9PWWs0dTZ5VDZyZm5OQTFPSDBXdkdVRENteUFXTnVhTWVIOEJ4SGsyNHpiNEdYS3gzenhmbGQ1OVhUclVuV2Y3Y1BjV1NyaG5zekxPVWNqMlNWQWhEam5aRQ?oc=5) — Bloomberg.com
+- [Indonesia’s Bahlil proposes price of 27 US cents per kWh for electricity exports to Singapore](https://www.straitstimes.com/asia/se-asia/indonesias-bahlil-proposes-price-of-27-us-cents-per-kwh-for-electricity-exports-to-singapore) — The Straits Times
 
 ## Markets
-- [Buffett’s big bet on Japan trading companies helped launch world-beating Nikkei rally](https://www.straitstimes.com/asia/east-asia/buffetts-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally) — The Straits Times
+- [Neighbours should be sensitive to surge in Israeli nationals: Malaysia minister](https://www.straitstimes.com/asia/se-asia/neighbours-should-be-sensitive-to-surge-in-israeli-nationals-malaysia-minister) — The Straits Times
+- [TEPCO plans outside majority stake in non-nuclear holding company, Nikkei says](https://www.channelnewsasia.com/business/tepco-plans-outside-majority-stake-in-non-nuclear-holding-company-nikkei-says-6601096) — CNA Business
 
 ## Geopolitics
+- [Kim Jong Un Heads Home After State Visit to China, Yonhap Says](https://news.google.com/rss/articles/CBMisgFBVV95cUxQYUdKT2wyTVJ2d0dieW00S3BOdlVDUlZBNFd0b0xxR0NrbUU0Z01BOHlDWDFXbzQ1VFlobWcxVkZxalpwTWszUjg0NVp5b2RLenBFOU1jUC1wOWgxaUZoVmhoV1lpLWl5TkUwZE53NUszdEhlRnA3TWtDZ2tyVzZja2pNRlBSVmpmUG92XzZjTW9yRXEzcm1seHJQYWNZVzFiWk5CbjAwNFdTYlZpeExBV3Zn?oc=5) — Bloomberg.com
+- [Chinese robots miss Humanoids Summit, Jensen grilled](https://asia.nikkei.com/techasia/chinese-robots-miss-humanoids-summit-jensen-grilled) — Nikkei Asia
+- [Analysis: Taiwan's 'ocean current' threatens KMT's 2028 hopes](https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-taiwan-s-ocean-current-threatens-kmt-s-2028-hopes) — Nikkei Asia
 - [North Korea leader Kim praises Xi for China's rising global clout](https://asia.nikkei.com/politics/international-relations/north-korea-leader-kim-praises-xi-for-china-s-rising-global-clout) — Nikkei Asia
-- [Taiwan and India kick-start direct flights after more than 6-year hiatus](https://asia.nikkei.com/business/travel-leisure/taiwan-and-india-kick-start-direct-flights-after-more-than-6-year-hiatus) — Nikkei Asia
-- [North Korea's Kim Jong Un arrives in Beijing on state visit](https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-arrives-in-beijing-on-state-visit) — Nikkei Asia
-- [ASEAN's Myanmar opening collides with ICJ genocide ruling](https://asia.nikkei.com/opinion/asean-s-myanmar-opening-collides-with-icj-genocide-ruling) — Nikkei Asia
-- [Xi’s Robot Curbs Show Trump That China Has More Cards to Play](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTHVaQS14RHY0d1AyT3ZOdEg1aDJ6WmNCQWhkZnpuM1p1b0ZkbmVrMGlKanZIdUJSZVRudnA2c1M3U05aZjRZSjc0X3lkWm81clQ3dEJfVjBWeGIzZjR5ZkNJTkE2NW5hZjI1dmdFdDl4TTJHcE5yT3JCSldveVg1MHdLX3ZrNmtGVldTNDNPLUpWaS1iNnlCMGpzY0pUWERGOXduYzNFeVY2QWRVZ3oxTjJR?oc=5) — Bloomberg.com
+- [Japan, South Korea arranging summit in January at Fukui hot spring resort](https://www.straitstimes.com/asia/east-asia/japan-south-korea-arranging-summit-in-january-at-fukui-hot-spring-resort) — The Straits Times
 
-_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (11 headlines, 14h window)._
+_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (12 headlines, 14h window)._
