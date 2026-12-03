@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-03T14:30:52.253200+00:00",
+  "last_run_utc": "2026-12-03T14:45:48.998766+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1563,7 +1563,7 @@
       "last_attempt_utc": "2026-10-30T18:34:19.398244+00:00"
     },
     "single:AKAM": {
-      "last_attempt_utc": "2026-11-20T19:33:40.739524+00:00"
+      "last_attempt_utc": "2026-12-03T14:49:26.557547+00:00"
     },
     "single:ORCL": {
       "last_attempt_utc": "2026-11-25T17:03:43.836097+00:00"
@@ -1944,10 +1944,10 @@
       "last_attempt_utc": "2026-12-01T20:03:34.706956+00:00"
     },
     "single:FTNT": {
-      "last_attempt_utc": "2026-11-18T18:18:14.620760+00:00"
+      "last_attempt_utc": "2026-12-03T14:47:51.517068+00:00"
     },
     "single:SNDK": {
-      "last_attempt_utc": "2026-12-02T15:32:02.482143+00:00"
+      "last_attempt_utc": "2026-12-03T14:48:03.232661+00:00"
     },
     "single:QAN.AX": {
       "last_attempt_utc": "2026-11-10T23:17:03.784284+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-01T20:47:20.614705+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-01T19:03:31.314603+00:00"
+      "last_attempt_utc": "2026-12-03T14:49:01.272055+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-02T15:02:47.972718+00:00"
@@ -2586,7 +2586,7 @@
       "last_attempt_utc": "2026-11-30T20:47:34.728710+00:00"
     },
     "single:DXCM": {
-      "last_attempt_utc": "2026-11-06T20:32:25.117650+00:00"
+      "last_attempt_utc": "2026-12-03T14:48:49.472869+00:00"
     },
     "single:JBL": {
       "last_attempt_utc": "2026-11-24T20:03:55.446096+00:00"
@@ -2664,7 +2664,7 @@
       "last_attempt_utc": "2026-11-09T20:36:26.383673+00:00"
     },
     "single:HRL": {
-      "last_attempt_utc": "2026-11-04T18:53:42.743024+00:00"
+      "last_attempt_utc": "2026-12-03T14:49:37.594887+00:00"
     },
     "single:MDT": {
       "last_attempt_utc": "2026-11-04T20:10:55.138678+00:00"
@@ -3186,13 +3186,13 @@
       "last_attempt_utc": "2026-11-25T14:48:40.268873+00:00"
     },
     "single:PANW": {
-      "last_attempt_utc": "2026-11-30T19:03:03.853577+00:00"
+      "last_attempt_utc": "2026-12-03T14:47:16.629820+00:00"
     },
     "single:LRCX": {
       "last_attempt_utc": "2026-11-25T19:17:27.498300+00:00"
     },
     "single:CRWD": {
-      "last_attempt_utc": "2026-11-30T20:02:21.559411+00:00"
+      "last_attempt_utc": "2026-12-03T14:47:27.866876+00:00"
     },
     "single:QCOM": {
       "last_attempt_utc": "2026-11-27T18:47:46.380218+00:00"
@@ -3201,7 +3201,7 @@
       "last_attempt_utc": "2026-11-05T17:02:30.329386+00:00"
     },
     "single:HOOD": {
-      "last_attempt_utc": "2026-12-01T19:02:47.398794+00:00"
+      "last_attempt_utc": "2026-12-03T14:48:14.944483+00:00"
     },
     "single:ROK": {
       "last_attempt_utc": "2026-11-23T19:26:17.682742+00:00"
@@ -3231,7 +3231,7 @@
       "last_attempt_utc": "2026-11-25T17:03:10.776467+00:00"
     },
     "single:CSCO": {
-      "last_attempt_utc": "2026-11-23T20:35:45.614450+00:00"
+      "last_attempt_utc": "2026-12-03T14:47:05.685797+00:00"
     },
     "single:AMAT": {
       "last_attempt_utc": "2026-11-25T17:04:17.532583+00:00"
@@ -3291,7 +3291,7 @@
       "last_attempt_utc": "2026-11-05T20:15:44.454379+00:00"
     },
     "single:PODD": {
-      "last_attempt_utc": "2026-11-06T19:33:18.827204+00:00"
+      "last_attempt_utc": "2026-12-03T14:49:48.385811+00:00"
     },
     "single:NUE": {
       "last_attempt_utc": "2026-11-05T20:12:14.694463+00:00"
@@ -3732,7 +3732,7 @@
       "last_attempt_utc": "2026-11-27T20:17:57.642063+00:00"
     },
     "single:OKTA": {
-      "last_attempt_utc": "2026-11-30T17:48:02.410091+00:00"
+      "last_attempt_utc": "2026-12-03T14:48:37.841303+00:00"
     },
     "single:BEN": {
       "last_attempt_utc": "2026-11-09T20:36:46.755248+00:00"
@@ -3864,7 +3864,7 @@
       "last_attempt_utc": "2026-11-17T14:17:46.144577+00:00"
     },
     "single:CRM": {
-      "last_attempt_utc": "2026-11-17T19:17:19.465515+00:00"
+      "last_attempt_utc": "2026-12-03T14:47:38.899292+00:00"
     },
     "single:INTU": {
       "last_attempt_utc": "2026-11-20T20:04:19.697752+00:00"
@@ -4279,6 +4279,12 @@
     },
     "premarket:DXCM": {
       "last_attempt_utc": "2026-12-03T13:03:17.331692+00:00"
+    },
+    "single:BIIB": {
+      "last_attempt_utc": "2026-12-03T14:48:26.068245+00:00"
+    },
+    "single:FFIV": {
+      "last_attempt_utc": "2026-12-03T14:49:13.846908+00:00"
     }
   }
 }
