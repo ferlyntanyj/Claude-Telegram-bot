@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-03T08:45:39.554298+00:00",
+  "last_run_utc": "2026-12-03T09:00:59.550479+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3828,7 +3828,7 @@
       "last_attempt_utc": "2026-11-27T05:51:40.114078+00:00"
     },
     "premarket:COIN": {
-      "last_attempt_utc": "2026-12-01T13:47:54.911597+00:00"
+      "last_attempt_utc": "2026-12-03T09:04:20.235515+00:00"
     },
     "premarket:HOOD": {
       "last_attempt_utc": "2026-12-01T13:47:44.001145+00:00"
@@ -3936,10 +3936,10 @@
       "last_attempt_utc": "2026-11-19T08:47:16.285146+00:00"
     },
     "premarket:PANW": {
-      "last_attempt_utc": "2026-11-25T14:17:54.825493+00:00"
+      "last_attempt_utc": "2026-12-03T09:03:47.178492+00:00"
     },
     "premarket:CRWD": {
-      "last_attempt_utc": "2026-11-23T12:49:31.730919+00:00"
+      "last_attempt_utc": "2026-12-03T09:03:58.001344+00:00"
     },
     "premarket:WSM": {
       "last_attempt_utc": "2026-11-19T13:17:22.778995+00:00"
@@ -4255,6 +4255,9 @@
     },
     "single:DTG.DE": {
       "last_attempt_utc": "2026-12-03T08:32:07.275674+00:00"
+    },
+    "premarket:CRM": {
+      "last_attempt_utc": "2026-12-03T09:04:09.150861+00:00"
     }
   }
 }
