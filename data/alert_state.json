@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-04T13:45:34.684588+00:00",
+  "last_run_utc": "2026-12-04T14:00:59.838133+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1836,7 +1836,7 @@
       "last_attempt_utc": "2026-11-02T11:17:57.102068+00:00"
     },
     "premarket:COHR": {
-      "last_attempt_utc": "2026-12-04T11:32:55.883098+00:00"
+      "last_attempt_utc": "2026-12-04T14:04:04.399536+00:00"
     },
     "premarket:ECHO": {
       "last_attempt_utc": "2026-11-04T13:18:40.146894+00:00"
@@ -1845,7 +1845,7 @@
       "last_attempt_utc": "2026-11-02T12:48:27.021463+00:00"
     },
     "premarket:LITE": {
-      "last_attempt_utc": "2026-12-04T12:02:48.857817+00:00"
+      "last_attempt_utc": "2026-12-04T14:03:52.766205+00:00"
     },
     "single:LITE": {
       "last_attempt_utc": "2026-12-03T18:03:48.186832+00:00"
@@ -3606,10 +3606,10 @@
       "last_attempt_utc": "2026-11-27T13:17:27.899353+00:00"
     },
     "premarket:LRCX": {
-      "last_attempt_utc": "2026-11-27T11:04:08.971790+00:00"
+      "last_attempt_utc": "2026-12-04T14:03:30.281393+00:00"
     },
     "premarket:MRVL": {
-      "last_attempt_utc": "2026-12-04T09:03:08.759486+00:00"
+      "last_attempt_utc": "2026-12-04T14:03:41.229499+00:00"
     },
     "premarket:ABNB": {
       "last_attempt_utc": "2026-11-06T13:34:58.324273+00:00"
@@ -3630,7 +3630,7 @@
       "last_attempt_utc": "2026-11-24T13:33:14.195930+00:00"
     },
     "premarket:TER": {
-      "last_attempt_utc": "2026-12-04T12:03:03.718102+00:00"
+      "last_attempt_utc": "2026-12-04T14:04:16.554554+00:00"
     },
     "premarket:STX": {
       "last_attempt_utc": "2026-12-04T09:17:59.376482+00:00"
@@ -3723,7 +3723,7 @@
       "last_attempt_utc": "2026-11-24T13:33:29.224088+00:00"
     },
     "premarket:NVDA": {
-      "last_attempt_utc": "2026-11-25T14:03:35.331694+00:00"
+      "last_attempt_utc": "2026-12-04T14:03:08.312964+00:00"
     },
     "single:FERG": {
       "last_attempt_utc": "2026-11-09T19:06:37.967670+00:00"
@@ -3789,7 +3789,7 @@
       "last_attempt_utc": "2026-11-11T12:03:21.256216+00:00"
     },
     "premarket:ORCL": {
-      "last_attempt_utc": "2026-12-04T12:02:38.063404+00:00"
+      "last_attempt_utc": "2026-12-04T14:03:19.238145+00:00"
     },
     "single:138040.KS": {
       "last_attempt_utc": "2026-11-13T02:32:32.926464+00:00"
