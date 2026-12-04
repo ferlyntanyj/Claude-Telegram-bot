@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-04T14:45:41.176099+00:00",
+  "last_run_utc": "2026-12-04T15:01:10.714093+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1848,7 +1848,7 @@
       "last_attempt_utc": "2026-12-04T14:03:52.766205+00:00"
     },
     "single:LITE": {
-      "last_attempt_utc": "2026-12-03T18:03:48.186832+00:00"
+      "last_attempt_utc": "2026-12-04T15:03:12.763779+00:00"
     },
     "single:CVNA": {
       "last_attempt_utc": "2026-11-23T20:38:38.641178+00:00"
@@ -1860,7 +1860,7 @@
       "last_attempt_utc": "2026-11-23T20:41:09.855472+00:00"
     },
     "single:MRVL": {
-      "last_attempt_utc": "2026-12-03T16:03:03.322196+00:00"
+      "last_attempt_utc": "2026-12-04T15:02:50.793785+00:00"
     },
     "single:ITH.L": {
       "last_attempt_utc": "2026-11-20T15:49:53.640138+00:00"
@@ -1926,7 +1926,7 @@
       "last_attempt_utc": "2026-11-04T18:38:07.058102+00:00"
     },
     "single:SMCI": {
-      "last_attempt_utc": "2026-12-01T20:04:08.492616+00:00"
+      "last_attempt_utc": "2026-12-04T15:03:23.662756+00:00"
     },
     "single:AMD": {
       "last_attempt_utc": "2026-12-04T14:47:54.067882+00:00"
@@ -2571,7 +2571,7 @@
       "last_attempt_utc": "2026-11-18T19:02:25.597758+00:00"
     },
     "single:GLW": {
-      "last_attempt_utc": "2026-12-01T20:46:48.039859+00:00"
+      "last_attempt_utc": "2026-12-04T15:03:01.811703+00:00"
     },
     "single:ABNB": {
       "last_attempt_utc": "2026-11-06T19:18:56.958045+00:00"
