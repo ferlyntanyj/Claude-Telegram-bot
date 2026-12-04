@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-04T08:45:34.366189+00:00",
+  "last_run_utc": "2026-12-04T09:00:56.787111+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1836,7 +1836,7 @@
       "last_attempt_utc": "2026-11-02T11:17:57.102068+00:00"
     },
     "premarket:COHR": {
-      "last_attempt_utc": "2026-12-02T09:03:57.235701+00:00"
+      "last_attempt_utc": "2026-12-04T09:03:54.704575+00:00"
     },
     "premarket:ECHO": {
       "last_attempt_utc": "2026-11-04T13:18:40.146894+00:00"
@@ -1845,7 +1845,7 @@
       "last_attempt_utc": "2026-11-02T12:48:27.021463+00:00"
     },
     "premarket:LITE": {
-      "last_attempt_utc": "2026-12-02T11:18:12.838186+00:00"
+      "last_attempt_utc": "2026-12-04T09:03:43.471894+00:00"
     },
     "single:LITE": {
       "last_attempt_utc": "2026-12-03T18:03:48.186832+00:00"
@@ -2070,7 +2070,7 @@
       "last_attempt_utc": "2026-11-03T13:18:08.925581+00:00"
     },
     "premarket:BE": {
-      "last_attempt_utc": "2026-12-02T11:18:01.652806+00:00"
+      "last_attempt_utc": "2026-12-04T09:03:32.451845+00:00"
     },
     "premarket:RVTY": {
       "last_attempt_utc": "2026-11-03T13:48:59.386916+00:00"
@@ -3162,7 +3162,7 @@
       "last_attempt_utc": "2026-11-05T12:19:07.640111+00:00"
     },
     "premarket:SNDK": {
-      "last_attempt_utc": "2026-12-02T11:48:25.859282+00:00"
+      "last_attempt_utc": "2026-12-04T09:03:21.270545+00:00"
     },
     "premarket:PH": {
       "last_attempt_utc": "2026-11-05T12:48:49.442024+00:00"
@@ -3609,7 +3609,7 @@
       "last_attempt_utc": "2026-11-27T11:04:08.971790+00:00"
     },
     "premarket:MRVL": {
-      "last_attempt_utc": "2026-12-02T13:32:08.278187+00:00"
+      "last_attempt_utc": "2026-12-04T09:03:08.759486+00:00"
     },
     "premarket:ABNB": {
       "last_attempt_utc": "2026-11-06T13:34:58.324273+00:00"
@@ -4291,6 +4291,9 @@
     },
     "single:603501.SS": {
       "last_attempt_utc": "2026-12-04T02:02:55.545851+00:00"
+    },
+    "premarket:VEEV": {
+      "last_attempt_utc": "2026-12-04T09:04:06.473923+00:00"
     }
   }
 }
