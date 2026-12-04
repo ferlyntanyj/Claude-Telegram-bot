@@ -1,27 +1,25 @@
-# US Market Morning Brief -- 3 Dec 2026, 05:48 SGT
+# US Market Morning Brief -- 4 Dec 2026, 09:17 SGT
 
 ## Markets
-- [Wall Street ends mixed; Nvidia weighs on Nasdaq](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5) — Reuters
-- [Trump administration proposes first definition for ultraprocessed foods, new school lunch rules](https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html) — CNBC Top News
-- [Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html) — CNBC Top News
-- [Amazon's Twitch CEO plans to leave livestreaming site after nearly four years](https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html) — CNBC Top News
+- [Wall Street ends mixed after US senators grill Nvidia CEO](https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5) — Reuters
+- [Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’](https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html) — CNBC Top News
+- [‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html) — CNBC Top News
+- [Bitcoin drops 12% as quantum security worries grow](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5) — WSJ
-- [US Companies Added 76,000 Jobs in November, ADP Data Show](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMS1RMEVfZFp2eTlVMGVVQ0ZKX2NCLU51Z2RIczVYU3JKTjRsYzlLMHFlRXZLZlBxWEUxRzZ2QlNQNEhDQ2pnTHdFM1VrRDV1eWgyNHJoSDQxd3g3S0d3UzRpZmE2X0hFYUtWdzhoVFBEbmhLdFpuODZYYU9DSWU0UndJalNFa1RWdFd3cFItQXRyV18taWJGdktWYzFjaVV1WGo1UWloenlNRE0?oc=5) — Bloomberg.com
-- [Citigroup adds January Fed hike after run of hawkish data](https://news.google.com/rss/articles/CBMioAFBVV95cUxNdG5tX0JrWnJSR1ZON1Vha1RnQUhnTlE0N184WUprUmp6VlJ0VG82NnlVc1hWY0xCN21Xb2diSWs5ZkNTV19NYnQta0hJbzhUeDRfRVU1R0RrOVRZQkFlZDdvbDByUGVlaGpJdGxNQVJpeGJoUlhUZFlhRHlCb3BFRmFuM2hjdzRLZFdEZU9sczVIVWZhYVR6cDVvd21BQXd1?oc=5) — Reuters
-- [European Bond Market Outlook: 3 Key Drivers to Watch in 2027](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcDN1TDI3QmJXSkRzTEt3RlpXQW82eGVodURqV2w1TDI1VHJOWUlOU0dDc3JjNFBHMGJOcTJ1QWFGRHB3bXJPWTlJWFF4d1lqNm1Za3c0Rkd3VWU0bTJ3RktFWEVWOTBOWEhETzZVTXhWLUUzd0tFVzR0QlZXY0hpSWEtQnBucXBWNjNwTGMxVWZ0UHF0cnZ6c2NGT1M?oc=5) — Morningstar
+- [US labor market resilient as weekly jobless claims drop to 57-1/2-year low](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5) — Reuters
+- [Trump says he received phone call from Warsh ahead of Fed meeting](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html) — CNBC Top News
+- [Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFIyUUVZYjd2b3RVWktMQ0JsVkx6OEJQUVBvdGVpMmt4WFJrQjlRS1Bnc2xoUWRFQXBPUHdSYldrM2VyY2RsMjQ5NUxGR1BTaUNHZ0VGSW52R1k1OHIta1hMa2NEZDltLTBpNnNNcUdqQldDeVprRE1jcnNIWWdKbFhZYzE3TEszMmxaajVkQnF0WXBfdWZqbzdBejhtMGRBRzdXYlFhZFJ3cnVKODVrS2d3?oc=5) — Bloomberg
+- [Trump says Federal Reserve chair Warsh reached out to praise economic growth](https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTVJbVhJUl9ab1lGWkhyVkJ3eWYtTjZOUTNXdXc3SUhnTG1FSFN6dWM3OUp1azBFZWZXWHFNbHZIUEtuZVpaSmkyRGNzakZsUGYxUXcxUDBMazVySXpWbkx3V0tHdzBibkNKbmdZcTVUWDFuVlR1Uk9LTDIyQlE0bkVMSVEweUw0ZXExb09YMkhsM3I5LXNGS2hRSQ?oc=5) — Yahoo Finance
 
 ## Stocks & earnings
-- [US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5) — Bloomberg.com
-- [US Copper Imports Plunge as Trade Flows Shift Toward China](https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1pTYzNHRE9EdGtsTi1LU3NZTGJtWW5ES1hodWNWQXZMWmxNYXJSSWx0bzJyUnAzRVlMb19nRWxaVFlTbm04aDI0MmtVMzBSbTNIUmpvRktVaGo4aHhlLU1TNFQ2bkVRS2drWHZySm5YMzFfSXpER0JfQ1dUZ1FBZXVvQXZDMU9vTVlOM0NwUTltY2Z3ZEtrNVR0dWMwYU5hTmFtWVREeTh5akRZNl9F?oc=5) — Bloomberg.com
-- [Snowflake pops 10% on Q3 revenue beat, strong forecast](https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html) — CNBC Top News
-- [Salesforce stock sinks 10% on weak earnings and revenue forecast](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) — CNBC Markets
+- [Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto](https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html) — CNBC Top News
+- [Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens](https://news.google.com/rss/articles/CBMisAFBVV95cUxQdHN4SkV0bklNUzRsQTR3V3UwOU9zbnROQzlXLU1IejhvTENHbDhlSS1sNnFYVmZCdGl3ZUs4YXdXVXJXRmk2M2VYaUtKMVRLa3hPUVFrZTBtVVZKWENPVk5qN2ViWWpJN2V0UjNVc0ZZSG9XQ0tpbmdVWkJLV05zNTY5UXRQbUV1TFF1ZVVZZGROdnJpUGE2cWdqMUgxWXBabUdxZUMwR2xVR25BalF0bA?oc=5) — Bloomberg
+- [Major crypto political donors lend Trump Media $450 million to help repay debt](https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html) — CNBC Finance
+- [We’re cutting our Salesforce price target after good, but not perfect guidance](https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html) — CNBC Markets
 
 ## Geopolitics
-- [Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5) — WSJ
+- [Trump Team Revs Up Messaging to Sell Unpopular Tariffs](https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5) — Bloomberg
 - [Canada taking Trump's threat of new tariffs seriously, negotiator says](https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5) — Reuters
-- [Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade](https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html) — CNBC Top News
-- [The Bill for Trump’s Tariffs Will Be Delayed This Time](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMUtEbjFWRmdsdlpBMW43NmhNX0pDb1NpX1dxS2p3QzBiMHZscXYxMGtCQnU5UWZHV3NYSHJUQ3pYUU1BNnpiMEhqTzdiRDFCenhYM19VX2RpT05ONDhPSXd4Y2h5NTJmbzVPc1ZYeXhQTWQxN3VFd3FJcFpRMGIyTzdzcHFPZDBUTFhRV1JmeUlDaWVnWDFTckQxMkVvbWhtME14QlJFMHRTYTY5YWJPajlaLWktY2pz?oc=5) — Bloomberg.com
 
-_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
+_Sources: Google News + CNBC + Fed feeds (14 headlines, 20h window)._
