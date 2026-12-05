@@ -1,21 +1,17 @@
-# Global Semiconductor Brief -- 5 Dec 2026, 03:21 SGT
+# Global Semiconductor Brief -- 5 Dec 2026, 16:15 SGT
 
 ## Policy & geopolitics
-- [New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5) — Reuters
-- [Congress Pushes for More Hearings on Nvidia and Chip Smuggling](https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdDBTd1FvbWRKOTZmOGJJRGVOcEVPSFNoTFVDTmhwOG9UYzZHSmZtdTg0eVZHRm9tSmpMNnhTT2JQUFBLMmd3TUg3UmpYbk5kR0kzb0ZNVWhqTlc5VU5TV1JxZUtoLS15R2FWa3gwVjgyWnVjTkFpdGdNWQ?oc=5) — The New York Times
-- [Samsung, SK Hynix face new risks from US curbs on Nvidia chips](https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html) — DIGITIMES
-- [US senators grill Jensen Huang on chip smuggling during brutal hearing](https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned) — Tom's Hardware
+- [Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns](https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFNldVY2OWdNdVFZNTRvTnB1Ry12S2F1UllSWWZoY2xXOXlaX0IzUGd3UWZsOUJFd2U2R0EwRHJlWWEydW9vdWhXQUtsMWlXcG9uTlVfeGFnaXNxbWxHQ01aclAzYmJ5ZDV0ZUx6SkktcGxOdXFMbmpXRjZjWkpiLTBzbWtXaXdoZTgtVnJDcktHTGRvdVVldg?oc=5) — Yahoo Finance
 
 ## Supply chain signals
-- [Tech Forum 2027: The edge AI chip race is becoming a fight over who owns the system](https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html) — DIGITIMES
-- [JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html) — DIGITIMES
-- [SK Hynix faces hurdles in bringing HBF to market](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html) — DIGITIMES
-- [Micron, Taiwan union end third round of mediation without agreement](https://www.digitimes.com/news/a20261204PD231/micron-labor-taiwan.html) — DIGITIMES
+- [TSMC's Arizona release keeps Jensen Huang close, even as he stays away](https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html) — DIGITIMES
+- [Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'](https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html) — DIGITIMES
+- [Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline](https://www.digitimes.com/news/a20261205VL201.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [SK Hynix drops $45 billion-plus New York chip factory, sources say](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5) — Reuters
-- [Under fire in Washington, Nvidia's Huang finds sympathy in China](https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5) — Reuters
-- [Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?](https://news.google.com/rss/articles/CBMifkFVX3lxTE4xd21UbVh2c1MtY3dnNmtiM3M1ZjA3QnR6WF9ZeXlfaDQwcVUwSFZOMENaTDE5MzZERXpaNVpFdm0yVXNTNFhaVlhDZHBzeXVJWjR6YWtLQ0hMaGxZUFFNNDhKTENMRFYyVmNmTWdfOUhJQXpBRVg3TTdaMEhFUQ?oc=5) — CNBC
-- [Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines](https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5) — AP News
+- [Nvidia Flags Taiwan Chip Shipments in US Compliance Review](https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5) — Bloomberg.com
+- [Nvidia’s Brutal Week Shows Challenge of Containing Huang Crisis](https://news.google.com/rss/articles/CBMitAFBVV95cUxNOWlJWlNaYkRqYmtLVXZlVkt3cGlUeFBLOGpLWWc3SWxJbGZQMDM3NVZQaUYzYVFvSG5PaXhHTUZaMGRnZXNSc1duX0N6TTNmd1RPOGljMkFsVnVCVG1YTTJTM05LMmFhc3hxM1EweWNrRU5sTGFQMkF5bG9NTDEyd0w5SlpkSkRjQ1FZSlo3Mkp1cjI4RVNnaS02Sk1WdjZudXRKc2tjSTBIV1V2bkpTTXFBMGU?oc=5) — Bloomberg.com
+- [Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5) — Reuters
+- [Nvidia’s Huang Asserted Lack of Knowledge About Megaspeed, Chips](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFhXdXpqckVKWVVpLV83ZFdaYy1VbW40bWJKZzM0YXZIUnFCUlNfdnlkZkFjRlFtWFpDai1kVVhVQjlVMXFmTExaUTJmQTJmQnNlUk4wZWUtWGtrM1ZZYWxhWmNJa3hMTHEzbjhGc09XUW9lTDI0Y040ZXA5SzkwLTdHMnhKc2lzVmd4c3lQSms1anoxOEZuMDhDdDFVNmljaGtyaVloNkJ1Z2J4WnA0WUVWbjI?oc=5) — Bloomberg.com
 
-_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
+_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (8 headlines, 13h window)._
