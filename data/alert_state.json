@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-07T09:15:48.886890+00:00",
+  "last_run_utc": "2026-12-07T09:30:42.264344+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4315,6 +4315,9 @@
     },
     "single:0291.HK": {
       "last_attempt_utc": "2026-12-07T07:02:00.364226+00:00"
+    },
+    "premarket:CHD": {
+      "last_attempt_utc": "2026-12-07T09:32:54.449312+00:00"
     }
   }
 }
