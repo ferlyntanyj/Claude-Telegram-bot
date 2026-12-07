@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-07T23:00:57.101493+00:00",
+  "last_run_utc": "2026-12-07T23:15:33.887261+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4318,6 +4318,9 @@
     },
     "premarket:CHD": {
       "last_attempt_utc": "2026-12-07T11:47:48.732655+00:00"
+    },
+    "single:STO.AX": {
+      "last_attempt_utc": "2026-12-07T23:17:27.717215+00:00"
     }
   }
 }
