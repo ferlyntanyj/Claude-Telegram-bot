@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-07T17:45:33.844922+00:00",
+  "last_run_utc": "2026-12-07T18:00:52.506721+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1599,7 +1599,7 @@
       "last_attempt_utc": "2026-11-24T15:48:23.104911+00:00"
     },
     "single:JCI": {
-      "last_attempt_utc": "2026-11-23T20:38:08.388086+00:00"
+      "last_attempt_utc": "2026-12-07T18:03:24.749907+00:00"
     },
     "sector:engineering construction": {
       "last_attempt_utc": "2026-10-30T18:04:54.720980+00:00"
@@ -2097,7 +2097,7 @@
       "last_attempt_utc": "2026-12-04T19:04:27.038886+00:00"
     },
     "single:FLEX": {
-      "last_attempt_utc": "2026-12-04T19:04:51.205755+00:00"
+      "last_attempt_utc": "2026-12-07T18:03:46.814899+00:00"
     },
     "single:FISV": {
       "last_attempt_utc": "2026-11-19T19:17:44.108235+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-04T15:18:45.871205+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-07T16:02:42.295896+00:00"
+      "last_attempt_utc": "2026-12-07T18:03:58.765392+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-04T15:47:36.376216+00:00"
@@ -3192,7 +3192,7 @@
       "last_attempt_utc": "2026-12-04T20:17:52.496535+00:00"
     },
     "single:CRWD": {
-      "last_attempt_utc": "2026-12-07T15:47:20.083462+00:00"
+      "last_attempt_utc": "2026-12-07T18:03:13.752700+00:00"
     },
     "single:QCOM": {
       "last_attempt_utc": "2026-11-27T18:47:46.380218+00:00"
@@ -3732,7 +3732,7 @@
       "last_attempt_utc": "2026-11-27T20:17:57.642063+00:00"
     },
     "single:OKTA": {
-      "last_attempt_utc": "2026-12-07T15:47:32.508340+00:00"
+      "last_attempt_utc": "2026-12-07T18:03:35.725553+00:00"
     },
     "single:BEN": {
       "last_attempt_utc": "2026-11-09T20:36:46.755248+00:00"
