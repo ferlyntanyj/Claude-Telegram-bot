@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-08T18:01:05.223695+00:00",
+  "last_run_utc": "2026-12-08T18:15:44.433565+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2532,7 +2532,7 @@
       "last_attempt_utc": "2026-11-16T19:49:10.221562+00:00"
     },
     "single:JKHY": {
-      "last_attempt_utc": "2026-12-08T16:02:30.699549+00:00"
+      "last_attempt_utc": "2026-12-08T18:17:20.007760+00:00"
     },
     "single:WYNN": {
       "last_attempt_utc": "2026-11-06T18:33:02.033625+00:00"
