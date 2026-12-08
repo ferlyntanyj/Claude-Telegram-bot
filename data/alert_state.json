@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-08T12:30:51.978211+00:00",
+  "last_run_utc": "2026-12-08T12:45:41.727522+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4327,6 +4327,9 @@
     },
     "single:BID.VN": {
       "last_attempt_utc": "2026-12-08T02:17:09.245575+00:00"
+    },
+    "single:GAW.L": {
+      "last_attempt_utc": "2026-12-08T12:48:02.995126+00:00"
     }
   }
 }
