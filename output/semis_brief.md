@@ -1,21 +1,21 @@
-# Global Semiconductor Brief -- 8 Dec 2026, 19:09 SGT
+# Global Semiconductor Brief -- 9 Dec 2026, 06:01 SGT
 
 ## Policy & geopolitics
-- [[News] U.S. Curbs Hit ASIC Firms as TSMC Reportedly Halts Certain China-Bound Shipments, 1Q27 Wafer Starts at Risk](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT1Q0UUZ2RVduNDd4Skc5XzJTckhaT2JjSEJPVVE3QlV4VjU2N0drMXFPT0hoZ1haUXhDUFpHVHh6Q1dkR05JSzhIMUhtMVVidU1pdFRheWdyY3JSdW4wZGRnMjg2VlF6emlxc2JvXy1vc0lFS0lyV3ZHUXIydFNvSlY2OVBaLW1XSzQ1UTVsVlptMXQxaVhuLWZGN1picmNyMG5wTDJoWHRFTUt3SHBFTFp3bjRGNGtYUGlaVjFWb1FndkEwZWJCUGJodlRRRjFnVHBKV0ZFbGlBRlBsNndoN0JxZjNQekR3ZFBZcTI5Tlc2aGMtTUxob1BR?oc=5) — TrendForce
-- [Jensen Huang told Supermicro's CEO he was 'very disappointed' over smuggling case, Nvidia's lawyer says](https://www.digitimes.com/news/a20261208VL207/nvidia-supermicro-sales-jensen-huang.html) — DIGITIMES
-- [Nvidia's Mellanox pledge to Beijing: what China's own filings show](https://www.digitimes.com/news/a20261208VL203/nvidia-beijing-2020-2024-antitrust.html) — DIGITIMES
-- [Samsung, SK Hynix face fresh pressure as US proposes new tariffs](https://www.digitimes.com/news/a20261207VL230/samsung-sk-hynix-manufacturing-production-dram.html) — DIGITIMES
+- [Watch Nvidia Faces New Questions Over China Chip Smuggling](https://news.google.com/rss/articles/CBMihwFBVV95cUxQV2NtZ1dKMDNDVVlqZmgtZU12WDBiZ2Rha2ptYnc2M216dl9MWXo5bnRmQnFmQ0htUzV4ME5TUTNodnhBbDRUeHhxQUUxSm9Edks5US1qY09OWm5PVmhJalpMdFlfSDQxR1o1UllpSnZLMUZGQTNOYk03cWFKWXItWVM2eEJGekk?oc=5) — Bloomberg.com
+- [US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027](https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html) — DIGITIMES
+- [DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcXZkUmUyTlFRczZvSGkwVEZPNEE4X1V4WWRfRnRDUkxpRk1DZUR2X2dCZVRHa0dIUUJxT0RlUEtMb3NfTVJtd1gwUU5WTXlSOFR0dHhrT3RVa2xwWWNlb1Z2dUdkdFBRY05YSV8tTTlWalNyeXE4d05QbFVrSWhuWkRPeHdlaFd0RlBfaFZxMDZFSGVCcnBhLUo4VHBTREh3S1VTQWE5OHZqYmt1bFlIWkxOTWs1eGJGbDNzWmVGYWdxdUJlRXN0QkpLcHQwVUctLUxsRWIzWS1CdEIybEtkMEQxc1c4X3RZVHBwOQ?oc=5) — MarketWatch
+- [Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC](https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVUhKWlpadXBRTFhjb3dtYTRSVjl5b2dsS1V6eS1fUWJRbzMwV0xMSHNCandJV0VlZW01WDJsVXFpRGh5cjgxZnZQU1RQNzM0SDVGaU5tRDJtbHJlbUs1Yklqci1zSDVqYnFqdFVROW5GbEZNRUFGSTNLSG7SAYIBQVVfeXFMUGoyeFNWMVlVdkQ5NGlzNlZMNjZjRDdMVEp5Y3gwVU5scjlLOVJWcnB0LUNkemRCYWdxdTZMaVlxU2x3LVJHNGY4SzdEek92NFdwczFKa25oQ0VwaDNQWkJnUmh6cVlmSzZZYWwwRk1ybld4YVh1NE9QVkpCOHBvVXAxZw?oc=5) — CNBC
 
 ## Supply chain signals
+- [Nvidia to review Unitree after PLA robot-dog questions](https://www.digitimes.com/news/a20261208VL217/nvidia-military-robot-security.html) — DIGITIMES
+- [Huawei's opposition nearly cost Nvidia Mellanox, top lawyer suggests](https://www.digitimes.com/news/a20261208VL218/nvidia-huawei-market-israel-staff.html) — DIGITIMES
+- [Analysis: 'If they pass us, we're in trouble'&mdash;Nvidia's lawyer on the Huawei race](https://www.digitimes.com/news/a20261208VL219/nvidia-huawei-jensen-huang-chips.html) — DIGITIMES
 - [Chinese smugglers turn to Europe for Nvidia chips](https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html) — DIGITIMES
-- [Samsung, SK Hynix step up chipmaking tool orders](https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html) — DIGITIMES
-- [Egis targets custom HBM market with chip design deal](https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html) — DIGITIMES
-- [BOE-Visionox deal could close Samsung Display's AMOLED lead to 4 points](https://www.digitimes.com/news/a20261208PD207/boe-visionox-amoled-sdc-production.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [Nvidia lawyer says Megaspeed raised no 'red flags' during customer review](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5) — Reuters
-- [Nvidia Feels Pressure to Track Chip Shipments More Effectively](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUEo5RmlaTDJHN0FocUhKa1FFYUh2a3JCMERwMkJ0anVjYTlnYmI1enhkVHUwSnFUNlZBMmFtXy1aVEhHNmVRbHNGNHAwLXgyd3JqMk55YmpBQ2hzcFpWc19PNmRhUEF5S3F2SHVNbHVPVEtlVncxTWpqZlB0QmtaZkNzeVZ2Q0dRQ3dudEFablRxZm5jNVl0ckxMMFBXWjZuZjRCRUJ3Tmw?oc=5) — Bloomberg.com
-- [Broadcom-Toppan venture to expand Singapore plant for AI chip substrates](https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html) — DIGITIMES
-- [Why a Taiwan chip-fab battery recycler is expanding into lithium](https://www.digitimes.com/news/a20261208PD213/recycling-ups-lithium-taiwan-vehicle.html) — DIGITIMES
+- [US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips](https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWZucUxWSmtyMDJjazRUdXdDcTlESEhfWWtqRWNrc3B4YU9KZ0xJUGNCSVJubzF0NTZ5YkZ1TUY2TU40WVdSenZrQTJ6VGV4cHJmVXoyaVhzNU9LN29pU013TzcxS3dEQjlFYWR1enJsUHJHTVJzTm1xaThZSzBaTWtzVXhPZ1lJZE9HWHhtMzJDdWFiWkFXU09Ka3lBZk9ZSElNZjF6R1lrZ1dNNERJRG9oSkNhQQ?oc=5) — Bloomberg.com
+- [U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbHd6QTdVZXhDVWV5eXJRX2JPeElJdjh0VzB0bU51WkRhSnN6emZnWXIwTVdxR0F1a0lGQ2JpdzhiYXZrMkRIRm1BQWVrd3dPYkZCbTZTZUI1WDA3LU9tOTcyX0E2ZjhnOTVZWlpJUk5LSDkyRnVpWDAzcnpXRWQtaWdYTHQxTFV2N2M5dXBkRlRob3VnaHlKajRURVBwUFl6ak1PeWprVXRidFRFMnJV?oc=5) — WSJ
+- [Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSFFkMDdpMlprcTJ3YmlSa21wazlSYnhUekh1NVFOSk9yUVQ5eF9oU1FzcDZIRGVKRFdiZU5VdDhDRkpPdFNwZVpobEw5TDdkMXRqNEYtd2wxc1BXUXA3TjZRNXpfc19MMTV3dnNrNUV3V3NYdTNSWjduZUNpOXpEMmpBVTYwcENtTzJRcVNIWUVVc2sxT3BjdHZXUXVoeXlRazdUXzgzS0VZYTA0bWQxVzlSX0FNQkVqTXhWU1RPZ3M?oc=5) — Bloomberg.com
+- [Takeaways from Nvidia lawyer's testimony on China chip sales](https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5) — Reuters
 
 _Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
