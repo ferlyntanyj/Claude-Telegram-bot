@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-08T14:45:41.826025+00:00",
+  "last_run_utc": "2026-12-08T15:00:59.049769+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1920,7 +1920,7 @@
       "last_attempt_utc": "2026-12-07T19:47:56.394417+00:00"
     },
     "single:DDOG": {
-      "last_attempt_utc": "2026-12-07T19:02:47.226988+00:00"
+      "last_attempt_utc": "2026-12-08T15:03:32.233306+00:00"
     },
     "single:SHW": {
       "last_attempt_utc": "2026-11-04T18:38:07.058102+00:00"
@@ -1944,7 +1944,7 @@
       "last_attempt_utc": "2026-12-07T19:35:45.506944+00:00"
     },
     "single:FTNT": {
-      "last_attempt_utc": "2026-12-07T19:36:07.269404+00:00"
+      "last_attempt_utc": "2026-12-08T15:03:19.605931+00:00"
     },
     "single:SNDK": {
       "last_attempt_utc": "2026-12-07T19:36:31.904332+00:00"
@@ -3192,7 +3192,7 @@
       "last_attempt_utc": "2026-12-04T20:17:52.496535+00:00"
     },
     "single:CRWD": {
-      "last_attempt_utc": "2026-12-07T20:17:23.376002+00:00"
+      "last_attempt_utc": "2026-12-08T15:03:06.967489+00:00"
     },
     "single:QCOM": {
       "last_attempt_utc": "2026-11-27T18:47:46.380218+00:00"
