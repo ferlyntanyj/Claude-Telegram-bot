@@ -1,25 +1,27 @@
-# US Market Morning Brief -- 8 Dec 2026, 19:04 SGT
+# US Market Morning Brief -- 9 Dec 2026, 19:47 SGT
 
 ## Markets
-- [Wall Street drops as AI growth worries mount, Tesla tumbles](https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5) — Reuters
-- [U.S. State Department payment system hacked, shut down: NBC](https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html) — CNBC Top News
-- [Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro](https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html) — CNBC Top News
-- [Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow](https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html) — CNBC Top News
+- [Spotify to cut 5% of its workforce, sees more reductions in 2027](https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html) — CNBC Top News
+- [Jamie Dimon, David Solomon to attend White House AI security meeting](https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html) — CNBC Top News
+- [Chinese CEO charged with conspiracy to divert Nvidia tech to China](https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html) — CNBC Top News
+- [Jensen Huang spotlight hides bigger shift in U.S.-China tech race](https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects](https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5) — WSJ
-- [Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors](https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html) — CNBC Economy
-- [Treasuries Hold Jobs-Report Gains Amid Pressure on Tech Shares](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVldLNlp3eDRkTjE4aHVXRW84N1lLY0xXZHJhUnZ0VlpzcEJIcVBsa0FyOW9fWXN0M3c2UHEtSGRPaWFramVOZm8zNWtkbTZoTmZqU2ZaUi0wNUZPNWxLUDFCaDl2NzlnN3VWczhQR1hSSkRhUTJxZWpKQ2RVcXRNWlh6bGFHWElNQ3pHSlcxZGc0X1FOME8yaFdtTnFyRENDZ2VhenRyY0NuTkxVWGJmTFlNbw?oc=5) — Bloomberg.com
-- [U.S. Treasury Yields Steady](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5) — WSJ
+- [Wall Street indexes advance as tech rebounds, investors await Fed decision](https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5) — Reuters
+- [China's inflation boost is losing steam as economists warn of return to producer deflation next year](https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html) — CNBC Top News
+- [Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html) — CNBC Economy
+- [Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts](https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html) — CNBC Top News
 
 ## Stocks & earnings
-- [Allogene Therapeutics, Inc. (ALLO) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jY3FGbXBsVDhKajl0UmdodDhta1poX29CTnV2X1hjRUVtNThId0E1SVFCZlVqazEyZ1QyX05FYmtiMHlpQlNybS1yVUJ2UQ?oc=5) — Yahoo Finance
-- [Ford Motor Company (F) Stock Price and Data](https://news.google.com/rss/articles/CBMiZEFVX3lxTE96MU9BOVFVNzFEMXpSemJUb280TWFFSWdXalNiQjVUdDh4RWpmM1lRVXJCMzV6RUgxUGU1c0hLVVdQaTJldWxsR0JwcTRUZ0RCYXlRdWpMNFB3VlhMeDlEZkw1Yk4?oc=5) — Business Insider
+- [Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback](https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html) — CNBC Top News
+- [Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html) — CNBC Top News
+- [Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off](https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html) — CNBC Top News
+- [Congressional Republicans race to pass stock trading ban before Democrats take power](https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html) — CNBC Top News
 
 ## Geopolitics
-- [China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit](https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5) — Reuters
-- [Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down](https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html) — CNBC Top News
-- [U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began](https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html) — CNBC Top News
-- [Audi Board Backs $4 Billion Georgia Plant to Skirt US Tariffs](https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzU3VV9vTmgtcDhXWFFXSXozb3REbl9MZ2gyZG1UaFdxU0RuZ3N1ZUdTdzV1ZGNTbUJxWWYzejJ5TmhrRXJYd2d1NUpLWGkwLVNPYlVhMzZPMG1MZkVVdUlXZ3I1YXVFeEwxOXJQNDMza3FCbzJWMldnY1NmVDZMQmYwX1ltaThYZk4ySmxGeDlKMXVBNFdvNWdGa2g1aUhaNmZaUEU1M1A0VVhPcUZzbg?oc=5) — Bloomberg.com
+- [India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHRFYXV1bDFmdnI3d0NwUGFwWE8yUVVsZXZESGdXWWxEMVhUYUZEVWMtWmJjSFk4c1NfVi1PV1AwNU82UmNKYlM5am1Wc3hsRVlPNjkyV2tpZDhLMk5vM0YtQUtMWkZSSk1rV29zOXRNTHJ3RVgycHk3bTRwWWZLMWhtczhoWGRYV2wwMUdOeXdSY094UXh5MjZYZkVJRkpRM1dpWmVzZlJaZThjUGc?oc=5) — Bloomberg.com
+- [Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions](https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html) — CNBC Top News
+- [COMMENTARY: TRADING DAY Tech rebound doesn't include Nvidia](https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXRPcGZkVHAxY192OXFILURJTG1TVmwwbmxtZlRQVmV3ZmNjU2dkbUQ0aDYxekdBVDd1b3hIX1J2R09mZ0UwZGlHem5tXzdCZzVHOXo2ODUyb2JYYzV1aS1GcGdWUTB5U1prZmtxNEk1dmM5cVoxcV9EZ3EtandnY25qc3NhdVIwTjJHVl9nVFBFWkN0RjhiU3NRaGFXUGtFaWhlUEdB?oc=5) — Reuters
+- [Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure](https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html) — CNBC Top News
 
-_Sources: Google News + CNBC + Fed feeds (14 headlines, 20h window)._
+_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
