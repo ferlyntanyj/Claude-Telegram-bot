@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-09T08:45:38.942228+00:00",
+  "last_run_utc": "2026-12-09T09:01:00.012682+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4339,6 +4339,9 @@
     },
     "single:0688.HK": {
       "last_attempt_utc": "2026-12-09T04:02:32.708565+00:00"
+    },
+    "premarket:LULU": {
+      "last_attempt_utc": "2026-12-09T09:04:48.175044+00:00"
     }
   }
 }
