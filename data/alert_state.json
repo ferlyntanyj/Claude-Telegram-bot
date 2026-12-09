@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-09T14:45:52.771785+00:00",
+  "last_run_utc": "2026-12-09T15:00:55.973539+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4182,7 +4182,7 @@
       "last_attempt_utc": "2026-11-27T08:16:57.927942+00:00"
     },
     "single:MRO.L": {
-      "last_attempt_utc": "2026-12-09T12:48:05.293759+00:00"
+      "last_attempt_utc": "2026-12-09T15:02:38.204836+00:00"
     },
     "single:PAH3.DE": {
       "last_attempt_utc": "2026-11-27T08:19:28.626595+00:00"
