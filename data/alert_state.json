@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-09T20:15:37.596292+00:00",
+  "last_run_utc": "2026-12-09T20:30:46.475736+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4342,6 +4342,9 @@
     },
     "premarket:LULU": {
       "last_attempt_utc": "2026-12-09T11:18:09.438256+00:00"
+    },
+    "single:NTRS": {
+      "last_attempt_utc": "2026-12-09T20:32:00.905949+00:00"
     }
   }
 }
