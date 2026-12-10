@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-10T15:45:40.666770+00:00",
+  "last_run_utc": "2026-12-10T16:00:02.166081+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1554,7 +1554,7 @@
       "last_attempt_utc": "2026-12-04T20:18:03.996556+00:00"
     },
     "single:GPN": {
-      "last_attempt_utc": "2026-11-20T20:34:33.461806+00:00"
+      "last_attempt_utc": "2026-12-10T16:02:27.385675+00:00"
     },
     "sector:telecom services": {
       "last_attempt_utc": "2026-10-30T18:34:08.100731+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-04T15:18:45.871205+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-09T19:03:43.387743+00:00"
+      "last_attempt_utc": "2026-12-10T16:02:38.474773+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-04T15:47:36.376216+00:00"
@@ -3234,7 +3234,7 @@
       "last_attempt_utc": "2026-12-08T20:47:32.719600+00:00"
     },
     "single:AMAT": {
-      "last_attempt_utc": "2026-12-04T20:17:40.217313+00:00"
+      "last_attempt_utc": "2026-12-10T16:02:16.397843+00:00"
     },
     "single:MS": {
       "last_attempt_utc": "2026-11-05T18:21:15.846252+00:00"
