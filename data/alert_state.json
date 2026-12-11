@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-11T19:30:50.297349+00:00",
+  "last_run_utc": "2026-12-11T19:45:35.540975+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4396,6 +4396,9 @@
     },
     "single:HAL": {
       "last_attempt_utc": "2026-12-11T19:32:37.262098+00:00"
+    },
+    "single:HBAN": {
+      "last_attempt_utc": "2026-12-11T19:47:29.899039+00:00"
     }
   }
 }
