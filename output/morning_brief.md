@@ -1,26 +1,27 @@
-# US Market Morning Brief -- 10 Dec 2026, 22:40 SGT
+# US Market Morning Brief -- 11 Dec 2026, 23:30 SGT
 
 ## Markets
-- [Don’t Count on Kevin Warsh to Stop This Selloff in Stocks](https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGdOb1V4Mk5uc2QxU20zM2c4eHJIQ2xTNUVBcnpRclI3TlpaSnJ1bk9FUnVuWHpFdl82MTdhdFVhUEhjYVZ1NVpPM3dETzRKVExseXdUWWszQk16VWVNNW85bmFRbXVUemxBWkZVb3c3SC1kNkZSNWk4ZGI2U0J6Tm04bW40aFJ0VHB6dlQxd0pWSDZXblBJMnBjSGw5MmhBY1lqNG81R0dVVGpfRDllNg?oc=5) — Bloomberg.com
-- [Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero](https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html) — CNBC Top News
-- [Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network](https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html) — CNBC Top News
-- [Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain](https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html) — CNBC Top News
+- [US futures bounce but AI selloff knocks Asia and Europe](https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5) — Reuters
+- [Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider](https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html) — CNBC Top News
+- [Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?](https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html) — CNBC Top News
+- [Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says](https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [Fed raises rates, sees more hikes coming; Warsh says inflation is too high](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) — Reuters
-- [U.S. consumer prices dip in November, but annual rate still 3.7%](https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html) — CNBC Economy
-- [Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’](https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html) — CNBC Top News
-- [These Are the 12 Fed Officials Who Are Voting on Interest Rates This Week](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmU0RFUySjNHTEtyTnNvUDJIb3N2ZXU5SEdOQm1ZMmEtdExCOEhYWnR1NWtBa3lFdUJhYzhtODdSMEZZbUtaWk4wanNuNlNnMEZsMkJOcnZaRFhYQXQ0OWhVQkJBQkpJdXpkMTFRRVRvM3AwM2lxMnJHY3RtWDFXZ29odENpQTd6VTNPUm5QN2Z6ejh2V2JWVHpR?oc=5) — WSJ
+- [Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff](https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5) — WSJ
+- [Treasury yields slide as investors seek shelter from stock sell-off](https://news.google.com/rss/articles/CBMidEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnhScEY0ZlllbWVBME04OG1wckZYSkNDYkpYdlNjdS0zZ1M0bk9C0gF0QVVfeXFMUE0wZm5sbWtYU00xLThPTEdVZ0xwbUxUTEdJU25tUGg0MVdLbncyWE9HcmtlT0c5UmhKTG5hUHN3X2U3TVp4X1ltdFlXbVNCeFJwRjRmWWVtZUEwTTg4bXByRlhKQ0NiSlh2U2N1LTNnUzRuT0I?oc=5) — CNBC
+- [Inflation Was 3.7% in November, Helped by Falling Gas Prices](https://news.google.com/rss/articles/CBMie0FVX3lxTE5ycFRUVk1PY3p2MmVldUxFWXo4dllDOUhCVW9meXFYSm0waFpuNlVUb3M4RzFjanJVZ0pieUdkYjc4RnUyWHdpSmVQVklUc3NtaktRem43aWIxQlh6UVBXVEZHN1p3VFFsdVh4TEo0Vy1pejN1djZOZFExTQ?oc=5) — WSJ
+- [CPI Report Live Updates: Inflation Edges Down](https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5) — The New York Times
 
 ## Stocks & earnings
-- [Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap](https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5) — Bloomberg.com
-- [What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge](https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html) — CNBC Top News
-- [House advances bill to curb congressional stock trading, with few legislative days left](https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html) — CNBC Top News
-- [Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%](https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html) — CNBC Markets
+- [Stock Futures Steady as Investors Catch Breath After Thursday Selloff](https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2FIZUdBTm5CajdfWkxKSXRDT21nNzBVMmJ2bUQ4LUJuU0txZEVTNnB0ZjRGS3hXWDZ5b2tNY1hBRTAxM0Z2R0dtLWdXRGkxdDNaVkUyOGZxcS1uR0VaLTN3S0c0UzNHekpGX3NTeEgybXpab3Bsdm13Ym1xOEFJQmdPQ09yS2dOR3pNMXZSX1FKaC1qMnpiNFZsdDFWQ1RER3pZZVhB?oc=5) — WSJ
+- [Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey](https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html) — CNBC Economy
+- [Indian investors pull out from domestic stock market as foreign capital makes record comeback](https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html) — CNBC Top News
+- [Stocks sell off with AI shares, bonds get safe-haven bid](https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5) — Reuters
 
 ## Geopolitics
-- [Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war](https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html) — CNBC Top News
-- [U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html) — CNBC Top News
-- [Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India](https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5) — CNBC
+- [Lula Weighs Tougher Approach to Trump Over Stalled Trade Talks](https://news.google.com/rss/articles/CBMiswFBVV95cUxOdkFoNk14N3d6YVBRYm9ZVkJqUzFfaG43NXlqelduUlVPRTJOUlNCbzhBTDdGU0trRlA3ME1jMC1RRWkxdldKUG1HTElOVGRETDU5OTVhYmpvX1dKeTlYX3FhS014TGVRbklyUU5hbGdlQktocHhTRmtKUTdQb0lmelBiejN3YlFYWFg2RVpCWXBzamxEMVhiZ0twbTVEd1hoWkJaOUF2QTQxMk9NRXZUeDgtbw?oc=5) — Bloomberg
+- [Trump’s Tariffs Undermine US Standing in the Global South](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMjNUdi1oTUpnelJmUHF5akxTeWd2OXpaYk5QRHRKMjdHMzFpVExNc0NSRzdnU1RCZ0dhM0hoOUpSNS1KSkVJYjdJU3h2ZllWN1k5QVFpbWhOUHNZWURRTzVObi1TSnBqeVBvdHRmeHh0M05RVHc1X1BmUl9MWkJaQ0t4ZTU5OUd6eTJFdWNobDlpUkt4bU9VdmtWT2s4NGlyYURxZGRhMkdNV1FRT1lyTQ?oc=5) — Bloomberg.com
+- [Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce](https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUluN2xTb185SjRaaExZc25id0lWYVNpQm5TUmg3RWhLbXdVS2lSaFhzcHlmMThadmZObzI0dElzRFhxMEdPaHBvOGdtRWpIaXlXMlkzY0kteFpBYkpjQWJVTlVXSUlXbEYtSnpmZXZfZWlqcE5vSVlqdS1KUTNsQmxUbXphYjFHRXkyOU1NYWozQm16N05abDI3bi1EVDBhOE03OVZKY040VGstckpaVThoTQ?oc=5) — Bloomberg.com
+- [Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) — CNBC Top News
 
-_Sources: Google News + CNBC + Fed feeds (15 headlines, 20h window)._
+_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
