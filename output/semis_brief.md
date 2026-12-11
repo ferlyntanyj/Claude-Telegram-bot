@@ -1,21 +1,21 @@
-# Global Semiconductor Brief -- 10 Dec 2026, 22:45 SGT
+# Global Semiconductor Brief -- 11 Dec 2026, 11:44 SGT
 
 ## Policy & geopolitics
-- [[News] U.S. NDAA Heads for House Vote, Eyes 18-Month Blackwell Ban on China and Tighter Curbs on ASML](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0xkX1ZPbEt2T3JIR2xYOWJhZW0xV1B5ZTVMQnp6bjYwSERLTktXckdkYkVxZUNZQVdIM0tZSDh6dmUydFVZYWdrTnV4NU40VV84YXI1Q25meHpnTkRDTHdYcjUzR2ExZGJRNHZHVlk1aFNYYnl4XzROQ3d4MkNfWlRjeGxodVFTRVZWcFZaUGR3YVFPeGNxU1hMMDhrUjBWTFN3REh2MnRQMEVWR0kwQnBjWm4xYkhvU2RNNVR1OV9VMnVlS2plUkhlYmZULV9yWEVVSlJKN2E?oc=5) — TrendForce
-- [Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix](https://www.digitimes.com/news/a20261210VL216/samsung-sk-hynix-taiwan-licensing-equipment.html) — DIGITIMES
-- [Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns](https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims) — Tom's Hardware
-- [Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg](https://news.google.com/rss/articles/CBMimgFBVV95cUxQMDFtNGhiWnZ1TUtJU2FBS3NmbkJjVmNkaVNyMXYtV3h1M3QtaEtqM252d0ZuYUhueXNWWFFNVXBrM2p4eXNyTTJ4c1k1ZjlXSnRoblcxSUE4LWdHMVdwX0UyQzNUSGFQb1dhTzd6cmozVncySWdiSHdOckxKd1UwR215UVpJMEJ1dHJEempEeXpkMXNxQ1BxN2RB?oc=5) — Yahoo Finance
+- [US lawmakers blast Nvidia despite new move to fight chip smuggling](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5) — Reuters
+- [China’s Strategy in the Race for AI Chip Supremacy](https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2loMnFVdTE3ZFVhcHhLeHdfQWxRczNsNGZFUmZKa0UxdUVOb3NLQUhOcnRuQ1BVSWlXSEdydVVMVUctUnNPQ0pGNDd5X3VXa09Jc1ZMT0lVeTNiNTFlZ2k0YzgzN0pwdmV3VDk4c1VUeVpDN3F3R3BkaUpMNUFTTU9nN0hyY1VrTnh0MjNDUGJxMXFFS3RkUDBmdmMtZ2R3bU5V?oc=5) — Bloomberg.com
+- [US chip tool curbs on China could prolong memory shortages](https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html) — DIGITIMES
+- [Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling](https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5) — The New York Times
 
 ## Supply chain signals
-- [Samsung, SK Hynix, Micron to showcase AI memory at CES 2027](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html) — DIGITIMES
-- [Rapidus unveils chiplet prototype with eight HBM stacks](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html) — DIGITIMES
-- [Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports](https://www.digitimes.com/news/a20261210PD200/taiwan-exports-growth-demand-2026.html) — DIGITIMES
-- [YMTC's seven-fab plan lands on a NAND market that has already turned](https://www.digitimes.com/news/a20261210VL229/ymtc-nand-capacity-kioxia-2027.html) — DIGITIMES
+- [Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold](https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html) — DIGITIMES
+- [Samsung bets on cheaper TVs as LG goes upmarket](https://www.digitimes.com/news/a20261210VL235/samsung-sales-tv-lg-shipments.html) — DIGITIMES
+- [HBM hybrid bonding could slip to HBM5](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html) — DIGITIMES
+- [Land dispute clouds Lam Research's planned Bengaluru lab as US, Japanese chip firms deepen India bets](https://www.digitimes.com/news/a20261211VL201/karnataka-lam-research-industrial-investment-manufacturing.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5) — Bloomberg.com
-- [Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc=5) — Bloomberg.com
-- [Chinese executive charged in US Nvidia chip case says company operating normally](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5) — Reuters
-- [Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5) — Reuters
+- [Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal](https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2YyY0pkZDBnX1gxLUYycmpPdzFGZEw4TGM4aVBDRExNWTRNNTNkeHNmeEh3aUljQS1mWUpidG1DREtqVWVPQ3l1YldHWVFqNURORE9VaFhiZFg1STFhZmx0dlVUUlVELXdsaUpSQmxmUXlRclBSWGM3cG9fWGxfRWhqd2phTHlNNDhsbkwtVWl1OExyMndWVHl6TVI3c3N0aHVHVnRn?oc=5) — WSJ
+- [CUMI and Infineon to build India's largest SiC substrate wafer fab](https://www.digitimes.com/news/a20261211PR200/sic-substrate-infineon-wafer-silicon.html) — DIGITIMES
+- [Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings](https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ01GOW9xYUgxeGlYdnNPamt1ODZFMjR0cUE0c0lyeFNhby14aGE3YkZ6X2NoTzBueThNM2JjWVgyQUZDRzNqNWNiTmoxbzBSVUpEOGVMM1N4bUlDcUZjQk8wOXFvR2FqeXZSRTNERXZsVHFrZXFVY1pKZGItZUdnTExIT2VVUQ?oc=5) — The New York Times
+- [Sinbon sees semiconductor equipment demand through 2030, capex over 5x](https://www.digitimes.com/news/a20261210PD225/sinbon-equipment-2030-demand-electronic-components.html) — DIGITIMES
 
 _Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
