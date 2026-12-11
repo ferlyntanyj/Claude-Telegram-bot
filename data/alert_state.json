@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-11T17:45:34.804558+00:00",
+  "last_run_utc": "2026-12-11T18:00:55.649179+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1578,10 +1578,10 @@
       "last_attempt_utc": "2026-12-10T20:48:58.679376+00:00"
     },
     "single:AVGO": {
-      "last_attempt_utc": "2026-12-11T16:02:11.471092+00:00"
+      "last_attempt_utc": "2026-12-11T18:02:48.693959+00:00"
     },
     "single:MU": {
-      "last_attempt_utc": "2026-12-11T16:02:22.725439+00:00"
+      "last_attempt_utc": "2026-12-11T18:02:59.658554+00:00"
     },
     "single:MCHP": {
       "last_attempt_utc": "2026-12-04T20:32:10.725576+00:00"
@@ -1866,7 +1866,7 @@
       "last_attempt_utc": "2026-12-11T15:17:27.017263+00:00"
     },
     "single:HWM": {
-      "last_attempt_utc": "2026-11-04T15:34:15.335290+00:00"
+      "last_attempt_utc": "2026-12-11T18:03:10.597723+00:00"
     },
     "single:MPWR": {
       "last_attempt_utc": "2026-12-04T19:04:14.924641+00:00"
