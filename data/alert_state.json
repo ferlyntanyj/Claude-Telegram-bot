@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-11T08:15:37.764189+00:00",
+  "last_run_utc": "2026-12-11T08:30:47.170627+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3138,7 +3138,7 @@
       "last_attempt_utc": "2026-11-05T08:40:13.214475+00:00"
     },
     "single:CCC.L": {
-      "last_attempt_utc": "2026-11-25T15:32:37.522206+00:00"
+      "last_attempt_utc": "2026-12-11T08:32:45.152266+00:00"
     },
     "premarket:QCOM": {
       "last_attempt_utc": "2026-11-23T14:22:25.315782+00:00"
@@ -3774,7 +3774,7 @@
       "last_attempt_utc": "2026-11-10T08:17:17.723255+00:00"
     },
     "single:PRU.L": {
-      "last_attempt_utc": "2026-11-10T08:32:38.520838+00:00"
+      "last_attempt_utc": "2026-12-11T08:32:32.155862+00:00"
     },
     "single:BAB.L": {
       "last_attempt_utc": "2026-11-27T08:19:58.707087+00:00"
@@ -4375,6 +4375,15 @@
     },
     "single:0669.HK": {
       "last_attempt_utc": "2026-12-11T07:46:53.784012+00:00"
+    },
+    "single:SAP.DE": {
+      "last_attempt_utc": "2026-12-11T08:32:20.864320+00:00"
+    },
+    "single:WPP.L": {
+      "last_attempt_utc": "2026-12-11T08:32:56.524112+00:00"
+    },
+    "single:ABDN.L": {
+      "last_attempt_utc": "2026-12-11T08:33:07.430063+00:00"
     }
   }
 }
