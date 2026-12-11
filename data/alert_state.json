@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-11T15:15:38.500763+00:00",
+  "last_run_utc": "2026-12-11T15:30:45.875930+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1851,7 +1851,7 @@
       "last_attempt_utc": "2026-12-07T15:03:28.278943+00:00"
     },
     "single:CVNA": {
-      "last_attempt_utc": "2026-11-23T20:38:38.641178+00:00"
+      "last_attempt_utc": "2026-12-11T15:32:56.966370+00:00"
     },
     "single:IDXX": {
       "last_attempt_utc": "2026-11-02T19:04:29.742581+00:00"
@@ -2685,7 +2685,7 @@
       "last_attempt_utc": "2026-11-05T19:23:53.644690+00:00"
     },
     "single:DAL": {
-      "last_attempt_utc": "2026-11-23T20:40:39.648168+00:00"
+      "last_attempt_utc": "2026-12-11T15:32:46.093452+00:00"
     },
     "single:GRMN": {
       "last_attempt_utc": "2026-11-04T20:22:56.971642+00:00"
@@ -4387,6 +4387,9 @@
     },
     "premarket:PFG": {
       "last_attempt_utc": "2026-12-11T11:47:38.582846+00:00"
+    },
+    "single:BP.L": {
+      "last_attempt_utc": "2026-12-11T15:32:34.787106+00:00"
     }
   }
 }
