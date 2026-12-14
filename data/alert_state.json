@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-14T14:15:32.999129+00:00",
+  "last_run_utc": "2026-12-14T14:30:43.809059+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2085,7 +2085,7 @@
       "last_attempt_utc": "2026-11-03T12:34:01.573667+00:00"
     },
     "single:BAYN.DE": {
-      "last_attempt_utc": "2026-12-14T12:32:32.920836+00:00"
+      "last_attempt_utc": "2026-12-14T14:32:40.003511+00:00"
     },
     "single:APH": {
       "last_attempt_utc": "2026-12-01T19:02:25.139944+00:00"
