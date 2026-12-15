@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-15T17:00:48.979195+00:00",
+  "last_run_utc": "2026-12-15T17:15:35.261131+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1920,7 +1920,7 @@
       "last_attempt_utc": "2026-12-14T14:48:28.807947+00:00"
     },
     "single:DDOG": {
-      "last_attempt_utc": "2026-12-14T19:16:38.957663+00:00"
+      "last_attempt_utc": "2026-12-15T17:16:21.527086+00:00"
     },
     "single:SHW": {
       "last_attempt_utc": "2026-11-04T18:38:07.058102+00:00"
