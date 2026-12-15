@@ -1,27 +1,27 @@
-# US Market Morning Brief -- 14 Dec 2026, 22:38 SGT
+# US Market Morning Brief -- 16 Dec 2026, 03:42 SGT
 
 ## Markets
-- [The Wall Street Strategists Who Called a Chaotic Year in Stocks](https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1dpT1RlOFBmRHB6ams0X1VHQXVRSmpaM2F4eS1SM19nQ3RYYVpHYmJJN0F0MGdSc2N5SS1kY1VVZjhuOFNMbFBJN2JqM2lRZDY3aWNFeFpkN282ak1wSW0xWjVnSHY5Tkk1YlUyN3doYXBjbHpaT2lBYy1uM2tYYVlZbWM1Z1pSUlowSmx1dDZscG5kMGNKVG1vMndmbkFPX1MxYVJrb0ZZcDhMeVdLeFoydFk?oc=5) — Bloomberg
-- [AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says](https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html) — CNBC Top News
-- [AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds](https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html) — CNBC Top News
-- [Meta outage disrupts Instagram, Facebook and WhatsApp](https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html) — CNBC Top News
+- [S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5) — Reuters
+- [Apple starts shipping first U.S.-made Mac minis from Houston](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html) — CNBC Top News
+- [Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory](https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html) — CNBC Top News
+- [Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [Market Drop: Quit Bashing the Fed, and Look at AI Again](https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFFUZVNUVUxQVGVIdHF3bnZVZkNZeWR6TllOTHFLbkxvX2w3T0tRRlh0cWZUZXNYRlF6S3lSam1IY1Y1T1Vvb2c0MWtsOUVzWG1CNUR0NFd6bVpfQ1JldUwxY0Q3THJ3dy1ONXFURG1uSkE5b2NuUXB5ZENtbGMteG5qczBsNWNLWlVDR1JOcnNYWk9pZG1GZU5BekFvRWMtNzcteHFEdW1rcTlucE5N?oc=5) — Bloomberg
-- [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) — CNBC Finance
-- [Fed's Warsh may not be able to avoid the Cook case much longer](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) — CNBC Economy
-- [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) — CNBC Economy
+- [New York Fed President Williams points to more rate hikes, cites AI's impact](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) — CNBC Finance
+- [10-year Treasury yield slides as traders once again seek safety from equity sell-off](https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html) — CNBC Top News
+- [Federal Reserve independence triumphs over Donald Trump](https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5) — Financial Times
+- [Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now](https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html) — CNBC Top News
 
 ## Stocks & earnings
-- [US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5) — Bloomberg
-- [U.S. Futures Rise Ahead of Busy Week for Central Bank Rate Decisions](https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5) — WSJ
-- [US Stocks Set to Rebound as Investors Brace for Oracle Earnings](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5) — Bloomberg
-- [Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates](https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html) — CNBC Top News
+- [US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap](https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5) — Bloomberg.com
+- [Oracle pops 10% as analysts applaud earnings momentum](https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html) — CNBC Top News
+- [Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system](https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html) — CNBC Top News
+- [Santoli: How the stock market lost its mojo instead of getting a normal year-end bid](https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html) — CNBC Top News
 
 ## Geopolitics
-- [Canadians Want Carney to Wait Out Trump on Trade, Poll Shows](https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3psdzBuZ2d4R3h2T3NDa1BrQk5RV0IxX3h4TUp1M2xqckhLR0o5V240RGxEd1Z5d1dBTmJRS2lSOHVGU1o5SDkxVHN2R0cwcXhERzlzQnA4VWdwbG9mX3pZdlZTeGp4Z1Q1RGtSVWI3Zkd6dHF3LUNvVS15WUlfcmRVTUlqcm9KelJ0aG9Ybl9CWFhPWEpwMFoyWVNuSS04TjY3ZklTLUZzMnpvY0xB?oc=5) — Bloomberg
-- [US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5) — Bloomberg
-- [Trump Says US, India Nearing Trade Agreement Ahead of G20](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcll1MHBIYkNsd0dNdGNiWFRoTTU1OV9JdzJ4cTN0dnlnbDJCNzM1dWEtRUU5eURCTDJwUlkxZDNPNS12UnFHWnNUSGZXeTBQN0FTSE1yRzFGcGdXNUtDcmI3LUEzcElDY1k3emJkQ1hrOHhsUWZKdzlJdXdjVGQtUGFBQ21tZWFyLVZUWElhTHdpNDh2MWdnaGlXRVBhRUZNMVJuZmthUC15Rm8?oc=5) — Bloomberg
-- [Vietnam to cut tariffs on US industrial goods to zero, US trade chief says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5) — Reuters
+- [World leaders chart independent course at Trump's G20 summit](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5) — Reuters
+- [India, US agree to trade deal, targeting $500 billion in trade by 2030](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5) — Reuters
+- [India, US finalise interim trade deal: what's in it for both sides?](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5) — Reuters
+- [Western leaders confront Putin over Ukraine war at Trump’s G20 summit](https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html) — CNBC Top News
 
-_Sources: Google News + CNBC + Fed feeds (16 headlines, 72h window)._
+_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
