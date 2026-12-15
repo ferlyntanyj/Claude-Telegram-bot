@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-15T16:30:41.805326+00:00",
+  "last_run_utc": "2026-12-15T16:45:36.813934+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1566,7 +1566,7 @@
       "last_attempt_utc": "2026-12-08T20:32:41.290607+00:00"
     },
     "single:ORCL": {
-      "last_attempt_utc": "2026-12-15T14:46:25.460603+00:00"
+      "last_attempt_utc": "2026-12-15T16:46:30.618287+00:00"
     },
     "single:ETN": {
       "last_attempt_utc": "2026-12-01T19:16:46.249800+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-10T20:33:40.132500+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-10T20:18:18.278960+00:00"
+      "last_attempt_utc": "2026-12-15T16:46:41.743141+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-15T16:31:54.873612+00:00"
