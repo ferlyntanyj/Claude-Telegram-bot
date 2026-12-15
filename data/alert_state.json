@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-15T14:30:42.322254+00:00",
+  "last_run_utc": "2026-12-15T14:45:33.961063+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1566,7 +1566,7 @@
       "last_attempt_utc": "2026-12-08T20:32:41.290607+00:00"
     },
     "single:ORCL": {
-      "last_attempt_utc": "2026-12-14T14:47:43.509704+00:00"
+      "last_attempt_utc": "2026-12-15T14:46:25.460603+00:00"
     },
     "single:ETN": {
       "last_attempt_utc": "2026-12-01T19:16:46.249800+00:00"
@@ -2322,7 +2322,7 @@
       "last_attempt_utc": "2026-11-27T05:27:45.695119+00:00"
     },
     "single:HEI.DE": {
-      "last_attempt_utc": "2026-12-15T12:32:24.851628+00:00"
+      "last_attempt_utc": "2026-12-15T14:46:36.387464+00:00"
     },
     "single:WEIR.L": {
       "last_attempt_utc": "2026-12-02T11:48:14.987159+00:00"
