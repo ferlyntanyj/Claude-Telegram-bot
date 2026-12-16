@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-16T16:00:40.071163+00:00",
+  "last_run_utc": "2026-12-16T16:15:29.751042+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-10T20:33:40.132500+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-15T16:46:41.743141+00:00"
+      "last_attempt_utc": "2026-12-16T16:16:17.848258+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-15T16:31:54.873612+00:00"
@@ -3966,7 +3966,7 @@
       "last_attempt_utc": "2026-11-20T15:18:19.488537+00:00"
     },
     "single:FICO": {
-      "last_attempt_utc": "2026-11-20T15:18:32.381324+00:00"
+      "last_attempt_utc": "2026-12-16T16:16:28.842272+00:00"
     },
     "single:HLMA.L": {
       "last_attempt_utc": "2026-11-24T08:32:22.144723+00:00"
