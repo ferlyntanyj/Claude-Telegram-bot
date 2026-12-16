@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-16T20:01:01.585526+00:00",
+  "last_run_utc": "2026-12-16T20:15:51.513368+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3966,7 +3966,7 @@
       "last_attempt_utc": "2026-11-20T15:18:19.488537+00:00"
     },
     "single:FICO": {
-      "last_attempt_utc": "2026-12-16T18:16:44.031184+00:00"
+      "last_attempt_utc": "2026-12-16T20:17:10.484602+00:00"
     },
     "single:HLMA.L": {
       "last_attempt_utc": "2026-11-24T08:32:22.144723+00:00"
