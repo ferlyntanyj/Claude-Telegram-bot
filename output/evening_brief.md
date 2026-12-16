@@ -1,20 +1,22 @@
-# Asia Market Evening Brief -- 16 Dec 2026, 12:45 SGT
+# Asia Market Evening Brief -- 17 Dec 2026, 03:55 SGT
 
 ## Macro & policy
+- [Indonesia raises rates for fifth time this year as rupiah slumps](https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps) — Nikkei Asia
 - [Japan records trade deficit for 7th month in a row in November](https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november) — Nikkei Asia
 - [Fed tightening dims outlook for another US-Japan yen intervention](https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention) — Nikkei Asia
 - [Japan bond yields fall as foreign investors reassess fiscal risks](https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks) — Nikkei Asia
-- [Foreigners are bringing Japan's bonds in from the cold](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWN4SEZpV1RoUjdTNUVxeUFRSzI1cGNuQWNwMHVmZlFuWEExck91cXdBSmxibnd6T0xKMWxYdXNnVDBlSHU4WW5xYkFpSDQzZ2k3OVlfMTZSQ0w2aXluRDU2M0Z6RzlLZzhmNl9NVzFBNjVZZGFNS0dBaHBGLTVYV0ZpclkyVzJPTzR3c2p3MDVDTy15?oc=5) — Reuters
-- [Japan exports growth in November sharply misses estimates, imports overshoot expectations](https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html) — CNBC Asia Markets
+- [Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah](https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5) — Reuters
 
 ## Markets
-- [South Korea’s Kospi drops as Asian stock sell-off deepens on rate, AI worries](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQczBnNWJXMVZRN1d3Y3V3Y0RCUFcxa3R0aVZ6TkZHN0cyMnhsSjNSVFh0ckJNOERvcFA0cThvZjNxQU5LdkdZWDFtWkFvWS1oWjJzbk9EejdxSVpDMGJkcEUxQVl4X0VybzRKaUZPaGd1SHVQd1JFa0dRNC1Xd25VUjdnV0RQa2M0dDV3bEhlWWt2NGZWT1BxLVBfQ0VjdGtzNXo0cXFFT29rR2pzVTJ6MmkybTRNOUxFYmJORkI5SVZJb1VfLWVySDEyZjlvdkVrMV9WeEtWZzIwRWs?oc=5) — The Business Times
+- [JPMorgan, Bank of America to help finance US chip plants, Nikkei reports](https://www.channelnewsasia.com/business/jpmorgan-bank-america-help-finance-us-chip-plants-nikkei-reports-6721186) — CNA Business
+- [All that glitters: BOK, other central banks ramp up gold purchases despite price slump](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFJ0cFY3LThtVmZ2TzBOR1ZZTUNYZ1dXSDFVSjQxV3NMRHc1MDVZNGgwQ1RSUVZpQVkyczVZei1kUlRBeFo4S3RCejlCbElmTkozeC1wbHZBakFhLXZfaXJQZDNabzNncVQ5WVprcTF4NlV5blFmbVVPUkpwYUFIWUtEejN6bHdoLWdzdTBhZ2hEdUViS29ZdS1VUjQzTVZaRnRtRXcwTC1XTjhnRUNSQXNnMEpxRWwyRHllcEZwT2EzSkF4UkdiLWpyNkpUSE9xVjRNQnNrYTk?oc=5) — Korea JoongAng Daily
+- [Korea among 10 markets under U.S. congressional scrutiny over suspected Nvidia chip diversion to China](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEdxMklENkNGakRQaFFtelJkd1lwallvai1IQmUyMThuREQ2R2ZLeXczdVF3VzhwRWRZR1ZXMXZhX0VuUWRuZWFNV0x6X29rdEZ5d3pEamFsckc3R0YtVE9Od2ViUVZvREo4Smt2QkNOS19BRFN1MW9mV296dHdGd0ZzZGZnREM1Mllqb1JYeEJRRlNHX2dHTGwwdTBnQktxNURvak5EbE5VMHBTS0o2UnpJTVhRV25rT3U0VWluVVlRY0VwS09wbFJNQzY2YTFBZ1JMdnJQU3FCaXpkaFhVVGMweko?oc=5) — Korea JoongAng Daily
 
 ## Geopolitics
-- [China-Exposed Japan Chip Gear Stocks at Risk on US Trade Curbs](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmFUQV85Q2I1am1RRnQ2WThYV1MteDlwaGFTOWdMQVc0cmNLdHVzdWdKMDc3cVIxMm0zOVZtSldmSm1kdHl5bE5PdGJSQkZlQ0U4eF9YWVpxWDV3ZVY2WkxJdUdwNHVCY0R4ZjZFVDJFcFdseE5KUm1yNWRnX0pJaUIwcmRLalNRSnpkMDd0S3ZCMjNNVTNFa2Z4TlVzT3dfckFBQ2h2R3hxU0tzQjByZHhEQQ?oc=5) — Bloomberg
+- [G20 leaders diverge from Trump, US and China discuss trade](https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5) — Reuters
+- [Taiwan and Japan sign strategic economic deal amid China tensions](https://asia.nikkei.com/economy/trade/taiwan-and-japan-sign-strategic-economic-deal-amid-china-tensions) — Nikkei Asia
+- [Trump and Xi pledge chip cooperation at final summit of year, China says](https://asia.nikkei.com/spotlight/trump-xi-summit/trump-and-xi-pledge-chip-cooperation-at-final-summit-of-year-china-says) — Nikkei Asia
 - [Singapore's Bridge Data Centres enters Japan amid US chip curbs](https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs) — Nikkei Asia
-- [The U.S. Has the Chips but China Controls the Robots](https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEZ5ZzhMYWxPckdjSXF0dmRxYzZoUWxBZjI3LWc5NXVNT3lRZ1R2QXZ2LVN4U1U1bmh3M2ptczRmUHBOS21KbDhuQXlpcDZScHZQNV9YLTJiREVWMWJFLVJFdW4wYzRZUGxFT1JTUnpleUlPazZxVGtHZlctWmt0VHc1UWdzbUE?oc=5) — The New York Times
-- [The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China](https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5) — The New York Times
-- [North Korea’s Kim opens factory and shopping mall near Chinese border](https://www.straitstimes.com/asia/east-asia/north-koreas-kim-opens-factory-and-shopping-mall-near-chinese-border) — The Straits Times
+- [China jails South Korean chip engineer for 8 years on espionage charges, daughter says](https://www.straitstimes.com/asia/east-asia/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says) — The Straits Times
 
-_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (11 headlines, 14h window)._
+_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (13 headlines, 14h window)._
