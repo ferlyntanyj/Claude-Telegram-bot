@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-16T14:30:43.875842+00:00",
+  "last_run_utc": "2026-12-16T14:45:35.778842+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1893,7 +1893,7 @@
       "last_attempt_utc": "2026-11-02T18:47:48.931660+00:00"
     },
     "single:STX": {
-      "last_attempt_utc": "2026-12-14T15:32:55.389258+00:00"
+      "last_attempt_utc": "2026-12-16T14:46:46.526586+00:00"
     },
     "single:CSGP": {
       "last_attempt_utc": "2026-11-24T19:38:09.845374+00:00"
@@ -1917,7 +1917,7 @@
       "last_attempt_utc": "2026-12-10T18:17:25.806002+00:00"
     },
     "single:WDC": {
-      "last_attempt_utc": "2026-12-14T14:48:28.807947+00:00"
+      "last_attempt_utc": "2026-12-16T14:46:57.625854+00:00"
     },
     "single:DDOG": {
       "last_attempt_utc": "2026-12-15T19:31:19.851654+00:00"
@@ -1947,7 +1947,7 @@
       "last_attempt_utc": "2026-12-11T16:32:15.124355+00:00"
     },
     "single:SNDK": {
-      "last_attempt_utc": "2026-12-14T14:48:39.806403+00:00"
+      "last_attempt_utc": "2026-12-16T14:47:09.043844+00:00"
     },
     "single:QAN.AX": {
       "last_attempt_utc": "2026-11-10T23:17:03.784284+00:00"
@@ -2097,7 +2097,7 @@
       "last_attempt_utc": "2026-12-14T14:49:13.832859+00:00"
     },
     "single:FLEX": {
-      "last_attempt_utc": "2026-12-15T19:31:30.762415+00:00"
+      "last_attempt_utc": "2026-12-16T14:47:40.981673+00:00"
     },
     "single:FISV": {
       "last_attempt_utc": "2026-12-08T16:32:44.354075+00:00"
@@ -2583,13 +2583,13 @@
       "last_attempt_utc": "2026-11-24T15:33:40.346552+00:00"
     },
     "single:TER": {
-      "last_attempt_utc": "2026-12-11T18:47:53.120814+00:00"
+      "last_attempt_utc": "2026-12-16T14:47:19.974854+00:00"
     },
     "single:DXCM": {
       "last_attempt_utc": "2026-12-03T19:18:46.061760+00:00"
     },
     "single:JBL": {
-      "last_attempt_utc": "2026-11-24T20:03:55.446096+00:00"
+      "last_attempt_utc": "2026-12-16T14:48:01.963658+00:00"
     },
     "single:SOLV": {
       "last_attempt_utc": "2026-11-04T18:52:12.268010+00:00"
@@ -3189,7 +3189,7 @@
       "last_attempt_utc": "2026-12-03T19:17:38.757719+00:00"
     },
     "single:LRCX": {
-      "last_attempt_utc": "2026-12-10T18:32:34.162493+00:00"
+      "last_attempt_utc": "2026-12-16T14:46:35.626074+00:00"
     },
     "single:CRWD": {
       "last_attempt_utc": "2026-12-08T17:17:19.000052+00:00"
