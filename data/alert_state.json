@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-17T15:30:45.005442+00:00",
+  "last_run_utc": "2026-12-17T15:44:38.928279+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2139,7 +2139,7 @@
       "last_attempt_utc": "2026-12-10T20:33:40.132500+00:00"
     },
     "single:COIN": {
-      "last_attempt_utc": "2026-12-16T16:16:17.848258+00:00"
+      "last_attempt_utc": "2026-12-17T15:46:10.355679+00:00"
     },
     "single:ILMN": {
       "last_attempt_utc": "2026-12-16T20:02:09.413862+00:00"
