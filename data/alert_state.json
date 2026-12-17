@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-17T12:15:39.489293+00:00",
+  "last_run_utc": "2026-12-17T12:30:47.054137+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4438,6 +4438,9 @@
     },
     "premarket:ACN": {
       "last_attempt_utc": "2026-12-17T12:17:28.264689+00:00"
+    },
+    "premarket:FDS": {
+      "last_attempt_utc": "2026-12-17T12:31:51.245380+00:00"
     }
   }
 }
