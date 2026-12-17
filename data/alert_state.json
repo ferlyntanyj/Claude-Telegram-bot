@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-17T09:15:37.992008+00:00",
+  "last_run_utc": "2026-12-17T09:30:47.032757+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4429,6 +4429,9 @@
     },
     "premarket:LEN": {
       "last_attempt_utc": "2026-12-17T09:03:53.004640+00:00"
+    },
+    "premarket:TKO": {
+      "last_attempt_utc": "2026-12-17T09:33:05.335502+00:00"
     }
   }
 }
