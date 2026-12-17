@@ -1545,7 +1545,7 @@
       "last_move_asof": "2026-10-30"
     }
   },
-  "last_run_utc": "2026-12-17T20:00:08.551334+00:00",
+  "last_run_utc": "2026-12-17T20:15:36.380553+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1593,7 +1593,7 @@
       "last_attempt_utc": "2026-12-17T19:17:31.801938+00:00"
     },
     "single:KLAC": {
-      "last_attempt_utc": "2026-12-17T18:02:28.527090+00:00"
+      "last_attempt_utc": "2026-12-17T20:18:16.355078+00:00"
     },
     "single:FCX": {
       "last_attempt_utc": "2026-11-24T15:48:23.104911+00:00"
@@ -1611,7 +1611,7 @@
       "last_attempt_utc": "2026-10-30T18:17:46.698990+00:00"
     },
     "single:ADI": {
-      "last_attempt_utc": "2026-11-26T19:17:07.285586+00:00"
+      "last_attempt_utc": "2026-12-17T20:18:46.472780+00:00"
     },
     "sector:internet content information": {
       "last_attempt_utc": "2026-10-30T18:48:23.166905+00:00"
@@ -2478,7 +2478,7 @@
       "last_attempt_utc": "2026-11-04T20:35:25.424122+00:00"
     },
     "single:TPL": {
-      "last_attempt_utc": "2026-11-05T15:00:29.990804+00:00"
+      "last_attempt_utc": "2026-12-17T20:20:16.828106+00:00"
     },
     "single:LEN": {
       "last_attempt_utc": "2026-11-04T20:38:26.543544+00:00"
@@ -2712,7 +2712,7 @@
       "last_attempt_utc": "2026-11-04T17:43:13.054309+00:00"
     },
     "single:APO": {
-      "last_attempt_utc": "2026-12-17T18:18:00.985737+00:00"
+      "last_attempt_utc": "2026-12-17T20:19:16.583258+00:00"
     },
     "single:OXY": {
       "last_attempt_utc": "2026-11-04T17:45:51.226966+00:00"
@@ -3234,7 +3234,7 @@
       "last_attempt_utc": "2026-12-08T20:47:32.719600+00:00"
     },
     "single:AMAT": {
-      "last_attempt_utc": "2026-12-17T18:17:00.559841+00:00"
+      "last_attempt_utc": "2026-12-17T20:17:44.607209+00:00"
     },
     "single:MS": {
       "last_attempt_utc": "2026-11-05T18:21:15.846252+00:00"
@@ -3282,7 +3282,7 @@
       "last_attempt_utc": "2026-11-05T19:31:10.496630+00:00"
     },
     "single:AXON": {
-      "last_attempt_utc": "2026-12-10T19:18:40.331682+00:00"
+      "last_attempt_utc": "2026-12-17T20:19:46.700194+00:00"
     },
     "single:IP": {
       "last_attempt_utc": "2026-12-08T16:02:19.821888+00:00"
