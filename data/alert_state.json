@@ -1581,7 +1581,7 @@
       "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T15:45:39.679349+00:00",
+  "last_run_utc": "2026-12-18T16:00:49.127905+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4447,6 +4447,9 @@
     },
     "sector:travel services": {
       "last_attempt_utc": "2026-12-18T15:43:16.021932+00:00"
+    },
+    "single:DRI": {
+      "last_attempt_utc": "2026-12-18T16:02:29.355895+00:00"
     }
   }
 }
