@@ -23338,5 +23338,46 @@
       "look_out": "With no named catalyst, the key question is follow-through: whether this is a one-session rotation or the start of a sustained sector re-rating. Watch for confirming volume and whether the move extends into smaller-cap or analog names beyond the leaders already listed.",
       "memory": "Per our own tracking data, 12 other names in the Semiconductors group have triggered this same alert over the last 180 days, indicating that broad-based semiconductor sector spikes of this kind are a recurring pattern in the current tracking window rather than a one-off anomaly."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T03:31:37.587444+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "1303.TW",
+      "company": "Nan Ya Plastics",
+      "pct": -6.264501160092806,
+      "last": 202.0,
+      "prev": 215.5,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "JBL",
+        "company": "Jabil",
+        "pct": 7.16024828154147
+      },
+      {
+        "ticker": "FLEX",
+        "company": "Flex Ltd.",
+        "pct": 6.980732011884672
+      },
+      {
+        "ticker": "GLW",
+        "company": "Corning Inc.",
+        "pct": 6.061181691302209
+      }
+    ],
+    "analysis": {
+      "business_model": "Nan Ya Plastics is a major Taiwanese producer of PET (polyethylene terephthalate) resins, a key feedstock for beverage and food packaging, with revenue driven by global resin sales to bottle and film converters.",
+      "sentiment": "Bearish - large idiosyncratic selloff while all tracked peers surge",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade/downgrade, or regulatory action) is identified in the available data. The price action is a standalone -6.3% intraday decline that diverges sharply from peer gains, pointing to a name-specific event not captured in headline sources.",
+      "read_across": "The fact that Jabil, Flex, and Corning are all up 6-7% while Nan Ya falls suggests no sector-wide shock; any read-across is limited to other Asian resin/packaging names that may share the same idiosyncratic catalyst. The broader Electronic Components group showing 10 names triggering alerts in 180 days signals elevated dispersion and volatility across the group.",
+      "look_out": "Watch for a clarifying corporate announcement or analyst note within the next session to explain the divergence; absence of follow-through in the next day's open would suggest an overnight order-flow or index-rebalance event rather than fundamental deterioration.",
+      "memory": "This ticker triggered the same alert twice in our own tracking over the last 180 days, most recently on 2026-10-07 (+8.4%), and 10 other Electronic Components names also triggered during that window, indicating this is a recurring high-volatility name within an active group rather than a one-off event."
+    }
   }
 ]
