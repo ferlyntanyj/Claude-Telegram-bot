@@ -23789,5 +23789,46 @@
       "look_out": "With no identifiable driver, the key question is follow-through: whether the next session sustains the move or sees mean reversion, particularly if no further sector-wide catalyst emerges.",
       "memory": "This ticker has triggered this alert 2x in the last 180 days in our own tracking, most recently 2026-10-30 (-6.4%), and 10 other names in the Software – Infrastructure group have also triggered it over the same window, indicating this is a recurring intra-sector volatility pattern rather than a one-off shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T16:17:02.922310+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "pct": 7.41308002721095,
+      "last": 185.97500610351562,
+      "prev": 173.13999938964844,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "9984.T",
+        "company": "Softbank Group Corp.",
+        "pct": 11.23207647371216
+      },
+      {
+        "ticker": "CMCSA",
+        "company": "Comcast",
+        "pct": 4.169923995819058
+      },
+      {
+        "ticker": "TMUS",
+        "company": "T-Mobile US",
+        "pct": 3.6873750191734445
+      }
+    ],
+    "analysis": {
+      "business_model": "Charter Communications is one of the largest residential broadband and cable television providers in the United States, generating revenue primarily from subscriber fees for internet, TV, and phone services.",
+      "sentiment": "Bullish - sector-wide telecom rally with no single-name catalyst identified",
+      "why_moved": "No specific catalyst is identified in the provided data; this is a price-move-only alert. Charter surged 7.4% intraday alongside broad moves across telecom peers, suggesting a sector-wide flow rather than a company-specific event.",
+      "read_across": "The move is clearly sector-wide: Softbank Group +11.2%, Comcast +4.2%, and T-Mobile US +3.7% all moved in the same direction, indicating a broad telecom/broadband trade rather than an isolated name.",
+      "look_out": "With no identifiable catalyst, the key question is whether this sector-wide move has follow-through or fades; watch for any late-breaking news that could explain the broad bid.",
+      "memory": "Our own tracking shows 5 other names in the Telecom Services group have triggered this same alert over the last 180 days, suggesting recurring sector-wide moves in this group rather than an isolated event."
+    }
   }
 ]
