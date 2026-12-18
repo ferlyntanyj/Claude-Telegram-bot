@@ -207,14 +207,25 @@ LLM_MODEL = "qwen/qwen3.8-27b"
 # more headroom than the old single-paragraph LLM_SIGNIFICANCE_MAX_TOKENS=300.
 # Sector-wide alerts' prompt also grows with related-coverage context
 # (gather_related_headlines), so this has a bit of margin beyond that.
-# Trimmed from 800 -> 500 on 2026-09-22, then 500 -> 350 on 2026-10-30: six
-# short fields plus JSON punctuation realistically run ~200-300 tokens:
-# this is a ceiling against a runaway response, not the normal length, so
-# the cut mainly shrinks the worst case rather than typical usage -- the
-# real per-call lever is the prompt's own instruction text (trimmed
-# alongside this in write_analysis) and, far more, the number of calls
-# made at all (see SINGLE_STOCK_MOVE_PCT above).
-LLM_ANALYSIS_MAX_TOKENS = 350
+# Trimmed from 800 -> 500 on 2026-09-22, then 500 -> 350 on 2026-10-30 to
+# cut token use -- raised back to 900 on 2026-12-18 after that 350 cut
+# turned out to silently break EVERY alert for ~7 weeks straight
+# (output/major_news_alert_log.json stopped updating the exact day of the
+# cut; confirmed via live GitHub Actions logs: every qualifying alert
+# failing with Groq's json_object mode itself rejecting the call --
+# json_validate_failed, empty failed_generation -- before any content ever
+# came back). Root cause: LLM_MODEL is a reasoning model, and
+# max_completion_tokens is spent on its HIDDEN reasoning tokens before any
+# visible JSON content, even at reasoning_effort="low" -- 350 total wasn't
+# enough headroom to also finish a full six-field JSON object once
+# reasoning ate into it, where the pre-reasoning-model 500 had been. This
+# is a ceiling against a runaway response, not the normal length (six short
+# fields plus JSON punctuation is ~200-300 tokens of VISIBLE content), but
+# it has to cover the invisible reasoning spend too, which doesn't shrink
+# just because this field does -- the real token-use lever is the prompt's
+# own instruction text (trimmed separately in write_analysis) and, far
+# more, the number of calls made at all (see SINGLE_STOCK_MOVE_PCT above).
+LLM_ANALYSIS_MAX_TOKENS = 900
 # Free tier is 8,000 tokens/minute (verified via Groq's docs 2026-09-15) --
 # tighter than the 30 requests/minute cap once each call's ~700-token max
 # output plus its prompt is counted. Confirmed 2026-09-18: the price-first

@@ -488,15 +488,36 @@ def _run_completion(prompt, cfg, max_tokens, json_object=False):
     empty-content check below treats that failure mode the same as a 429
     (retry, then raise) rather than silently returning nothing, which
     write_analysis's caller would otherwise treat as a normal empty
-    result rather than a failure."""
+    result rather than a failure.
+
+    Also retries on BadRequestError/json_validate_failed -- confirmed
+    2026-12-18: this is a DIFFERENT failure mode from the empty-content one
+    above (Groq's own server-side json_object validation rejects the call
+    before any response comes back at all, with an empty failed_generation,
+    rather than returning a response with empty .content) and was
+    previously not retried, silently killing every qualifying alert for
+    about 7 weeks straight (output/major_news_alert_log.json stopped
+    updating 2026-10-30, the same day LLM_ANALYSIS_MAX_TOKENS was cut
+    500->350 -- too tight a budget for this reasoning model, which spends
+    part of max_completion_tokens on hidden reasoning before any visible
+    JSON, left it cut off mid-object on this model/prompt combination
+    essentially every time). See LLM_ANALYSIS_MAX_TOKENS for the other half
+    of this fix -- more headroom, not just a retry on failure.
+
+    Previously, on the FINAL attempt, a RateLimitError (caught, not
+    re-raised, just flagged via a `rate_limited` bool) fell through to a
+    bare `raise` several lines below with no exception still in flight,
+    which crashed with "RuntimeError: No active exception to reraise"
+    instead of the real RateLimitError -- fixed here by holding the actual
+    exception object and re-raising IT, not a bare `raise`."""
     import time as _time
 
-    from groq import RateLimitError
+    from groq import BadRequestError, RateLimitError
 
     client = _llm_client()
     extra = {"response_format": {"type": "json_object"}} if json_object else {}
+    last_exc = None
     for attempt in range(cfg.LLM_RATE_LIMIT_MAX_RETRIES + 1):
-        rate_limited = False
         try:
             resp = client.chat.completions.create(
                 model=cfg.LLM_MODEL,
@@ -508,14 +529,13 @@ def _run_completion(prompt, cfg, max_tokens, json_object=False):
             content = resp.choices[0].message.content
             if content and content.strip():
                 return content
-        except RateLimitError:
-            rate_limited = True
+            last_exc = RuntimeError(f"{cfg.LLM_MODEL} returned empty content")
+        except (RateLimitError, BadRequestError) as e:
+            last_exc = e
         if attempt < cfg.LLM_RATE_LIMIT_MAX_RETRIES:
             _time.sleep(cfg.LLM_RATE_LIMIT_RETRY_SECONDS * (attempt + 1))
             continue
-        if rate_limited:
-            raise
-        raise RuntimeError(f"{cfg.LLM_MODEL} returned empty content after retries")
+        raise last_exc
 
 
 def _extract_json_object(text):
