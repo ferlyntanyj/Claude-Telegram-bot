@@ -23502,5 +23502,46 @@
       "look_out": "Watch whether the move holds into the close and whether Nan Ya Plastics follows the same trajectory, which would confirm a sub-sector theme. Also monitor whether other Electronic Components names in the group trigger similar alerts in the near term.",
       "memory": "This ticker has triggered this alert 4 times in the last 180 days, most recently on 2026-10-05 with a +7.6% move, indicating elevated two-way volatility rather than a one-off event. 10 other names in the Electronic Components group have also triggered this alert in the same window, suggesting a broadly active tape across the group."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T13:17:44.824364+00:00",
+    "type": "single_stock",
+    "headline": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlZhcUhqcXhleW9oRm53OHVVejBJaHFaNUtmVVBnMnhhLS1ucElIbFZsZWxWcVo0YTYyalNmc2lxRFVZOUhqaEVoVExheW5wYmhvb3psTExFNGdrYndPNGt3V2JYOGxELVBsYk82aU1xU0xZc1VfOE9kemVSc1htbFFn0gGHAUFVX3lxTE5pa2NzV3VpUWhFT3lwaTQtOFhuV0plRjdMVDg4ZWloV0dmUy1UZlpDU1Q2MTd0RkVRLWdIWWdtYkMwN1dfbDQyWjVIN2VLVXNCR2h3M04wXzFZWDY4cV9lRElMWVBjTVlXM1Fka0g4NkxuM2Q4ekVReFZQeXNjTVJYRHhZWGFBSQ?oc=5",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "DRI",
+      "company": "Darden Restaurants",
+      "pct": 6.2001147,
+      "last": 246.2462,
+      "prev": 231.51,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CMG",
+        "company": "Chipotle Mexican Grill",
+        "pct": -2.453465748299255
+      },
+      {
+        "ticker": "SBUX",
+        "company": "Starbucks",
+        "pct": 2.1568414231000865
+      },
+      {
+        "ticker": "6862.HK",
+        "company": "Haidilao",
+        "pct": 1.6965979526269548
+      }
+    ],
+    "analysis": {
+      "business_model": "Darden Restaurants is a full-service restaurant operator whose revenue is driven by a portfolio of casual dining brands, with Olive Garden cited here as the key growth contributor.",
+      "sentiment": "Bullish - 6% sales rise and Olive Garden recovery driving strong upside",
+      "why_moved": "The price move was driven by a reported 6% increase in sales, with the headline explicitly attributing the gain to Olive Garden's bounce back. No broader catalyst (guidance, M&A, upgrade) is stated beyond this sales figure.",
+      "read_across": "Peer reaction was mixed—Chipotle fell 2.5% while Starbucks gained 2.2% and Haidilao rose 1.7%—suggesting the move is company-specific to Darden's Olive Garden recovery rather than a broad restaurant-sector bid.",
+      "look_out": "Watch whether the Olive Garden sales recovery shows follow-through in subsequent periods, as the 'bounce back' framing implies prior softness that could recur if demand normalizes.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]

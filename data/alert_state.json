@@ -1558,9 +1558,14 @@
       "last_alert_utc": "2026-12-18T03:46:28.060960+00:00",
       "last_move_pct": 9.915014164305958,
       "last_move_asof": "2026-12-18"
+    },
+    "premarket:DRI": {
+      "last_alert_utc": "2026-12-18T13:17:44.814119+00:00",
+      "last_move_pct": 6.2001147,
+      "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-18T13:00:46.234928+00:00",
+  "last_run_utc": "2026-12-18T13:15:34.751167+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
