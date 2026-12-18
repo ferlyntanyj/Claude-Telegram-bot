@@ -1581,7 +1581,7 @@
       "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T15:30:43.084054+00:00",
+  "last_run_utc": "2026-12-18T15:41:54.660694+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4444,6 +4444,9 @@
     },
     "sector:computer hardware": {
       "last_attempt_utc": "2026-12-18T04:03:24.877842+00:00"
+    },
+    "sector:travel services": {
+      "last_attempt_utc": "2026-12-18T15:43:16.021932+00:00"
     }
   }
 }
