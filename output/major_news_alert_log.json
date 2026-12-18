@@ -23666,5 +23666,46 @@
       "look_out": "With no identifiable catalyst, the absence of a news anchor increases the risk of a mean-reversion pullback if the sector does not sustain gains on follow-through volume.",
       "memory": "Our own tracking shows 10 other names in the Software - Infrastructure group triggered this same alert within the last 180 days, indicating this type of sector-wide identity/security rally recurs with moderate frequency in our dataset."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T15:19:25.653693+00:00",
+    "type": "single_stock",
+    "headline": "Norwegian Cruise Line Holdings Ltd. stock rises Thursday, still underperforms market",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSTFLSXVyV0lVZDlVLWU4VWtwY3Q0VEhidzM2MUZNUHJ1TThGMXJvZzNmRldFdnBiQzl1UEJ0eVhSY0tVQmFsWlc1c05TQUthcXZZVS1jVTJBV2F3LUlFcUxRVGZYc0kwTmphYkpqR2liaTJOdEYtUjBXbmk3UWFwUzUzRWNhR09NQXNlNGRacjBFVHRrcnptS3Fka3Z4XzhPNnc3bXBEMzlIOEhNVnhoV1NsVFZJVGI0VUdxanp5OFVuSTZPMUhxSGJ4SUhFNlFBTkRnSTQzWVkwQQ?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line Holdings",
+      "pct": 6.112937418363851,
+      "last": 19.354999542236328,
+      "prev": 18.239999771118164,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CCL",
+        "company": "Carnival Corporation",
+        "pct": 5.998637422387998
+      },
+      {
+        "ticker": "RCL",
+        "company": "Royal Caribbean Group",
+        "pct": 4.946594732845466
+      },
+      {
+        "ticker": "BKNG",
+        "company": "Booking Holdings",
+        "pct": 0.9817060295224334
+      }
+    ],
+    "analysis": {
+      "business_model": "Norwegian Cruise Line Holdings operates a fleet of cruise ships and generates revenue primarily from passenger ticket sales and onboard spending (dining, entertainment, excursions).",
+      "sentiment": "Mixed - strong sector bounce but still lagging the broader market",
+      "why_moved": "No specific catalyst is stated in the provided text. The move is sector-wide: all three major cruise lines rallied in tandem (NCLH +6.1%, CCL +6.0%, RCL +4.9%), pointing to a broad sentiment shift in the cruise/travel group rather than an idiosyncratic event.",
+      "read_across": "The near-uniform gains across CCL and RCL confirm a sector-level move, while Booking Holdings' smaller +1.0% gain suggests the ripple is concentrated in the cruise operators themselves rather than flowing broadly into travel-booking intermediaries.",
+      "look_out": "The headline's emphasis on 'still underperforms market' means the key question is whether the rally can close the gap on relative performance or fades back to underperformance; absence of a named catalyst makes follow-through on volume a key tell.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
