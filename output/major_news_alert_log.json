@@ -23953,5 +23953,46 @@
       "look_out": "With no stated catalyst, the key follow-through risk is whether the +6.3% intraday gain holds at close or reverts, and whether any post-close commentary or analyst note confirms a fundamental driver.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T18:01:40.564445+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "RCL",
+      "company": "Royal Caribbean Group",
+      "pct": 6.291522785276715,
+      "last": 326.3999938964844,
+      "prev": 307.0799865722656,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CCL",
+        "company": "Carnival Corporation",
+        "pct": 7.038174926101615
+      },
+      {
+        "ticker": "NCLH",
+        "company": "Norwegian Cruise Line Holdings",
+        "pct": 6.38706650299441
+      },
+      {
+        "ticker": "BKNG",
+        "company": "Booking Holdings",
+        "pct": 2.904657230123764
+      }
+    ],
+    "analysis": {
+      "business_model": "Royal Caribbean Group operates a fleet of cruise ships and generates revenue primarily from selling passenger voyage packages, onboard expenditures (dining, excursions, retail), and ancillary services at sea and in port.",
+      "sentiment": "Bullish - sector-wide cruise rally with no single named catalyst",
+      "why_moved": "No specific news story or corporate event is identified in the source material. The move appears to be a sector-wide flow, as all major cruise and travel peers rose in tandem (CCL +7.0%, NCLH +6.4%, BKNG +2.9%).",
+      "read_across": "Carnival (+7.0%) and Norwegian (+6.4%) outperformed RCL (+6.3%), indicating the rally was not company-specific but a broad leisure-travel sentiment play extending to Booking Holdings (+2.9%).",
+      "look_out": "With no identifiable fundamental catalyst, the move carries elevated reversal risk if it proves to be pure positioning or algorithmic flow. Watch whether the price holds above prior close on volume or fades intraday.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
