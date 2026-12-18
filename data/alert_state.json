@@ -1597,7 +1597,7 @@
       "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T20:15:31.115471+00:00",
+  "last_run_utc": "2026-12-18T20:30:36.833116+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4453,7 +4453,10 @@
       "last_attempt_utc": "2026-12-18T19:47:45.347063+00:00"
     },
     "single:DRI": {
-      "last_attempt_utc": "2026-12-18T18:16:53.969760+00:00"
+      "last_attempt_utc": "2026-12-18T20:32:15.741133+00:00"
+    },
+    "sector:aerospace defense": {
+      "last_attempt_utc": "2026-12-18T20:33:21.756094+00:00"
     }
   }
 }
