@@ -1585,9 +1585,14 @@
       "last_alert_utc": "2026-12-18T16:17:02.912193+00:00",
       "last_move_pct": 7.41308002721095,
       "last_move_asof": "2026-12-18"
+    },
+    "single:AXON": {
+      "last_alert_utc": "2026-12-18T17:17:03.245076+00:00",
+      "last_move_pct": 6.313166405857817,
+      "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T17:00:48.549167+00:00",
+  "last_run_utc": "2026-12-18T17:15:57.930347+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3292,9 +3297,6 @@
     },
     "single:AMCR": {
       "last_attempt_utc": "2026-11-05T19:31:10.496630+00:00"
-    },
-    "single:AXON": {
-      "last_attempt_utc": "2026-12-17T20:19:46.700194+00:00"
     },
     "single:IP": {
       "last_attempt_utc": "2026-12-08T16:02:19.821888+00:00"
