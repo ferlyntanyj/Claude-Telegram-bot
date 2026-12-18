@@ -23379,5 +23379,46 @@
       "look_out": "Watch for a clarifying corporate announcement or analyst note within the next session to explain the divergence; absence of follow-through in the next day's open would suggest an overnight order-flow or index-rebalance event rather than fundamental deterioration.",
       "memory": "This ticker triggered the same alert twice in our own tracking over the last 180 days, most recently on 2026-10-07 (+8.4%), and 10 other Electronic Components names also triggered during that window, indicating this is a recurring high-volatility name within an active group rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T03:46:28.071052+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2395.TW",
+      "company": "Advantech",
+      "pct": 9.915014164305958,
+      "last": 776.0,
+      "prev": 706.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "P",
+        "company": "Everpure",
+        "pct": 11.884756337403113
+      },
+      {
+        "ticker": "SNDK",
+        "company": "Sandisk",
+        "pct": 11.866263995416993
+      },
+      {
+        "ticker": "STX",
+        "company": "Seagate Technology",
+        "pct": 11.13891606353996
+      }
+    ],
+    "analysis": {
+      "business_model": "Advantech designs and manufactures embedded computers, industrial IoT gateways, and edge computing hardware used in manufacturing, logistics, and communications infrastructure.",
+      "sentiment": "Bullish - broad computer hardware sector rally, no single negative catalyst",
+      "why_moved": "No specific news story or catalyst is identified; this is a price-only move. The broad rise across multiple computer hardware and storage names (Everpure +11.9%, Sandisk +11.9%, Seagate +11.1%) suggests a sector-level flow or sentiment shift rather than a company-specific event.",
+      "read_across": "The simultaneous move across Advantech, Everpure, Sandisk, and Seagate points to a group-wide computer hardware/storage rally rather than an isolated name, implying rotation or demand optimism flowing through the sector simultaneously.",
+      "look_out": "Whether follow-through appears in the next session to confirm sector conviction, and whether any confirming catalyst (earnings, guidance, or macro data) emerges to anchor the move beyond a one-day spike.",
+      "memory": "Our own tracking shows 11 other names in the Computer Hardware group have triggered the same alert over the last 180 days, indicating this type of group-wide intraday surge is a recurring pattern in the sector rather than a one-off event."
+    }
   }
 ]
