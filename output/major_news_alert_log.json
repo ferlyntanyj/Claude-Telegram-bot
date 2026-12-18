@@ -23707,5 +23707,87 @@
       "look_out": "The headline's emphasis on 'still underperforms market' means the key question is whether the rally can close the gap on relative performance or fades back to underperformance; absence of a named catalyst makes follow-through on volume a key tell.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T15:33:11.002456+00:00",
+    "type": "single_stock",
+    "headline": "Carnival Corp. Ltd. stock outperforms competitors on strong trading day",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTlNLUk1kaU4ya0FXdWZxYmhZSkFNTEFKTkFUZTY1WHllcXQzUE1OSFl6SzA5RnoxYnNnaGdwTWE4RUNhblVFcUU1M1F0a3dzZk1RRmtKWXMwUmRjQ1ZEbjFKSGdoZ2N5bTY3Z3l6SzZEN1RndDhzbGRsR3VKRWZYaGFZVXVkSm45dEJiYzZBbTNlZ2l3UkdIMnpXVXRVVTVtajhjOXFleW1YSGZLNm5EMWIzWE51eXgtMFBMNjBwMVVtX1RRQ0RXNkhweGtQV1NQeS1MVHNSejVWMXREVUcyVQ?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CCL",
+      "company": "Carnival Corporation",
+      "pct": 6.328899972111368,
+      "last": 31.1968994140625,
+      "prev": 29.34000015258789,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "NCLH",
+        "company": "Norwegian Cruise Line Holdings",
+        "pct": 6.4692999999058864
+      },
+      {
+        "ticker": "RCL",
+        "company": "Royal Caribbean Group",
+        "pct": 5.2803919384218245
+      },
+      {
+        "ticker": "BKNG",
+        "company": "Booking Holdings",
+        "pct": 1.389917998297352
+      }
+    ],
+    "analysis": {
+      "business_model": "Carnival Corporation operates a fleet of cruise ships, generating revenue primarily from passenger bookings and onboard spending. It is one of the largest cruise line operators globally, alongside peers Norwegian Cruise Line and Royal Caribbean cited here.",
+      "sentiment": "Bullish - entire cruise sector rallying broadly on the day",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade, regulatory action) is stated in the provided text. The move appears to be a sector-wide rally, with all major cruise peers up 5–7% and broader travel (BKNG) also positive but more modestly.",
+      "read_across": "Norwegian Cruise Line (+6.5%) and Royal Caribbean (+5.3%) are moving in lockstep, indicating a sector-wide bid rather than a company-specific catalyst. Booking Holdings (+1.4%) confirms positive travel sentiment but at a far smaller magnitude, suggesting the flow is concentrated in cruise names specifically.",
+      "look_out": "Watch whether the cruise sector rally holds into the next session or fades, as no identifiable fundamental catalyst was provided to anchor the move. The divergence between cruise names and broader travel (BKNG) is a key signal to monitor.",
+      "memory": "No clear historical parallel comes to mind."
+    }
+  },
+  {
+    "alert_utc": "2026-12-18T15:33:11.002476+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "FFIV",
+      "company": "F5, Inc.",
+      "pct": 6.39583090589031,
+      "last": 470.1099853515625,
+      "prev": 441.8500061035156,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "FTNT",
+        "company": "Fortinet",
+        "pct": 8.585917109950604
+      },
+      {
+        "ticker": "CRWD",
+        "company": "CrowdStrike",
+        "pct": 8.46121666530597
+      },
+      {
+        "ticker": "PANW",
+        "company": "Palo Alto Networks",
+        "pct": 7.146080175198244
+      }
+    ],
+    "analysis": {
+      "business_model": "F5, Inc. designs and sells application delivery and network security solutions, including hardware appliances and software for load balancing, traffic management, and securing enterprise applications.",
+      "sentiment": "Bullish - broad security infrastructure sector rally with no single named catalyst",
+      "why_moved": "No specific catalyst is identified in the available data; the price move is a sector-wide flow with all major network security names rallying in tandem (Fortinet +8.6%, CrowdStrike +8.5%, Palo Alto +7.1%), suggesting a group-level bid rather than company-specific news.",
+      "read_across": "The entire Software – Infrastructure / network security peer group is moving in lockstep at 7–9% gains, indicating a sector-wide re-rate or institutional flow into the group rather than an idiosyncratic event.",
+      "look_out": "With no identifiable driver, the key question is follow-through: whether the next session sustains the move or sees mean reversion, particularly if no further sector-wide catalyst emerges.",
+      "memory": "This ticker has triggered this alert 2x in the last 180 days in our own tracking, most recently 2026-10-30 (-6.4%), and 10 other names in the Software – Infrastructure group have also triggered it over the same window, indicating this is a recurring intra-sector volatility pattern rather than a one-off shock."
+    }
   }
 ]

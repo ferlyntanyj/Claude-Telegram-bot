@@ -1521,9 +1521,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:FFIV": {
-      "last_alert_utc": "2026-10-30T15:33:29.586021+00:00",
-      "last_move_pct": -6.438120961485938,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-18T15:33:10.988668+00:00",
+      "last_move_pct": 6.39583090589031,
+      "last_move_asof": "2026-12-18"
     },
     "sector:drug manufacturers general": {
       "last_alert_utc": "2026-10-30T15:33:30.368976+00:00",
@@ -1574,9 +1574,14 @@
       "last_alert_utc": "2026-12-18T15:19:25.640670+00:00",
       "last_move_pct": 6.112937418363851,
       "last_move_asof": "2026-12-18"
+    },
+    "single:CCL": {
+      "last_alert_utc": "2026-12-18T15:33:10.457811+00:00",
+      "last_move_pct": 6.328899972111368,
+      "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T15:15:39.334779+00:00",
+  "last_run_utc": "2026-12-18T15:30:43.084054+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1945,7 +1950,7 @@
       "last_attempt_utc": "2026-12-17T19:18:02.015415+00:00"
     },
     "single:WDC": {
-      "last_attempt_utc": "2026-12-17T19:19:32.444504+00:00"
+      "last_attempt_utc": "2026-12-18T15:32:02.186301+00:00"
     },
     "single:DDOG": {
       "last_attempt_utc": "2026-12-17T18:47:15.794290+00:00"
@@ -2738,9 +2743,6 @@
     },
     "single:OXY": {
       "last_attempt_utc": "2026-11-04T17:45:51.226966+00:00"
-    },
-    "single:CCL": {
-      "last_attempt_utc": "2026-11-05T18:30:46.712723+00:00"
     },
     "single:ARES": {
       "last_attempt_utc": "2026-11-23T16:35:34.391654+00:00"
@@ -4283,9 +4285,6 @@
     },
     "single:BIIB": {
       "last_attempt_utc": "2026-12-03T19:18:23.700630+00:00"
-    },
-    "single:FFIV": {
-      "last_attempt_utc": "2026-12-16T19:47:37.463872+00:00"
     },
     "single:IBM": {
       "last_attempt_utc": "2026-12-08T20:04:22.509343+00:00"
