@@ -23830,5 +23830,46 @@
       "look_out": "With no identifiable catalyst, the key question is whether this sector-wide move has follow-through or fades; watch for any late-breaking news that could explain the broad bid.",
       "memory": "Our own tracking shows 5 other names in the Telecom Services group have triggered this same alert over the last 180 days, suggesting recurring sector-wide moves in this group rather than an isolated event."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T16:31:37.011634+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CHTR",
+      "company": "Charter Communications",
+      "pct": 6.670903946213347,
+      "last": 184.69000244140625,
+      "prev": 173.13999938964844,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CMCSA",
+        "company": "Comcast",
+        "pct": 4.561468153552162
+      },
+      {
+        "ticker": "TMUS",
+        "company": "T-Mobile US",
+        "pct": 3.942994847525716
+      },
+      {
+        "ticker": "VZ",
+        "company": "Verizon",
+        "pct": 2.197232514725189
+      }
+    ],
+    "analysis": {
+      "business_model": "Charter Communications is a residential broadband and cable television provider in the United States, with revenue primarily driven by gigabit internet subscriptions and video services to consumer households.",
+      "sentiment": "Bullish - broad sector rally, no downside catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action, or upgrade) is stated in the available data. The move is a sector-wide bid with all major US cable and wireless names rising simultaneously, suggesting a group-level flow or index rebalancing rather than a company-specific event.",
+      "read_across": "Comcast (+4.6%), T-Mobile (+3.9%), and Verizon (+2.2%) are all meaningfully higher, indicating a broad bid across US Telecom Services rather than a single-stock story. The move implies investors are repositioning into the entire domestic telecom/cable complex at once.",
+      "look_out": "With no named catalyst on record, the key risk is a fade if the move proves to be a one-day flow spike without follow-through. Watch for whether peers hold gains into the next session and whether any news emerges that explains the sector-wide bid.",
+      "memory": "CHTR triggered this same alert once in the prior 180 days (2026-12-18, +7.4%), and five other Telecom Services names also fired within that window, indicating this is a recurring pattern of sharp intraday sector-wide spikes rather than a isolated event."
+    }
   }
 ]

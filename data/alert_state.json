@@ -286,8 +286,9 @@
       "last_move_pct": -6.5654964
     },
     "sector:telecom services": {
-      "last_alert_utc": "2026-09-21T09:32:45.300435+00:00",
-      "last_move_pct": -2.5916503943220315
+      "last_alert_utc": "2026-12-18T16:31:36.999398+00:00",
+      "last_move_pct": 3.0701136811254526,
+      "last_move_asof": "2026-12-18"
     },
     "single:CCH.L": {
       "last_alert_utc": "2026-09-21T07:03:19.415359+00:00",
@@ -1586,7 +1587,7 @@
       "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T16:15:30.942557+00:00",
+  "last_run_utc": "2026-12-18T16:30:52.003157+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1596,9 +1597,6 @@
     },
     "single:GPN": {
       "last_attempt_utc": "2026-12-10T20:33:52.497288+00:00"
-    },
-    "sector:telecom services": {
-      "last_attempt_utc": "2026-10-30T18:34:08.100731+00:00"
     },
     "sector:medical instruments supplies": {
       "last_attempt_utc": "2026-10-30T18:34:19.398244+00:00"
