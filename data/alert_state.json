@@ -602,8 +602,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:CRWD": {
-      "last_alert_utc": "2026-09-21T19:03:11.012121+00:00",
-      "last_move_pct": 5.011573308643613
+      "last_alert_utc": "2026-12-18T14:50:10.114180+00:00",
+      "last_move_pct": 6.727499299083006,
+      "last_move_asof": "2026-12-18"
     },
     "sector:software infrastructure": {
       "last_alert_utc": "2026-10-30T14:18:41.189650+00:00",
@@ -1100,9 +1101,9 @@
       "last_move_asof": "2026-10-16"
     },
     "single:PANW": {
-      "last_alert_utc": "2026-10-23T19:55:07.820487+00:00",
-      "last_move_pct": 7.246703552246991,
-      "last_move_asof": "2026-10-23"
+      "last_alert_utc": "2026-12-18T14:50:09.564212+00:00",
+      "last_move_pct": 6.063436012563561,
+      "last_move_asof": "2026-12-18"
     },
     "single:TLKM.JK": {
       "last_alert_utc": "2026-10-27T07:47:27.948031+00:00",
@@ -1563,9 +1564,14 @@
       "last_alert_utc": "2026-12-18T13:17:44.814119+00:00",
       "last_move_pct": 6.2001147,
       "last_move_asof": null
+    },
+    "single:OKTA": {
+      "last_alert_utc": "2026-12-18T14:50:10.813896+00:00",
+      "last_move_pct": 7.270475423467793,
+      "last_move_asof": "2026-12-18"
     }
   },
-  "last_run_utc": "2026-12-18T14:30:37.764196+00:00",
+  "last_run_utc": "2026-12-18T14:45:36.597429+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1601,7 +1607,7 @@
       "last_attempt_utc": "2026-12-17T19:47:22.005601+00:00"
     },
     "single:MU": {
-      "last_attempt_utc": "2026-12-16T18:46:55.093613+00:00"
+      "last_attempt_utc": "2026-12-18T14:46:55.539435+00:00"
     },
     "single:MCHP": {
       "last_attempt_utc": "2026-12-17T20:33:14.130219+00:00"
@@ -1964,7 +1970,7 @@
       "last_attempt_utc": "2026-12-11T16:32:15.124355+00:00"
     },
     "single:SNDK": {
-      "last_attempt_utc": "2026-12-17T17:03:13.923339+00:00"
+      "last_attempt_utc": "2026-12-18T14:48:18.905389+00:00"
     },
     "single:QAN.AX": {
       "last_attempt_utc": "2026-11-10T23:17:03.784284+00:00"
@@ -2144,7 +2150,7 @@
       "last_attempt_utc": "2026-11-03T20:04:21.520204+00:00"
     },
     "single:MRNA": {
-      "last_attempt_utc": "2026-12-17T19:20:02.574534+00:00"
+      "last_attempt_utc": "2026-12-18T14:48:53.978669+00:00"
     },
     "single:FIX": {
       "last_attempt_utc": "2026-12-10T20:33:40.132500+00:00"
@@ -2540,7 +2546,7 @@
       "last_attempt_utc": "2026-12-10T20:33:27.660552+00:00"
     },
     "single:RDDT": {
-      "last_attempt_utc": "2026-11-16T19:49:10.221562+00:00"
+      "last_attempt_utc": "2026-12-18T14:50:08.936734+00:00"
     },
     "single:JKHY": {
       "last_attempt_utc": "2026-12-08T18:17:20.007760+00:00"
@@ -3193,14 +3199,8 @@
     "single:TSLA": {
       "last_attempt_utc": "2026-12-07T19:35:23.574801+00:00"
     },
-    "single:PANW": {
-      "last_attempt_utc": "2026-12-03T19:17:38.757719+00:00"
-    },
     "single:LRCX": {
       "last_attempt_utc": "2026-12-17T19:48:03.943052+00:00"
-    },
-    "single:CRWD": {
-      "last_attempt_utc": "2026-12-08T17:17:19.000052+00:00"
     },
     "single:QCOM": {
       "last_attempt_utc": "2026-12-17T18:17:30.766780+00:00"
@@ -3732,9 +3732,6 @@
     },
     "single:HONA": {
       "last_attempt_utc": "2026-11-27T20:17:57.642063+00:00"
-    },
-    "single:OKTA": {
-      "last_attempt_utc": "2026-12-15T18:31:53.207792+00:00"
     },
     "single:BEN": {
       "last_attempt_utc": "2026-11-09T20:36:46.755248+00:00"

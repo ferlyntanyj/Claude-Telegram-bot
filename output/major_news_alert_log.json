@@ -23543,5 +23543,128 @@
       "look_out": "Watch whether the Olive Garden sales recovery shows follow-through in subsequent periods, as the 'bounce back' framing implies prior softness that could recur if demand normalizes.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T14:50:10.826286+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "PANW",
+      "company": "Palo Alto Networks",
+      "pct": 6.063436012563561,
+      "last": 494.2449951171875,
+      "prev": 465.989990234375,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "pct": 7.270475423467793
+      },
+      {
+        "ticker": "CRWD",
+        "company": "CrowdStrike",
+        "pct": 6.727499299083006
+      },
+      {
+        "ticker": "FTNT",
+        "company": "Fortinet",
+        "pct": 5.905954064990637
+      }
+    ],
+    "analysis": {
+      "business_model": "Palo Alto Networks designs and sells network security platforms, primarily next-generation firewalls and cloud security products that protect enterprise networks from threats.",
+      "sentiment": "Bullish - broad cybersecurity sector rally with multiple peers surging",
+      "why_moved": "No specific catalyst is identified in the available data; the move appears to be a sector-wide flow, with PANW up 6.1% alongside Okta, CrowdStrike, and Fortinet all gaining 5–7% in the same session.",
+      "read_across": "The breadth of the move—OKTA +7.3%, CRWD +6.7%, FTNT +5.9%—suggests a thematic cybersecurity buying rotation rather than a company-specific event, implicating the entire Software-Infrastructure group.",
+      "look_out": "Watch for follow-through in the next session to distinguish a one-day sector rotation from a sustained re-rating; also monitor whether volume confirms institutional participation.",
+      "memory": "PANW has triggered this same alert twice in our tracking over the last 180 days, most recently on 2026-10-23 (+7.2%), and 9 other names in the Software-Infrastructure group have done so in the same window, indicating this is a recurring pattern of sharp intraday sector moves rather than an isolated event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-18T14:50:10.826307+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "pct": 6.727499299083006,
+      "last": 257.32000732421875,
+      "prev": 241.10000610351562,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "pct": 7.270475423467793
+      },
+      {
+        "ticker": "PANW",
+        "company": "Palo Alto Networks",
+        "pct": 6.063436012563561
+      },
+      {
+        "ticker": "FTNT",
+        "company": "Fortinet",
+        "pct": 5.905954064990637
+      }
+    ],
+    "analysis": {
+      "business_model": "CrowdStrike provides cloud-native endpoint protection, threat detection, and response solutions, with revenue driven by subscription-based security platform subscriptions across enterprise customers.",
+      "sentiment": "Bullish - broad software infrastructure sector rally with no single catalyst",
+      "why_moved": "No specific catalyst was identified; this is a price move only. The entire Software - Infrastructure group rallied in unison (9 other names triggered the same alert), pointing to a sector-wide flow or rotation rather than a company-specific event.",
+      "read_across": "Okta (+7.3%), Palo Alto Networks (+6.1%), and Fortinet (+5.9%) all spiked in tandem, confirming a broad bid across the security and infrastructure software complex rather than an idiosyncratic move.",
+      "look_out": "With no identifiable fundamental catalyst, watch for follow-through versus a mean-reversion fade in the next session, and monitor whether a sector-level driver (e.g., macro risk-on, index rebalancing) emerges to sustain the move.",
+      "memory": "CRWD has triggered this alert once in our tracking over the last 180 days (2026-09-21, +5.0%), and 9 other names in the Software - Infrastructure group have also triggered in the same window, indicating this is a recurring sector-wide pattern rather than a one-off shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-18T14:50:10.826311+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "OKTA",
+      "company": "Okta, Inc.",
+      "pct": 7.270475423467793,
+      "last": 228.23939514160156,
+      "prev": 212.77000427246094,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CRWD",
+        "company": "CrowdStrike",
+        "pct": 6.727499299083006
+      },
+      {
+        "ticker": "PANW",
+        "company": "Palo Alto Networks",
+        "pct": 6.063436012563561
+      },
+      {
+        "ticker": "FTNT",
+        "company": "Fortinet",
+        "pct": 5.905954064990637
+      }
+    ],
+    "analysis": {
+      "business_model": "Okta provides cloud-based identity and access management, enabling organizations to authenticate users and control access to their applications and systems.",
+      "sentiment": "Bullish - broad identity/security sector rally without a specific catalyst identified",
+      "why_moved": "No specific news catalyst is identified for this move. The price action appears to be a sector-wide rotation, with CrowdStrike (+6.7%), Palo Alto Networks (+6.1%), and Fortinet (+5.9%) all posting comparable gains.",
+      "read_across": "The breadth across major identity and cybersecurity names suggests a sector-level re-rating rather than an idiosyncratic event, implying the move is driven by flows or repositioning rather than company-specific news.",
+      "look_out": "With no identifiable catalyst, the absence of a news anchor increases the risk of a mean-reversion pullback if the sector does not sustain gains on follow-through volume.",
+      "memory": "Our own tracking shows 10 other names in the Software - Infrastructure group triggered this same alert within the last 180 days, indicating this type of sector-wide identity/security rally recurs with moderate frequency in our dataset."
+    }
   }
 ]
