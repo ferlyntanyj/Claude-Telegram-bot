@@ -23297,5 +23297,46 @@
       "look_out": "Without a named catalyst, the key risk is that this is a one-day sector rotation that fails to follow through; watch whether the moves hold into the next session and whether any fundamental news emerges to anchor the price action.",
       "memory": "Our tracking shows 10 other names in the Computer Hardware group have triggered this same alert over the last 180 days, indicating this is a recurring pattern of sector-wide moves rather than a unique shock; the cluster cadence suggests the group is in a period of elevated volatility and correlated positioning."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T02:31:26.075386+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 7.205882352941173,
+      "last": 729.0,
+      "prev": 680.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "NVDA",
+        "company": "Nvidia",
+        "pct": 11.753735915511253
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "pct": 11.603032028246062
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": 11.377340245230073
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek is a fabless semiconductor company that designs and sells connectivity, audio, and networking chips, including WiFi modules, Ethernet controllers, and audio codecs used in consumer electronics and computing devices.",
+      "sentiment": "Bullish - broad semiconductor sector rally with peers up 11-12%",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, regulatory action) is stated in the available text. The move appears to be a sector-wide flow, with peers Nvidia +11.8%, AMD +11.6%, and Monolithic Power Systems +11.4% all surging in the same window.",
+      "read_across": "The magnitude of peer moves (NVDA +11.8%, AMD +11.6%, MPWR +11.4%) indicates a broad bid across the semiconductor group rather than a single-name event, suggesting the move is category-level and likely to affect the full supply chain.",
+      "look_out": "With no named catalyst, the key question is follow-through: whether this is a one-session rotation or the start of a sustained sector re-rating. Watch for confirming volume and whether the move extends into smaller-cap or analog names beyond the leaders already listed.",
+      "memory": "Per our own tracking data, 12 other names in the Semiconductors group have triggered this same alert over the last 180 days, indicating that broad-based semiconductor sector spikes of this kind are a recurring pattern in the current tracking window rather than a one-off anomaly."
+    }
   }
 ]
