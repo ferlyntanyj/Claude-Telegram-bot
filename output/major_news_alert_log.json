@@ -23420,5 +23420,87 @@
       "look_out": "Whether follow-through appears in the next session to confirm sector conviction, and whether any confirming catalyst (earnings, guidance, or macro data) emerges to anchor the move beyond a one-day spike.",
       "memory": "Our own tracking shows 11 other names in the Computer Hardware group have triggered the same alert over the last 180 days, indicating this type of group-wide intraday surge is a recurring pattern in the sector rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-18T04:03:26.170579+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2408.TW",
+      "company": "Nanya Technology",
+      "pct": -6.929133858267722,
+      "last": 295.5,
+      "prev": 317.5,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "NVDA",
+        "company": "Nvidia",
+        "pct": 11.753735915511253
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "pct": 11.603032028246062
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": 11.377340245230073
+      }
+    ],
+    "analysis": {
+      "business_model": "Nanya Technology is a DRAM (dynamic random-access memory) chip manufacturer, one of the world's largest suppliers of memory chips used in computing, mobile, and networking applications.",
+      "sentiment": "Bearish - sharp divergence from surging US AI semiconductor peers",
+      "why_moved": "No specific catalyst is identified; the source notes this is a price move only. Nanya fell 6.9% intraday while US AI compute names like NVDA (+11.8%), AMD (+11.6%), and MPWR (+11.4%) surged simultaneously, suggesting a sharp divergence rather than a broad sector sell-off.",
+      "read_across": "The divergence between Nanya's sharp decline and double-digit gains in US AI-focused semis points to rotation away from memory/DRAM names or a Taiwan-specific headwind, rather than a sector-wide event. Other DRAM players would be the natural peers to check for similar weakness.",
+      "look_out": "Watch whether the US AI semi rally follows through or reverses, which would clarify whether this is a rotation out of memory into compute or a standalone Nanya-specific event. DRAM spot pricing trends would also be a key near-term signal.",
+      "memory": "This ticker has triggered this alert 3 times in the last 180 days, most recently on 2026-10-19 (-5.7%), and 12 other Semiconductors group names have also triggered it in the same window, indicating this name and sector are prone to repeated sharp single-day drawdowns."
+    }
+  },
+  {
+    "alert_utc": "2026-12-18T04:03:26.170611+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3008.TW",
+      "company": "Largan",
+      "pct": -6.191588785046731,
+      "last": 4015.0,
+      "prev": 4280.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": -7.424593967517401
+      },
+      {
+        "ticker": "JBL",
+        "company": "Jabil",
+        "pct": 7.16024828154147
+      },
+      {
+        "ticker": "FLEX",
+        "company": "Flex Ltd.",
+        "pct": 6.980732011884672
+      }
+    ],
+    "analysis": {
+      "business_model": "Largan Precision designs and manufactures precision optical lenses and camera modules, primarily for smartphones and consumer electronics, with its core revenue driven by mobile phone camera module shipments.",
+      "sentiment": "Bearish - sharp intraday drop with no stated catalyst",
+      "why_moved": "No specific catalyst is identified in the available data; this is a price-action alert only. The stock fell 6.2% intraday to 4,015 TWD from a prior close of 4,280 TWD, while fellow optical/precision component name Nan Ya Plastics also dropped 7.4%, suggesting a possible idiosyncratic or sub-sector flow rather than a broad electronics move.",
+      "read_across": "The divergence between Largan and Nan Ya Plastics (both down) versus Jabil (+7.2%) and Flex (+7.0%) (both up) suggests the pressure is concentrated in precision optics and materials sub-segments rather than spanning the broader Electronic Components group or contract manufacturing.",
+      "look_out": "Watch whether the move holds into the close and whether Nan Ya Plastics follows the same trajectory, which would confirm a sub-sector theme. Also monitor whether other Electronic Components names in the group trigger similar alerts in the near term.",
+      "memory": "This ticker has triggered this alert 4 times in the last 180 days, most recently on 2026-10-05 with a +7.6% move, indicating elevated two-way volatility rather than a one-off event. 10 other names in the Electronic Components group have also triggered this alert in the same window, suggesting a broadly active tape across the group."
+    }
   }
 ]
