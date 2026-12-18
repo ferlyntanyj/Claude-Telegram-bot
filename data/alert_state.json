@@ -1565,7 +1565,7 @@
       "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-18T13:30:43.302356+00:00",
+  "last_run_utc": "2026-12-18T13:45:37.976232+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3170,7 +3170,7 @@
       "last_attempt_utc": "2026-11-05T12:19:07.640111+00:00"
     },
     "premarket:SNDK": {
-      "last_attempt_utc": "2026-12-07T12:47:47.251619+00:00"
+      "last_attempt_utc": "2026-12-18T13:47:23.332047+00:00"
     },
     "premarket:PH": {
       "last_attempt_utc": "2026-11-05T12:48:49.442024+00:00"
