@@ -1,13 +1,11 @@
-# Global Semiconductor Brief -- 19 Dec 2026, 23:33 SGT
+# Global Semiconductor Brief -- 20 Dec 2026, 13:30 SGT
 
-## Policy & geopolitics
-- [Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion](https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5) — Bloomberg
-- [Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling](https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5) — Yahoo Finance
+## Supply chain signals
+- [Foxconn interview, part 3: can Taiwan become quantum's TSMC?](https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months](https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex) — Tom's Hardware
-- [Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU](https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c) — Tom's Hardware
-- [Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs](https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration) — Tom's Hardware
-- [Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings — workaround needs no GPU flashing, one owner’s game went from 15–27 FPS to 69–115 FPS](https://news.google.com/rss/articles/CBMi1gJBVV95cUxNdS0za1d2Q1RKdHlqblJuMUZud0t4emlreUU3cUNTdFo4WlRIcUN2UEloYTJ3c2lycnRHMjRQaUxlZnBEQXZnYWdfSEpudk1INkM1Wk9Vajg1eDNSOFYwajc3SmlCUnhGZFRORWJjUW5lUFh6NXJzTVJxSGphQWxHejJYQnJabWZwYzdab1ZEamVRTHdDVVY1XzB4emtlQkROXzlSU2ZEVXc0d3VKMlhsbS1UZzhFSG9zZXFWekxNS3E1NWJzTUgzSDdNWWdzWllQb1FyV2pLWDBpdm14S3dQdWhNei1NV2dTeV8ya250SDBsRUNzZ2JXeU5aZE1MNGtYcDJWYWh6cEhMYXNFbVg5c0djS2JBTXkyZzdmcEh1dDd0ZHYwWmYwV0RJY3NMZDJ6VWxsdnV3UGxkQVNKZk9kTkFheFJ1aXN0REZ3TEgycFhiNElWOGc?oc=5) — Tom's Hardware
+- [Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1XRTNLUFZ4MTZBOXc5aG5vcm84bW5fenZZcmpNVlpLM0hCMDM0endaV25UVlM5QVM0NVFidDFKaG9uTGJJbTZGM0ptaWJvWklzTW8zcGVwR0JtU01VMlBiVGx6Mlo1OHlfUWc0M0EzVWVqOEMtRmQ0QXlLSWI3Y3V1bDdnN21OQi03REVUNXFFZmpHQU83SHln?oc=5) — Yahoo Finance
+- [How TSMC is turning Phoenix into nation's microchip capital](https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5) — Axios
+- [‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move](https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjFiUUM5YXhnaEt6NG1oOGV3UVkwamlXQ2hqRWpNYW5URl9MaHRWZk9TR1JVZXVlWFlRVDdTRFZnZVFfUHZoLUgtbk9OT29yODc1SzZ5TG1mZjg4eEV1SUJvS05wNEV3SnFWWjBrZm9qUXBkRHpqbE14UjBkNkhTUVI1VGlGMzNtajQyUXY1djIxVk11QnIxbE9fdw?oc=5) — Yahoo Finance
 
-_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (6 headlines, 13h window)._
+_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (4 headlines, 13h window)._
