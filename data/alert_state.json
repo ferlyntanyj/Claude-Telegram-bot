@@ -1684,9 +1684,14 @@
       "last_alert_utc": "2026-12-21T15:47:05.782084+00:00",
       "last_move_pct": 2.0340335224886985,
       "last_move_asof": "2026-12-21"
+    },
+    "single:HAS": {
+      "last_alert_utc": "2026-12-21T17:47:36.680869+00:00",
+      "last_move_pct": -6.291714445151841,
+      "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T17:30:40.157624+00:00",
+  "last_run_utc": "2026-12-21T17:45:42.773626+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"

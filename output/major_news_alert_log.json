@@ -25378,5 +25378,41 @@
       "look_out": "The project is explicitly described as 'proposed,' so regulatory approvals, permitting timelines, and capital-commitment milestones from both Vistra and X-energy will be key near-term catalysts or risk points.",
       "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently on 2026-10-06 with a +10.2% move, indicating at least one prior nuclear-related or similarly sized positive shock to the name."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T17:47:36.694974+00:00",
+    "type": "single_stock",
+    "headline": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "HAS",
+      "company": "Hasbro",
+      "pct": -6.291714445151841,
+      "last": 105.30000305175781,
+      "prev": 112.37000274658203,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "7832.T",
+        "company": "Bandai Namco Holdings Inc.",
+        "pct": 2.241256245538903
+      },
+      {
+        "ticker": "4661.T",
+        "company": "Oriental Land Co., Ltd.",
+        "pct": 1.5845577643330389
+      }
+    ],
+    "analysis": {
+      "business_model": "Hasbro designs, manufactures, and markets toys, games, and related consumer entertainment products (e.g., board games, dolls, action figures) globally.",
+      "sentiment": "Bearish - sharp single-day drop with no stated catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action, or corporate event) is stated in the provided text for Hasbro's -6.3% decline. The price action is idiosyncratic, as same-sector peers moved in the opposite direction.",
+      "read_across": "Bandai Namco (+2.2%) and Oriental Land (+1.6%) both rose, indicating the sell-off is Hasbro-specific rather than a broader toys/leisure-sector rotation or macro driver.",
+      "look_out": "Watch whether the next trading session shows follow-through selling or a mean-reversion bounce, and whether any company-specific disclosure (guidance, product news, analyst action) emerges to explain the gap.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
