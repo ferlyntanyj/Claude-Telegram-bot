@@ -1,93 +1,94 @@
 # SGX Share Buy-Back — Per-Company Summary
 
-**As of:** 2026-12-18
-**Companies tracked:** 82
+**As of:** 2026-12-21
+**Companies tracked:** 83
 
 One row per company, alphabetical -- use Ctrl+F to jump to a specific company. "Days ago" is relative to today, not to when this page was last generated.
 
 | Company | Stock | Last buy-back date | Days ago | Buy-backs tracked | Tracked since |
 |---|---|---|---|---|---|
-| [ADDVALUE TECHNOLOGIES LTD](https://links.sgx.com/1.0.0/corporate-announcements/36N2967B15PQFASG/c034e30644237f3d2e78a7f6078746bcdfdc54910647f9e8df533c0ab308f8d3) | A31 | 2026-12-11 | 7 | 10 | 2026-08-26 |
-| [AEM HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/O0N72HLXQ350CYE9/3bfad1b2a37dd6072f4f1f2feae2a7ef79cd9fb80d8b1a03f5a9e127e7e5351f) | AWX | 2026-12-10 | 8 | 3 | 2026-09-01 |
-| [ALLIANCE HEALTHCARE GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/EQTKXLQEVE0ACDLP/6c8829cbd0087d110b11194ae55306424955adc34ec31dd4bd6ec73ae1d31ed0) | MIJ | 2026-09-11 | 98 | 9 | 2026-08-28 |
-| [ASPIAL CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/1YC6SZE5JKGI354X/b39b098e7404dbde60a33e3b7ce6c341c20143c90c9cfa6646957648e9b515e6) | A30 | 2026-12-14 | 4 | 30 | 2026-08-11 |
-| [ASPIAL LIFESTYLE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9019M0LG0R61ZN74/4b74fd73d6418d15e00e1c43d74bb3354f2ac339c9f8af60b954a39613af5b66) | 5UF | 2026-12-17 | 1 | 22 | 2026-11-12 |
-| [BOUSTEAD SINGAPORE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/XQULR9XJ80WVL6NH/a03ce8ba980f36fd4165bd4a7915f9233c009d6d5869ffd14c8661f08567ee3a) | F9D | 2026-12-17 | 1 | 15 | 2026-09-16 |
-| [CENTURION CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/B4F28E9WO2QUO1VM/05896883a6a4d664b456862ba7425d0370372db2677a4681538c09b14af96fc3) | OU8 | 2026-12-17 | 1 | 11 | 2026-11-18 |
-| [CHINA MEDICAL SYSTEM HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/EPH1GOYAMU1W0NC9/be98e94f73b8016d9bd31f4e66aa6a1459210b0db82dbd3eccc04d846f42ceb4) | 8A8 | 2026-11-26 | 22 | 2 | 2026-11-20 |
-| [CHUAN HUP HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/RUKE9RN596JUOI4U/ebb49c8844d882a771978c69c24106cc4ac0d471e6294b3c4218979d9048d229) | C33 | 2026-12-17 | 1 | 44 | 2026-08-31 |
-| [CNMC GOLDMINE HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/LTGM3ZMUB03H5EOM/a99eb27d0799adc72dd7c85269a51f4339c3fbbd5220dc9f8240a696f50482c0) | 5TP | 2026-12-17 | 1 | 24 | 2026-11-16 |
-| [COMBA TELECOM SYSTEMS HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UAEBX4M6CDKZ8ZNG/3d2bbe261559984e60a4b054a7e3ae9c54c727d4d397c551060999b6ffbff983) | STC | 2026-12-04 | 14 | 5 | 2026-11-06 |
-| [COMFORTDELGRO CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/WAN9DDV4ZUEPQDFJ/75544c09806283f15cd5e2e6cf49321010471b150bdf7237f34306f47ee50874) | C52 | 2026-12-11 | 7 | 4 | 2026-09-18 |
-| [CONCORD NEW ENERGY GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/91AZCAFHVM6CDELY/7ae121ed772ff55b3d220416223072a8d1eee3fa719a1850177485f18cd774dc) | SEG | 2026-09-08 | 101 | 3 | 2026-09-02 |
-| [CORTINA HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/W67WKRKAHJAMJWZ6/e95127096e007fce0ea31918bac035bcddd2c2ce02c22bf9b3d4059be49d1571) | C41 | 2026-09-28 | 81 | 1 | 2026-09-28 |
-| [CSC HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/A5P1L0AQRZ2QCDLS/7244d410dae03f8a551658b7ad1f7ed471a5493a3b4ebda55c07ff5542c1825c) | C06 | 2026-11-13 | 35 | 1 | 2026-11-13 |
-| [DBS GROUP HOLDINGS LTD](https://links.sgx.com/1.0.0/corporate-announcements/IP7PFL6VTEEITID4/a7ada38e6c58b01ec72e538ddfa83d719467140caaa0af828e233181750bdbf5) | D05 | 2026-12-17 | 1 | 4 | 2026-12-11 |
-| [DIGITAL CORE REIT MANAGEMENT PTE. LTD.](https://links.sgx.com/1.0.0/corporate-announcements/JOLEXVY4E902CYE8/b5d8194e7809b11fa6737542bd68c38c2e7c8efa794a791472b326d602f0bec8) | DCRU | 2026-12-17 | 1 | 36 | 2026-08-19 |
-| [FOOD EMPIRE HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/Y0COCJ8OLY4N3PB0/ac262450cf74106627159f5b494ff5a0b86b688d27d4a2e80f8500202d864860) | F03 | 2026-12-17 | 1 | 40 | 2026-08-19 |
-| [FRASER AND NEAVE LIMITED.](https://links.sgx.com/1.0.0/corporate-announcements/MJZUC0KSAN7CY8D0/7259a46f6d8da7cb4460ed7cdb568b30e16845280ace9b742aa18d919f8decfc) | F99 | 2026-09-30 | 79 | 12 | 2026-09-02 |
-| [FUXING CHINA GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/14NWS38QPO828DYI/892dc6557c21b74ad6756466962470e84b2acb1e0f57cce84b216982fb17c1c4) | AWK | 2026-09-21 | 88 | 4 | 2026-09-07 |
-| [G.H.Y CULTURE & MEDIA HOLDING CO., LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/5VHT2MZC026R21IG/e736c43d2ea78080de23f2bfb4c025ee9f7613eaceb0f6688403151f59de263e) | XJB | 2026-12-10 | 8 | 5 | 2026-10-06 |
-| [GDS GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YCCZJX41ORWBQCBP/6b9dfd46324e3efb908764af52eb3f76fec4a433c2d6ea928d50a3c521c4890b) | 5VP | 2026-12-14 | 4 | 5 | 2026-11-29 |
-| [GEO ENERGY RESOURCES LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YIC39OXRZBL4SPXR/52ca002d3aac7e47480afaa61ad5e58cc21c8bdf4485d502e7e28415b17ce345) | RE4 | 2026-11-30 | 18 | 14 | 2026-10-05 |
-| [GLOBAL INVESTMENTS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/R1ZT969J2BWL63NQ/97398ab4f794cd91c68b1fc52bb608667d3590e6b26273cd2660a4f938af3523) | B73 | 2026-12-17 | 1 | 81 | 2026-08-19 |
-| [GOODLAND GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9NY4G1SL4YVBHEAB/d1fd33c0eb836983a1f137d7c9808145d8e9d63a91c71d6673d9ded27b828b6a) | 5PC | 2026-10-15 | 64 | 3 | 2026-08-11 |
-| [HO BEE LAND LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/4VUJQNWBSW3ENVXJ/8ee930a113cfacbd1e879f4184276db7185e2325b1b6d85fe352a70182d2ddf3) | H13 | 2026-12-16 | 2 | 24 | 2026-10-07 |
-| [HONG FOK CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/AA77DUQAMUX2YUIM/577c9f413a33f70e45590f91a21cb78e61fd61c48fa1170a0c9853f652bcbeda) | H30 | 2026-12-02 | 16 | 48 | 2026-09-01 |
-| [HOTUNG INVESTMENT HLDGS LTD](https://links.sgx.com/1.0.0/corporate-announcements/6FOYLEILLQZXY1HC/234c90614ec3b867c07f2aa3cf5178f1562d4e9560f92cf303ec115e8bc2461d) | BLS | 2026-10-12 | 67 | 2 | 2026-10-08 |
-| [HRNETGROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/PJTFYO25ZZO8AATI/acf05f3df60a9bb41fa05c329977694386a6dc7ccb019855b90414707d2a4b54) | CHZ | 2026-12-02 | 16 | 5 | 2026-11-25 |
-| [HUATIONG GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/D8CVL641W0HZZ2IT/45c2f7d088a2a660374ba4f4927bfd1e4d952a7c9ffcb0eee273160ca425ba9c) | 41B | 2026-10-07 | 72 | 5 | 2026-09-14 |
-| [HYPHENS PHARMA INTERNATIONAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9HLMIJUXRT7OVKWX/f51e955b5b87b4b04d226ba876320757640a0dcd26833d56a83f9293948a9d41) | 1J5 | 2026-12-17 | 1 | 9 | 2026-09-25 |
-| [IFAST CORPORATION LTD.](https://links.sgx.com/1.0.0/corporate-announcements/YHKF7I7Z2400ROS6/8c43d5db9cdf319d97ac035c960ce167c28413801b932c38f35cc0a004b67e46) | AIY | 2026-12-11 | 7 | 1 | 2026-12-11 |
-| [INFINITY DEVELOPMENT HOLDINGS COMPANY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/00SB3NT58W3186JN/af8e09ec5fd5e486bd97d1daac80a72191db6dad549142169005f9b36b6cf408) | ZBA | 2026-09-17 | 92 | 3 | 2026-09-15 |
-| [INNOTEK LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/I4AL7NWQSE0XB73J/adaf0ccc3597fb26211864cb461121d8395c4ff62f4fff9548cd6f3f90a1fc0a) | M14 | 2026-10-15 | 64 | 1 | 2026-10-15 |
-| [INTRACO LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/OCLVMDU1F4HRLYR1/fb91d9c27c8b24104f2172fd1d2332cdf3d9d969f9a3aec50e75587368bb123c) | I06 | 2026-12-17 | 1 | 44 | 2026-08-19 |
-| [IWOW TECHNOLOGY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/1CAQ5BVIQRP7GSF1/df8d86a6190ee0be213c280e93e50e7a79d14f719a6fdf631c9320a2e173fe48) | NXR | 2026-12-02 | 16 | 3 | 2026-11-26 |
-| [JASON MARINE GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CJ3KDLN1R4B1VA8W/d1afa4fd9185068488269a8b89e19230912f0444c869c2a54e1328379defe2da) | 5PF | 2026-08-03 | 137 | 1 | 2026-08-03 |
-| [KARIN TECHNOLOGY HLDGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9BVFD8Y8X9C2CXXU/854e7b9d2b3afeb2758d003fffc558a9387101e9e3425fb8843c944672e588c7) | K29 | 2026-09-09 | 100 | 5 | 2026-09-03 |
-| [KENCANA AGRI LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/96I0UD72UT2DAVDX/27cdb6dfc52cd722a8c0ac9212678341151f7951fef81583849b3a957b1167f1) | BNE | 2026-10-15 | 64 | 3 | 2026-10-14 |
-| [KEPPEL LTD.](https://links.sgx.com/1.0.0/corporate-announcements/DT4QZPEDURCK7BPA/3772f07e76ba149a6298a6feea246cfd822ec726a676937242c813bd5363b1a2) | BN4 | 2026-10-08 | 71 | 44 | 2026-07-30 |
-| [KIMLY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/7PCFUXXWWEMKAS49/75340ae6194b36764752585e2ec640750b7bb037a60dfcdda9299f5bd29a9af6) | 1D0 | 2026-12-10 | 8 | 8 | 2026-10-09 |
-| [LINCOTRADE & ASSOCIATES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CZITO04940WYRU83/1bdc7c2fcf8ca1ac4350359c04dd1fa82338e7ea8f4852f2ce013473e6944cc4) | BFT | 2026-10-09 | 70 | 8 | 2026-09-29 |
-| [MARCO POLO MARINE LTD.](https://links.sgx.com/1.0.0/corporate-announcements/R84V36VOV473XGB5/ab83499167109d3af5cf6134c606cfca265bad89eb9ff946def92a729776893f) | 5LY | 2026-12-17 | 1 | 9 | 2026-11-27 |
-| [METAOPTICS LTD](https://links.sgx.com/1.0.0/corporate-announcements/A3D9UHTY2E3HBETL/c4e6724ac3ee08e34fbb1b313303b7ca22cb35df999e02335e75cb2815ca65ba) | 9MT | 2026-11-16 | 32 | 6 | 2026-11-13 |
-| [METASURFACE TECHNOLOGIES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/09ETE19B7X0DMLNF/84dfeb445c34d8cfacb708d7425bc8b7201665a25bf88318c5d32c00348609df) | MET | 2026-12-09 | 9 | 2 | 2026-12-08 |
-| [MICRO-MECHANICS (HOLDINGS) LTD.](https://links.sgx.com/1.0.0/corporate-announcements/FW0K8NCADKBVYXVZ/241f62822248707fd331ef8ace857ddbf526f31da25f739182484032ed1ecf1e) | 5DD | 2026-11-19 | 29 | 4 | 2026-11-03 |
-| [NANOFILM TECHNOLOGIES INTERNATIONAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/DFI05D7H9QQ7CHO4/74c0a46917ef4c5df63841bc1c19afe31d753ff29076d7159ccf45fe6bad03b0) | MZH | 2026-11-26 | 22 | 11 | 2026-08-19 |
-| [NORDIC GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/TB705X73I956GDVT/8aa41dc1c86df99fe6ddb9f9a0cef359f734cdbf17d79fc0d32a9bf2c495d857) | MR7 | 2026-11-30 | 18 | 6 | 2026-08-28 |
-| [OUE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UNNZVMWDL7O74IPB/5088f62266b7119a5d6e94ac40f86e7ac16aa8aeae7f508a8fc56118a02d6164) | LJ3 | 2026-12-07 | 11 | 16 | 2026-10-01 |
-| [OVERSEA-CHINESE BANKING CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/NIK99HOS0F7WCP2R/db8afbc3fef96ba261fc24cc66bfadce55e8a08a645c943a0af5a734e9a6a64f) | O39 | 2026-12-15 | 3 | 6 | 2026-12-07 |
-| [OXLEY HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/3AYV2Q6DICM8P3PW/8bdbee4fda92ac5ef6c0aa94cbee9eff9cbb284ee39038d532ba03bed8aff59f) | 5UX | 2026-12-17 | 1 | 78 | 2026-08-31 |
-| [PACIFIC CENTURY REGIONAL DEVELOPMENTS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/QUL147ORY65QSKK5/37149fbc99a7da609d690939f5fb3af47aa5548d8654608ec91b5c708f44048f) | P15 | 2026-11-20 | 28 | 2 | 2026-10-08 |
-| [PAN-UNITED CORPORATION LTD.](https://links.sgx.com/1.0.0/corporate-announcements/QL21YF9UPNK7T37M/eb0690ecdae9b031c7534166f6c783c3d5756fb7fe985912cfe1b11b4abd5714) | P52 | 2026-11-23 | 25 | 6 | 2026-10-12 |
-| [Q & M DENTAL GROUP (SINGAPORE) LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/K9HGMWWD26FNSSEZ/9b598cff67d6cab69795e2e1a2d1d24870fa839be1b5e9503d14113f11f53cbd) | QC7 | 2026-10-21 | 58 | 12 | 2026-09-07 |
-| [RAFFLES MEDICAL GROUP LTD](https://links.sgx.com/1.0.0/corporate-announcements/PND89ZCXWJEA227V/42df3e9343668f65b1ff82c3c737cc823424cc2869207a5fafa038e24f3f4042) | BSL | 2026-12-17 | 1 | 50 | 2026-07-30 |
-| [RECLAIMS GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/NZG0LYT10PMMZO58/d613084db7e1414915a121b8b16a628b962e57c374a50a506505260da04b91c0) | NEX | 2026-12-17 | 1 | 17 | 2026-07-29 |
-| [SANLI ENVIRONMENTAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/RNSSS3JP79WC8IA2/3032e53ceb8ab4e6300466c30b0f3c10b192f2962ec92dad41e7c7c665a3a67b) | 1E3 | 2026-12-11 | 7 | 4 | 2026-12-02 |
-| [SARINE TECHNOLOGIES LTD.](https://links.sgx.com/1.0.0/corporate-announcements/AG4K0YA7EN2LUM8Q/41363de7d31a0b31252aa67a01e80058b693cc2677583381b8c5914f0a4d32de) | U77 | 2026-12-17 | 1 | 23 | 2026-08-20 |
-| [SATS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/X8WUYML04KMFVI93/0ab1f498f561e195885668bd88eb8f5828dd1380cdea883e07a542a544d4d727) | S58 | 2026-10-09 | 70 | 7 | 2026-10-01 |
-| [SEATRIUM LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YKT7YQEVZYP9IT6I/fb9e1181590e4fcdbf8d9323b665b534a88b0e9908c3412e6fbc27ac65b8d638) | 5E2 | 2026-12-15 | 3 | 15 | 2026-08-04 |
-| [SHS HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/PKXC4WZCCG9XE8MC/5f8f725d9c783125d6d5a9e64da5e182f28c009ec1bea8c7276e90cb0b116567) | 566 | 2026-08-24 | 116 | 2 | 2026-08-24 |
-| [SIA ENGINEERING COMPANY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/T1EFG2B4E32XCIUB/c67674ac7341e4bbefcb698563f195bd012c0c443e9708e26fc86b6d5f39a3d0) | S59 | 2026-12-17 | 1 | 41 | 2026-08-20 |
-| [SIN HENG HEAVY MACHINERY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/4DWHXZV5MQS7F6DW/ada2873fb4949c75dff8cf0766fbfa667b095ab55701f903f6ca5bdaea0b8cdc) | BKA | 2026-09-24 | 85 | 1 | 2026-09-24 |
-| [SINGAPORE AIRLINES LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CXUXVTZHDSF66ZI3/2702dec08256fe2c74b089f6cefb7f9642450ff54f3913a5054c6097e76e7a46) | VB9B | 2026-12-03 | 15 | 2 | 2026-09-17 |
-| [SINGAPORE EXCHANGE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9BPX5HP4MKC8G8P6/d64b9e99f8fa41914c21aeaae5110cb821ae87ba9d10cbd511a07ea38c11ced5) | S68 | 2026-11-26 | 22 | 12 | 2026-09-21 |
-| [SINGAPORE SHIPPING CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CJYO0V2QNZFU6K1T/70024d56a7111ec88c6f64368b17df7f9c9dd460a8be7bf791f66e87fd012d97) | S19 | 2026-09-16 | 93 | 10 | 2026-08-05 |
-| [SINGAPORE TECHNOLOGIES ENGINEERING LTD](https://links.sgx.com/1.0.0/corporate-announcements/CCAHIZRLW88N61K0/917f7c9799d69df28d56fec23ea1bd0663a9362b78364185edaeae137091682c) | S63 | 2026-11-17 | 31 | 8 | 2026-08-21 |
-| [SINGAPORE TELECOMMUNICATIONS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/B6VR3GBLXUSYYER0/4281ce81552d0f4dba0a8e4e03eaf2d765211fa3e5744cb15544526b47397336) | Z74 | 2026-12-03 | 15 | 32 | 2026-08-19 |
-| [ST GROUP FOOD INDUSTRIES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/33U7A1ZDRGB1MMD2/2953c20e810db968cfb145794690d3699620f23af2ceeef8b1ec2d9418d351f8) | DRX | 2026-10-28 | 51 | 2 | 2026-10-27 |
-| [STAMFORD LAND CORPORATION LTD](https://links.sgx.com/1.0.0/corporate-announcements/OHR3QLA6Y3H8VYCE/40e769a884554d83b177f6a4f305e042e84b62b2c31ae98962f7d73307e4ef95) | H07 | 2026-12-02 | 16 | 13 | 2026-07-30 |
-| [THAKRAL CORPORATION LTD](https://links.sgx.com/1.0.0/corporate-announcements/2QBUDEMKRJJ62CWQ/385ee7102e5ffe3e4b91017bea3ad149ede5980c04bf3d1821f237cbf0b45d59) | AWI | 2026-12-17 | 1 | 14 | 2026-11-13 |
-| [THE HOUR GLASS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/6L7FO2TTES5CMB13/7904c7010fe6a7b8d6a57366a78693c193f120d13987fcbf45395bb63908fdc4) | AGS | 2026-12-15 | 3 | 51 | 2026-07-29 |
-| [TREK 2000 INTERNATIONAL LTD](https://links.sgx.com/1.0.0/corporate-announcements/BM5U6MKE2DSSSGI2/d059b75dd936e4dd7d81bc155c1f792ae2ad36200ec850b0803728650273d5a9) | 5AB | 2026-11-25 | 23 | 2 | 2026-11-18 |
-| [ULTRAGREEN.AI LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/DCUE0ZICBHWOXRR9/583db93fb1fb3a7df7b5c1445699e5fc584429f498d82bc677f4cdbfe9ea39a2) | ULG | 2026-12-10 | 8 | 9 | 2026-08-20 |
-| [UNITED OVERSEAS BANK LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/8G15VBUVSY2VME0W/d96bd6dae93eb137bacfda1110aa95e7c739b58bc8507c70b7f7b43d68ffd8e8) | U11 | 2026-11-30 | 18 | 63 | 2026-08-19 |
-| [VALUETRONICS HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9J9W5UVZW32EDXYC/194de9987d512747222e6fba5957765be428821ac75e3752f057060002aa1700) | BN2 | 2026-10-08 | 71 | 13 | 2026-07-30 |
-| [VENTURE CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/MT9UEHKGPC45I440/cb18b8ad089b731a59397daa7805960771a3f0469606935e935b1496705b53fb) | V03 | 2026-12-15 | 3 | 28 | 2026-08-21 |
-| [VIBRANT GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/AN3Q8Y8IXBA1N1NB/ed888a3b4c5f8eb3786db2075e4747dff002f9096fb8fb24c6885b48217a2af3) | BIP | 2026-12-01 | 17 | 2 | 2026-11-30 |
-| [WEE HUR HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/BPMA7177HB0O0ZER/d35033041e1ded6af96c7b9577b226a14222ed5718786a21baae11161e162709) | E3B | 2026-11-23 | 25 | 9 | 2026-10-29 |
-| [WINKING STUDIOS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UCCTTQWGTVB1MW1H/b57db6668cf19c7462330e686f6ab206ff16f1eb45b178e532e29e6c0db1d80f) | WKS | 2026-11-12 | 36 | 26 | 2026-08-21 |
-| [YANGZIJIANG FINANCIAL HOLDING LTD.](https://links.sgx.com/1.0.0/corporate-announcements/TNBMK3RKVIJGBCYI/7a0bc4a81009bceab591422817c0fef2e94092d80c5c4cbef0efe4a2e50b68ef) | YF8 | 2026-12-07 | 11 | 19 | 2026-09-03 |
-| [YANGZIJIANG MARITIME DEVELOPMENT LTD.](https://links.sgx.com/1.0.0/corporate-announcements/WLVF82S2STJMZNG1/cd51dac4b71078172c19913a5e413f49065f91bc0e5e4c731bb1ac87603ddc6c) | 8YZ | 2026-11-20 | 28 | 3 | 2026-10-15 |
+| [ADDVALUE TECHNOLOGIES LTD](https://links.sgx.com/1.0.0/corporate-announcements/36N2967B15PQFASG/c034e30644237f3d2e78a7f6078746bcdfdc54910647f9e8df533c0ab308f8d3) | A31 | 2026-12-11 | 10 | 10 | 2026-08-26 |
+| [AEM HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/O0N72HLXQ350CYE9/3bfad1b2a37dd6072f4f1f2feae2a7ef79cd9fb80d8b1a03f5a9e127e7e5351f) | AWX | 2026-12-10 | 11 | 3 | 2026-09-01 |
+| [ALLIANCE HEALTHCARE GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/EQTKXLQEVE0ACDLP/6c8829cbd0087d110b11194ae55306424955adc34ec31dd4bd6ec73ae1d31ed0) | MIJ | 2026-09-11 | 101 | 9 | 2026-08-28 |
+| [ASPIAL CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/1YC6SZE5JKGI354X/b39b098e7404dbde60a33e3b7ce6c341c20143c90c9cfa6646957648e9b515e6) | A30 | 2026-12-14 | 7 | 30 | 2026-08-11 |
+| [ASPIAL LIFESTYLE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/XLTK65TQLTORSF5O/8ec8732c4fc1639b6c488a500ad50f1b60736b1342a5ee1c3b23b542142af4f1) | 5UF | 2026-12-18 | 3 | 23 | 2026-11-12 |
+| [BOUSTEAD SINGAPORE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/4IIKNIPI8E574QFE/e2d5fc307ea6ea68e83606a221c0ba7149e6e6f2b68f04431aab5d8930561561) | F9D | 2026-12-18 | 3 | 16 | 2026-09-16 |
+| [CENTURION CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/JZ42FXWR3Q6CG5GF/e2dd95b1bd1004dace07770b08f8037f85ad07993b8102802f2c2fe157095321) | OU8 | 2026-12-18 | 3 | 12 | 2026-11-18 |
+| [CHINA MEDICAL SYSTEM HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/EPH1GOYAMU1W0NC9/be98e94f73b8016d9bd31f4e66aa6a1459210b0db82dbd3eccc04d846f42ceb4) | 8A8 | 2026-11-26 | 25 | 2 | 2026-11-20 |
+| [CHUAN HUP HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/8SAQO06S4HK0ZI4G/e06a6ae9255314c6605ecfad163a807f1ec0f83d46201c85f0fa5c65ac4b0f99) | C33 | 2026-12-18 | 3 | 45 | 2026-08-31 |
+| [CNMC GOLDMINE HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/IQYUMXJHJJXVTIVV/c750f078e7065d75ee106bb3bbb868bea35046c51abd2e83cab0ca6300f585f6) | 5TP | 2026-12-18 | 3 | 25 | 2026-11-16 |
+| [COMBA TELECOM SYSTEMS HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UAEBX4M6CDKZ8ZNG/3d2bbe261559984e60a4b054a7e3ae9c54c727d4d397c551060999b6ffbff983) | STC | 2026-12-04 | 17 | 5 | 2026-11-06 |
+| [COMFORTDELGRO CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/WAN9DDV4ZUEPQDFJ/75544c09806283f15cd5e2e6cf49321010471b150bdf7237f34306f47ee50874) | C52 | 2026-12-11 | 10 | 4 | 2026-09-18 |
+| [CONCORD NEW ENERGY GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/91AZCAFHVM6CDELY/7ae121ed772ff55b3d220416223072a8d1eee3fa719a1850177485f18cd774dc) | SEG | 2026-09-08 | 104 | 3 | 2026-09-02 |
+| [CORTINA HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/W67WKRKAHJAMJWZ6/e95127096e007fce0ea31918bac035bcddd2c2ce02c22bf9b3d4059be49d1571) | C41 | 2026-09-28 | 84 | 1 | 2026-09-28 |
+| [CSC HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/A5P1L0AQRZ2QCDLS/7244d410dae03f8a551658b7ad1f7ed471a5493a3b4ebda55c07ff5542c1825c) | C06 | 2026-11-13 | 38 | 1 | 2026-11-13 |
+| [DBS GROUP HOLDINGS LTD](https://links.sgx.com/1.0.0/corporate-announcements/6QFPQC6T21YC2692/990e22301d14496b8d65aefca3ae50877181494de1105452305cb07110329fe0) | D05 | 2026-12-18 | 3 | 5 | 2026-12-11 |
+| [DIGITAL CORE REIT MANAGEMENT PTE. LTD.](https://links.sgx.com/1.0.0/corporate-announcements/YRZHDO0RDWYEZMID/e2dbaaee803fd3ee0e387901b2ba07b4b11a7a4739253fc0622a0f53969201ce) | DCRU | 2026-12-18 | 3 | 37 | 2026-08-19 |
+| [FOOD EMPIRE HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/Y0COCJ8OLY4N3PB0/ac262450cf74106627159f5b494ff5a0b86b688d27d4a2e80f8500202d864860) | F03 | 2026-12-17 | 4 | 40 | 2026-08-19 |
+| [FRASER AND NEAVE LIMITED.](https://links.sgx.com/1.0.0/corporate-announcements/MJZUC0KSAN7CY8D0/7259a46f6d8da7cb4460ed7cdb568b30e16845280ace9b742aa18d919f8decfc) | F99 | 2026-09-30 | 82 | 12 | 2026-09-02 |
+| [FUXING CHINA GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/14NWS38QPO828DYI/892dc6557c21b74ad6756466962470e84b2acb1e0f57cce84b216982fb17c1c4) | AWK | 2026-09-21 | 91 | 4 | 2026-09-07 |
+| [G.H.Y CULTURE & MEDIA HOLDING CO., LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/5VHT2MZC026R21IG/e736c43d2ea78080de23f2bfb4c025ee9f7613eaceb0f6688403151f59de263e) | XJB | 2026-12-10 | 11 | 5 | 2026-10-06 |
+| [GDS GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YCCZJX41ORWBQCBP/6b9dfd46324e3efb908764af52eb3f76fec4a433c2d6ea928d50a3c521c4890b) | 5VP | 2026-12-14 | 7 | 5 | 2026-11-29 |
+| [GEO ENERGY RESOURCES LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YIC39OXRZBL4SPXR/52ca002d3aac7e47480afaa61ad5e58cc21c8bdf4485d502e7e28415b17ce345) | RE4 | 2026-11-30 | 21 | 14 | 2026-10-05 |
+| [GLOBAL INVESTMENTS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/SGTJC2M68QUFM6MH/616853b270c69e5bac8f72f6369ce258d876a53a5707ed2db30f1f6f6b9a29fa) | B73 | 2026-12-18 | 3 | 82 | 2026-08-19 |
+| [GOODLAND GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9NY4G1SL4YVBHEAB/d1fd33c0eb836983a1f137d7c9808145d8e9d63a91c71d6673d9ded27b828b6a) | 5PC | 2026-10-15 | 67 | 3 | 2026-08-11 |
+| [HO BEE LAND LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/G72PI7MF8YSBT6FY/6621cba72d710483279f1eaf7ca0256d1b41127e1cd36a3cb8f8a68f4df7fd6f) | H13 | 2026-12-18 | 3 | 25 | 2026-10-07 |
+| [HONG FOK CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/AA77DUQAMUX2YUIM/577c9f413a33f70e45590f91a21cb78e61fd61c48fa1170a0c9853f652bcbeda) | H30 | 2026-12-02 | 19 | 48 | 2026-09-01 |
+| [HOTUNG INVESTMENT HLDGS LTD](https://links.sgx.com/1.0.0/corporate-announcements/6FOYLEILLQZXY1HC/234c90614ec3b867c07f2aa3cf5178f1562d4e9560f92cf303ec115e8bc2461d) | BLS | 2026-10-12 | 70 | 2 | 2026-10-08 |
+| [HRNETGROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/PJTFYO25ZZO8AATI/acf05f3df60a9bb41fa05c329977694386a6dc7ccb019855b90414707d2a4b54) | CHZ | 2026-12-02 | 19 | 5 | 2026-11-25 |
+| [HUATIONG GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/D8CVL641W0HZZ2IT/45c2f7d088a2a660374ba4f4927bfd1e4d952a7c9ffcb0eee273160ca425ba9c) | 41B | 2026-10-07 | 75 | 5 | 2026-09-14 |
+| [HYPHENS PHARMA INTERNATIONAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9HLMIJUXRT7OVKWX/f51e955b5b87b4b04d226ba876320757640a0dcd26833d56a83f9293948a9d41) | 1J5 | 2026-12-17 | 4 | 9 | 2026-09-25 |
+| [IFAST CORPORATION LTD.](https://links.sgx.com/1.0.0/corporate-announcements/YHKF7I7Z2400ROS6/8c43d5db9cdf319d97ac035c960ce167c28413801b932c38f35cc0a004b67e46) | AIY | 2026-12-11 | 10 | 1 | 2026-12-11 |
+| [INFINITY DEVELOPMENT HOLDINGS COMPANY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/00SB3NT58W3186JN/af8e09ec5fd5e486bd97d1daac80a72191db6dad549142169005f9b36b6cf408) | ZBA | 2026-09-17 | 95 | 3 | 2026-09-15 |
+| [INNOTEK LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/I4AL7NWQSE0XB73J/adaf0ccc3597fb26211864cb461121d8395c4ff62f4fff9548cd6f3f90a1fc0a) | M14 | 2026-10-15 | 67 | 1 | 2026-10-15 |
+| [INTRACO LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/OCLVMDU1F4HRLYR1/fb91d9c27c8b24104f2172fd1d2332cdf3d9d969f9a3aec50e75587368bb123c) | I06 | 2026-12-17 | 4 | 44 | 2026-08-19 |
+| [ISOTEAM LTD.](https://links.sgx.com/1.0.0/corporate-announcements/JTFLNIKW2BZFUE2C/608021e99452597bc2b9f71f26b266bc4f2a215dd63c84098aca31b5b11ac2a6) | 5WF | 2026-12-18 | 3 | 1 | 2026-12-18 |
+| [IWOW TECHNOLOGY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/1CAQ5BVIQRP7GSF1/df8d86a6190ee0be213c280e93e50e7a79d14f719a6fdf631c9320a2e173fe48) | NXR | 2026-12-02 | 19 | 3 | 2026-11-26 |
+| [JASON MARINE GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CJ3KDLN1R4B1VA8W/d1afa4fd9185068488269a8b89e19230912f0444c869c2a54e1328379defe2da) | 5PF | 2026-08-03 | 140 | 1 | 2026-08-03 |
+| [KARIN TECHNOLOGY HLDGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9BVFD8Y8X9C2CXXU/854e7b9d2b3afeb2758d003fffc558a9387101e9e3425fb8843c944672e588c7) | K29 | 2026-09-09 | 103 | 5 | 2026-09-03 |
+| [KENCANA AGRI LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/96I0UD72UT2DAVDX/27cdb6dfc52cd722a8c0ac9212678341151f7951fef81583849b3a957b1167f1) | BNE | 2026-10-15 | 67 | 3 | 2026-10-14 |
+| [KEPPEL LTD.](https://links.sgx.com/1.0.0/corporate-announcements/DT4QZPEDURCK7BPA/3772f07e76ba149a6298a6feea246cfd822ec726a676937242c813bd5363b1a2) | BN4 | 2026-10-08 | 74 | 44 | 2026-07-30 |
+| [KIMLY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/MN4ZOZXVRHFFOVT8/2ce57c137972abf1b79e38d42969fc367070288a100385c018704bcae7920605) | 1D0 | 2026-12-19 | 2 | 9 | 2026-10-09 |
+| [LINCOTRADE & ASSOCIATES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CZITO04940WYRU83/1bdc7c2fcf8ca1ac4350359c04dd1fa82338e7ea8f4852f2ce013473e6944cc4) | BFT | 2026-10-09 | 73 | 8 | 2026-09-29 |
+| [MARCO POLO MARINE LTD.](https://links.sgx.com/1.0.0/corporate-announcements/R84V36VOV473XGB5/ab83499167109d3af5cf6134c606cfca265bad89eb9ff946def92a729776893f) | 5LY | 2026-12-17 | 4 | 9 | 2026-11-27 |
+| [METAOPTICS LTD](https://links.sgx.com/1.0.0/corporate-announcements/A3D9UHTY2E3HBETL/c4e6724ac3ee08e34fbb1b313303b7ca22cb35df999e02335e75cb2815ca65ba) | 9MT | 2026-11-16 | 35 | 6 | 2026-11-13 |
+| [METASURFACE TECHNOLOGIES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/09ETE19B7X0DMLNF/84dfeb445c34d8cfacb708d7425bc8b7201665a25bf88318c5d32c00348609df) | MET | 2026-12-09 | 12 | 2 | 2026-12-08 |
+| [MICRO-MECHANICS (HOLDINGS) LTD.](https://links.sgx.com/1.0.0/corporate-announcements/FW0K8NCADKBVYXVZ/241f62822248707fd331ef8ace857ddbf526f31da25f739182484032ed1ecf1e) | 5DD | 2026-11-19 | 32 | 4 | 2026-11-03 |
+| [NANOFILM TECHNOLOGIES INTERNATIONAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/DFI05D7H9QQ7CHO4/74c0a46917ef4c5df63841bc1c19afe31d753ff29076d7159ccf45fe6bad03b0) | MZH | 2026-11-26 | 25 | 11 | 2026-08-19 |
+| [NORDIC GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/TB705X73I956GDVT/8aa41dc1c86df99fe6ddb9f9a0cef359f734cdbf17d79fc0d32a9bf2c495d857) | MR7 | 2026-11-30 | 21 | 6 | 2026-08-28 |
+| [OUE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UNNZVMWDL7O74IPB/5088f62266b7119a5d6e94ac40f86e7ac16aa8aeae7f508a8fc56118a02d6164) | LJ3 | 2026-12-07 | 14 | 16 | 2026-10-01 |
+| [OVERSEA-CHINESE BANKING CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/NIK99HOS0F7WCP2R/db8afbc3fef96ba261fc24cc66bfadce55e8a08a645c943a0af5a734e9a6a64f) | O39 | 2026-12-15 | 6 | 6 | 2026-12-07 |
+| [OXLEY HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/QW1LGKO2HR2IZ23Y/f36e5e5a864e45f92bdc6dc6b91b0cb2b735a4335f3cf2772de0995760e4dd31) | 5UX | 2026-12-18 | 3 | 79 | 2026-08-31 |
+| [PACIFIC CENTURY REGIONAL DEVELOPMENTS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/QUL147ORY65QSKK5/37149fbc99a7da609d690939f5fb3af47aa5548d8654608ec91b5c708f44048f) | P15 | 2026-11-20 | 31 | 2 | 2026-10-08 |
+| [PAN-UNITED CORPORATION LTD.](https://links.sgx.com/1.0.0/corporate-announcements/QL21YF9UPNK7T37M/eb0690ecdae9b031c7534166f6c783c3d5756fb7fe985912cfe1b11b4abd5714) | P52 | 2026-11-23 | 28 | 6 | 2026-10-12 |
+| [Q & M DENTAL GROUP (SINGAPORE) LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/K9HGMWWD26FNSSEZ/9b598cff67d6cab69795e2e1a2d1d24870fa839be1b5e9503d14113f11f53cbd) | QC7 | 2026-10-21 | 61 | 12 | 2026-09-07 |
+| [RAFFLES MEDICAL GROUP LTD](https://links.sgx.com/1.0.0/corporate-announcements/H4S9MW7LI4FPJEHF/2c0dbc051d7c988efed40982802580e817bcb4aef614df1f24bf258b941cdf36) | BSL | 2026-12-18 | 3 | 51 | 2026-07-30 |
+| [RECLAIMS GLOBAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/NZG0LYT10PMMZO58/d613084db7e1414915a121b8b16a628b962e57c374a50a506505260da04b91c0) | NEX | 2026-12-17 | 4 | 17 | 2026-07-29 |
+| [SANLI ENVIRONMENTAL LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/RNSSS3JP79WC8IA2/3032e53ceb8ab4e6300466c30b0f3c10b192f2962ec92dad41e7c7c665a3a67b) | 1E3 | 2026-12-11 | 10 | 4 | 2026-12-02 |
+| [SARINE TECHNOLOGIES LTD.](https://links.sgx.com/1.0.0/corporate-announcements/AG4K0YA7EN2LUM8Q/41363de7d31a0b31252aa67a01e80058b693cc2677583381b8c5914f0a4d32de) | U77 | 2026-12-17 | 4 | 23 | 2026-08-20 |
+| [SATS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/X8WUYML04KMFVI93/0ab1f498f561e195885668bd88eb8f5828dd1380cdea883e07a542a544d4d727) | S58 | 2026-10-09 | 73 | 7 | 2026-10-01 |
+| [SEATRIUM LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/YKT7YQEVZYP9IT6I/fb9e1181590e4fcdbf8d9323b665b534a88b0e9908c3412e6fbc27ac65b8d638) | 5E2 | 2026-12-15 | 6 | 15 | 2026-08-04 |
+| [SHS HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/PKXC4WZCCG9XE8MC/5f8f725d9c783125d6d5a9e64da5e182f28c009ec1bea8c7276e90cb0b116567) | 566 | 2026-08-24 | 119 | 2 | 2026-08-24 |
+| [SIA ENGINEERING COMPANY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/NG17T0VIE7CVDTHX/4e4867a9c8eba491807b8fe8fced05e4c9acfdceddb3aa1d7874f993261d82ee) | S59 | 2026-12-18 | 3 | 42 | 2026-08-20 |
+| [SIN HENG HEAVY MACHINERY LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/4DWHXZV5MQS7F6DW/ada2873fb4949c75dff8cf0766fbfa667b095ab55701f903f6ca5bdaea0b8cdc) | BKA | 2026-09-24 | 88 | 1 | 2026-09-24 |
+| [SINGAPORE AIRLINES LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CXUXVTZHDSF66ZI3/2702dec08256fe2c74b089f6cefb7f9642450ff54f3913a5054c6097e76e7a46) | VB9B | 2026-12-03 | 18 | 2 | 2026-09-17 |
+| [SINGAPORE EXCHANGE LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9BPX5HP4MKC8G8P6/d64b9e99f8fa41914c21aeaae5110cb821ae87ba9d10cbd511a07ea38c11ced5) | S68 | 2026-11-26 | 25 | 12 | 2026-09-21 |
+| [SINGAPORE SHIPPING CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/CJYO0V2QNZFU6K1T/70024d56a7111ec88c6f64368b17df7f9c9dd460a8be7bf791f66e87fd012d97) | S19 | 2026-09-16 | 96 | 10 | 2026-08-05 |
+| [SINGAPORE TECHNOLOGIES ENGINEERING LTD](https://links.sgx.com/1.0.0/corporate-announcements/CCAHIZRLW88N61K0/917f7c9799d69df28d56fec23ea1bd0663a9362b78364185edaeae137091682c) | S63 | 2026-11-17 | 34 | 8 | 2026-08-21 |
+| [SINGAPORE TELECOMMUNICATIONS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/B6VR3GBLXUSYYER0/4281ce81552d0f4dba0a8e4e03eaf2d765211fa3e5744cb15544526b47397336) | Z74 | 2026-12-03 | 18 | 32 | 2026-08-19 |
+| [ST GROUP FOOD INDUSTRIES HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/33U7A1ZDRGB1MMD2/2953c20e810db968cfb145794690d3699620f23af2ceeef8b1ec2d9418d351f8) | DRX | 2026-10-28 | 54 | 2 | 2026-10-27 |
+| [STAMFORD LAND CORPORATION LTD](https://links.sgx.com/1.0.0/corporate-announcements/OHR3QLA6Y3H8VYCE/40e769a884554d83b177f6a4f305e042e84b62b2c31ae98962f7d73307e4ef95) | H07 | 2026-12-02 | 19 | 13 | 2026-07-30 |
+| [THAKRAL CORPORATION LTD](https://links.sgx.com/1.0.0/corporate-announcements/70UU2L6DBRLXHAY1/968fec06b0e8b869c3ca7f02460385b37749493a1761b4053d42182279666d29) | AWI | 2026-12-18 | 3 | 15 | 2026-11-13 |
+| [THE HOUR GLASS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/79R2Z04R3MXN5KSQ/0a56119d0c53772c42ab81311ee09cb9331645101aa2645605d88d2e201278af) | AGS | 2026-12-18 | 3 | 52 | 2026-07-29 |
+| [TREK 2000 INTERNATIONAL LTD](https://links.sgx.com/1.0.0/corporate-announcements/BM5U6MKE2DSSSGI2/d059b75dd936e4dd7d81bc155c1f792ae2ad36200ec850b0803728650273d5a9) | 5AB | 2026-11-25 | 26 | 2 | 2026-11-18 |
+| [ULTRAGREEN.AI LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/DCUE0ZICBHWOXRR9/583db93fb1fb3a7df7b5c1445699e5fc584429f498d82bc677f4cdbfe9ea39a2) | ULG | 2026-12-10 | 11 | 9 | 2026-08-20 |
+| [UNITED OVERSEAS BANK LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/8G15VBUVSY2VME0W/d96bd6dae93eb137bacfda1110aa95e7c739b58bc8507c70b7f7b43d68ffd8e8) | U11 | 2026-11-30 | 21 | 63 | 2026-08-19 |
+| [VALUETRONICS HOLDINGS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/9J9W5UVZW32EDXYC/194de9987d512747222e6fba5957765be428821ac75e3752f057060002aa1700) | BN2 | 2026-10-08 | 74 | 13 | 2026-07-30 |
+| [VENTURE CORPORATION LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/MT9UEHKGPC45I440/cb18b8ad089b731a59397daa7805960771a3f0469606935e935b1496705b53fb) | V03 | 2026-12-15 | 6 | 28 | 2026-08-21 |
+| [VIBRANT GROUP LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/AN3Q8Y8IXBA1N1NB/ed888a3b4c5f8eb3786db2075e4747dff002f9096fb8fb24c6885b48217a2af3) | BIP | 2026-12-01 | 20 | 2 | 2026-11-30 |
+| [WEE HUR HOLDINGS LTD.](https://links.sgx.com/1.0.0/corporate-announcements/BPMA7177HB0O0ZER/d35033041e1ded6af96c7b9577b226a14222ed5718786a21baae11161e162709) | E3B | 2026-11-23 | 28 | 9 | 2026-10-29 |
+| [WINKING STUDIOS LIMITED](https://links.sgx.com/1.0.0/corporate-announcements/UCCTTQWGTVB1MW1H/b57db6668cf19c7462330e686f6ab206ff16f1eb45b178e532e29e6c0db1d80f) | WKS | 2026-11-12 | 39 | 26 | 2026-08-21 |
+| [YANGZIJIANG FINANCIAL HOLDING LTD.](https://links.sgx.com/1.0.0/corporate-announcements/TNBMK3RKVIJGBCYI/7a0bc4a81009bceab591422817c0fef2e94092d80c5c4cbef0efe4a2e50b68ef) | YF8 | 2026-12-07 | 14 | 19 | 2026-09-03 |
+| [YANGZIJIANG MARITIME DEVELOPMENT LTD.](https://links.sgx.com/1.0.0/corporate-announcements/WLVF82S2STJMZNG1/cd51dac4b71078172c19913a5e413f49065f91bc0e5e4c731bb1ac87603ddc6c) | 8YZ | 2026-11-20 | 31 | 3 | 2026-10-15 |
 
 Note: "tracked since" reflects when this pipeline started logging, not the company's actual first-ever buy-back -- history accumulates day by day from when this alert was set up.
