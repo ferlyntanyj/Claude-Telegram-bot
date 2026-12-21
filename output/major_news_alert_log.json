@@ -24968,5 +24968,46 @@
       "look_out": "With no identifiable catalyst, the key question is whether the move follows through or mean-reverts on next session; a high volume of prior similar spikes in this group (see memory) raises the risk of a one-day pop that fades.",
       "memory": "This ticker has triggered the same alert 4x in the last 180 days (most recently 2026-12-21 at +6.7%), and 10 other names in the Electronic Components group have also triggered, suggesting repeated intraday spikes that may not always follow through into sustained moves."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T04:31:46.732721+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6506.T",
+      "company": "Yaskawa Electric Corp.",
+      "pct": 6.013199706673178,
+      "last": 4337.0,
+      "prev": 4091.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "6503.T",
+        "company": "Mitsubishi Electric Corp.",
+        "pct": 4.093919325707396
+      },
+      {
+        "ticker": "6504.T",
+        "company": "Fuji Electric Co., Ltd.",
+        "pct": 3.277345350266292
+      },
+      {
+        "ticker": "HUBB",
+        "company": "Hubbell Incorporated",
+        "pct": 1.7265914259589676
+      }
+    ],
+    "analysis": {
+      "business_model": "Yaskawa Electric designs and manufactures industrial robots, motion control systems, and related automation components for factory and manufacturing applications.",
+      "sentiment": "Bullish - broad sector-wide rally across robotics and electrical peers",
+      "why_moved": "No specific catalyst is identified in the provided data; the headline explicitly notes no specific news story was found. The +6.0% intraday move appears to be a price/sector flow event rather than a company-specific earnings, guidance, or M&A trigger.",
+      "read_across": "Peers are participating broadly: Mitsubishi Electric +4.1%, Fuji Electric +3.3%, and Hubbell +1.7%, indicating a sector-wide bid in Japanese industrial/robotics and electrification names rather than an idiosyncratic Yaskawa event.",
+      "look_out": "Watch whether the sector-wide momentum holds through the close and into the next session, since the absence of a named catalyst raises follow-through risk if buying was purely technical or flow-driven.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
