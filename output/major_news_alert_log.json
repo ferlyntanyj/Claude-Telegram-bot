@@ -24035,5 +24035,46 @@
       "look_out": "Watch whether the broader semiconductor group sees follow-through selling or a stabilization, particularly whether Micron and Nanya can recover from their steeper drops. The Infineon outperformance is a potential early signal of a split in the group worth monitoring.",
       "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently 2026-10-15 at -8.4%, indicating this is a repeat rather than an isolated event. Twelve other Semiconductors names have also triggered the same alert in the same window, pointing to a recurring pattern of sharp intra-group moves."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T00:31:40.156646+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6702.T",
+      "company": "Fujitsu Ltd.",
+      "pct": 7.091284167096434,
+      "last": 4153.0,
+      "prev": 3878.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "6701.T",
+        "company": "Nec Corp.",
+        "pct": 5.622564483206527
+      },
+      {
+        "ticker": "ACN",
+        "company": "Accenture",
+        "pct": 3.818113062937045
+      },
+      {
+        "ticker": "CDW",
+        "company": "CDW Corporation",
+        "pct": 3.2168624257276512
+      }
+    ],
+    "analysis": {
+      "business_model": "Fujitsu is a major Japanese IT services and technology company whose core revenue comes from enterprise digital transformation solutions, cloud and data-center infrastructure, and computing hardware for large business and government clients.",
+      "sentiment": "Bullish - broad IT services sector momentum lifting multiple names",
+      "why_moved": "No specific catalyst is identified in the available data; this is flagged as a price move only. The concurrent gains across IT services peers (NEC +5.6%, Accenture +3.8%, CDW +3.2%) point to a sector-wide bid rather than a Fujitsu-specific event.",
+      "read_across": "The pairing of a large-cap Japanese IT name (NEC) with global IT services leaders (Accenture, CDW) suggests the move is a cross-market IT services rotation, potentially driven by sector sentiment or fund flows rather than a single-issuer catalyst.",
+      "look_out": "With no named catalyst, the key question is follow-through: whether the sector-wide bid sustains beyond the session or fades as a one-day flow event. The 4x trigger frequency in 180 days also raises the risk of mean-reversion after repeated large single-day spikes.",
+      "memory": "Fujitsu has triggered this same alert 4 times in the past 180 days, most recently on 2026-09-14 with a +7.6% move — indicating this is a recurring large-swing pattern for this name rather than a one-off shock. No specific historical scenario or playbook is attached to these prior events in the available data."
+    }
   }
 ]
