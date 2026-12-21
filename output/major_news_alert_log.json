@@ -25255,5 +25255,46 @@
       "look_out": "With no catalyst on the record, watch for any follow-through disclosure or analyst commentary that explains the gap down. Also monitor whether the US defense rally broadens to include European primes or remains a rotation away from them.",
       "memory": "Four other names in the Aerospace & Defense group have triggered the same alert over the last 180 days, indicating this is a recurring pattern of sharp single-day moves within the cohort rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T11:47:53.302402+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "DTG.DE",
+      "company": "Daimler Truck",
+      "pct": 6.607628943954258,
+      "last": 46.95000076293945,
+      "prev": 44.040000915527344,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "PCAR",
+        "company": "Paccar",
+        "pct": 2.1190632222348738
+      },
+      {
+        "ticker": "6305.T",
+        "company": "Hitachi Const. Mach. Co., Ltd.",
+        "pct": 2.0641282565130314
+      },
+      {
+        "ticker": "6301.T",
+        "company": "Komatsu Ltd.",
+        "pct": 1.725871313672922
+      }
+    ],
+    "analysis": {
+      "business_model": "Daimler Truck designs, manufactures, and sells commercial vehicles (trucks, buses, and related components) globally, with aftermarket parts and services as a significant recurring revenue stream.",
+      "sentiment": "Bullish - broad trucking sector rally, no disclosed catalyst",
+      "why_moved": "No specific catalyst is identified in the available data; the +6.6% move is a price-only signal with no headline or corporate event attached. The concurrent gains across peer names suggest a sector-wide flow rather than a company-specific trigger.",
+      "read_across": "Paccar (+2.1%), Hitachi Construction Machinery (+2.1%), and Komatsu (+1.7%) are all trading higher, indicating a broad bid across the commercial vehicle and heavy machinery sector.",
+      "look_out": "Without a confirmed catalyst, the key question is follow-through: whether volume and price hold into the next session or the move reverses as a spike-and-fade. Any subsequent earnings or macro data (construction permits, freight volumes) will need to validate the repricing.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]

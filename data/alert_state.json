@@ -1674,9 +1674,14 @@
       "last_alert_utc": "2026-12-21T08:16:53.566324+00:00",
       "last_move_pct": -8.841275899999212,
       "last_move_asof": "2026-12-18"
+    },
+    "single:DTG.DE": {
+      "last_alert_utc": "2026-12-21T11:47:53.292296+00:00",
+      "last_move_pct": 6.607628943954258,
+      "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T11:30:47.753666+00:00",
+  "last_run_utc": "2026-12-21T11:45:55.756187+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4278,9 +4283,6 @@
     },
     "single:VHM.VN": {
       "last_attempt_utc": "2026-12-15T02:31:41.834803+00:00"
-    },
-    "single:DTG.DE": {
-      "last_attempt_utc": "2026-12-03T08:32:07.275674+00:00"
     },
     "premarket:CRM": {
       "last_attempt_utc": "2026-12-03T13:18:17.688862+00:00"
