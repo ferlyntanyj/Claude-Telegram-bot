@@ -1,27 +1,27 @@
-# US Market Morning Brief -- 18 Dec 2026, 13:42 SGT
+# US Market Morning Brief -- 21 Dec 2026, 13:58 SGT
 
 ## Markets
-- [FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.](https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html) — CNBC Top News
-- [NYC Council passes delivery bill that targets Amazon’s package network](https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html) — CNBC Top News
-- [Anthropic's Daniela Amodei becomes the richest self-made woman in America](https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html) — CNBC Top News
-- [Congress passes bill banning Chinese vehicles in U.S., sends to Trump](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html) — CNBC Top News
+- [Nvidia customer Megaspeed could face further action in Singapore](https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html) — CNBC Top News
+- [Senate approves AI chip export control bills amid Nvidia scandal, sends to House](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) — CNBC Top News
+- [Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert](https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html) — CNBC Top News
+- [Running shoes are booming. Wall Street isn't sold](https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [The Bond Market’s Long Winter May Be Ending](https://news.google.com/rss/articles/CBMingFBVV95cUxNMkxZN2pjdVZEVjQwTk50RlV0b2FfMFY2OWV0ajluUXExYzgzekIxY2FfSVQtRXhRMlpBM3pMbkVGeXo3WWM2b28tdXZrTmV6Y21YNVNqVXIxUEFVRHowVzNkQ2RILW5XMXVzaG9KRW5JQmJLaEZZX2MxQ1IwcEtXX0dQQ3h5NHZyQURZQU1ZUzRhLVVFaGVkYnZzSGxXUQ?oc=5) — Bloomberg
-- [Japan raises rates to fresh 31-year high as core inflation surges to highest in a year](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html) — CNBC Economy
-- [Treasuries Extend Slide as Stock Rebound Saps Haven Demand](https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5) — Bloomberg.com
-- [Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays](https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html) — CNBC Top News
+- [Wall St futures steady as investors weigh AI concerns, Fed outlook](https://news.google.com/rss/articles/CBMingFBVV95cUxOamhwRmlXa09NVF8tU0xQdl9GbjRqb2YxalpJaU9BelFlSUZCZG4zVkR2dngyYU9SVkF5bVZuX0pXaWd4RWl0UVJxeVN2SWFSQnVVQUxzenpHQUYyZlRxOTBRRUlsRVpoc0VrV2plOWE4OVcyVGFwcGJPVWo2dmNBbDFtaDV0NnBRZDBXWnNxQktyMWhsYWlsdk9XOXg0UQ?oc=5) — Yahoo Finance
+- [Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus](https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5) — Yahoo Finance
+- [A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU5RbVBLZ2E4VVNmbkV6Wlk0eTJ6V1hxNVl5T0dDaWVlSEx5aXV2N3VXNnhtSzBkY3U3VnFmTzRYaHI4R3kwVF9jSVNqUEpmWEdqa2lUb1JmV0NpajM1WmJ3YjQwR3RjN3BsMVBDdnVCaU52Z3ctTGxpWWFZa19wVFJkUTdZREpmaE1panYyRmFobTQtSWZZOUp0MTdoX2o3S1U3UEMxd2M?oc=5) — Yahoo Finance
+- [President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5) — Yahoo Finance
 
 ## Stocks & earnings
-- [Stocks surge, Nasdaq leaps more than 4% as tech powers rally](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5) — Reuters
-- [Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it](https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html) — CNBC Top News
-- [Micron beats on earnings as revenue more than quadruples. Stock still drops](https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html) — CNBC Markets
-- [Nike misses earnings and revenue estimates as sales drop in all key markets](https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html) — CNBC Top News
+- [Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027](https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html) — CNBC Top News
+- [Nike CEO Elliott Hill Sees ‘Achievable Plan’ But Faces Pressure After Earnings Miss — Stephanie Link Asks When They'll ‘Pull the Plug’](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaHN5Yzl5TFZGaVdYLWx3b3o2clh5aTE2dnlUTzl4anJUMTA0M3NUTEF3b05yUFRpenNrTzJoV0s1UTFab0ZuN3JDcHhNM2ZITm9hN0lHN0VBSGd3OVl2SG03eGE0bFNiR0l2SktjSHVJTl94dm85YjZmczBBUFMzdnpSdmhMYzloQ0x0YkpwMlJkZ2JIclE?oc=5) — Yahoo Finance
+- [BlackBerry Stock Has Quadrupled Since March. Time to Take Profits?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQMVFQQnFtQTd0RXBGQlJ2RXFBQ0lXdDFfbGYxOElHb2VGckF4X0d6OXR0ZGhkRmxERWxoTFNpazEzYkN2TFhRWDNXeWhqMHU1Rm5lb05OVVhSTExWTDBDWnBGVUN0Q3RJS2ttWnRPdzQyWi1pNm45RWs3Q0hqWFc3QUZOeFpJQXp5UE5CNG8wdG1kcW1XT05jMFJlbmpHTVZSZHI2dGc5dw?oc=5) — Yahoo Finance
+- [Why Nike Stock Is Down 6.6% And What's Next After Weak Earnings](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0dDdVRxRFFZZEZVS052UjJ4aUtLNUhpWjB1LWpldUlKdEdGdW1SSGxKZFgydFVmLVZhNGxja3dRR2JCYWtLTDJaQzR6a3BiMXMxSDRoNXJUbGQwc0JFa1BPcS1XdFZoUGZDVHp0RjB4ZS1Yc0Fta29GQmRSb3ZoTFNyZHhsX3RadWhzUEd6Zw?oc=5) — Yahoo Finance
 
 ## Geopolitics
-- [Oil prices surge 4% as Iran escalates attacks on Middle East tankers](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html) — CNBC Top News
-- [Thousands of US Firms Are Still Waiting for Trump Tariff Refunds](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5) — Bloomberg.com
-- [China signals extension of US trade war truce](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5) — Financial Times
-- [China and US will work to extend trade truce, Chinese ministry says](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5) — Reuters
+- [UK-US trade pact has ‘stalled’ in crucial areas, warns business group](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjRXbnM3Rllaa1A1ZGhyWmo5ckVhRHNraU5Ma0V4Ui1wakFOTXJRUHJCMmlRVDY3R3g5ckstUWtEYXlIc3N4c2NxbEFBRi0xZ2pQd3RXQ3UtQ0taWlVoTDRZenJ3RXNaQjZDY0lvQS1JUDR0RXpOTlVzMmxLX25UaEVRMWw?oc=5) — Financial Times
+- [China's Winning From a Green Trade Boom That Trump Rejected](https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1R0S1I2OHdnXzV3VFo3VWtaQUhqTy1sM2pJSzJzVzF0czlxMlZ3eXZwWFVFWDhLNTIwc1A2ZHA1Y281Uk1oUDQzU2pwNEtudUNCeXFNYlc1THJEM2Z2Y3RaYkxiZzdlbXVoMXRnUEZFUVk2Z1NyNl9EVktBc185U0ZRNzVJMENWaXFDdHFQVE1uZm1FS0k1WE04THdnSlVINXlmcHVuWkc0VE9WTHpZ?oc=5) — Bloomberg.com
+- [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html) — CNBC Top News
+- [$500 billion trade goals put Trump’s partnership with India’s Modi in focus](https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1EzU2ZDYnh3M2xORko2X0RJR1UzZjNnaVM4ZmJieWtqZGV4bGNWeXh3TmpFOXJXVkdlZHl4b2hhTHFnSDAtM1hrM3kyMU9zR0M1VlBQMHdCTHRVU0VHckRYdml6RjZBREhGVGdrSV9yMFdXV0RVY1lCVnBkOVhWU21sM1RiaEJQTWNEZjZnc2pCZ3o5T0t3?oc=5) — Yahoo Finance
 
-_Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
+_Sources: Google News + CNBC + Fed feeds (16 headlines, 72h window)._
