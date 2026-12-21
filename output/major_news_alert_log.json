@@ -25337,5 +25337,46 @@
       "look_out": "Watch whether the move holds above the 323 EUR level into close and whether the broader A&D group continues to outperform on subsequent sessions. The prior -8.8% alert on 2026-12-21 makes follow-through or a reversion within days a key risk to monitor.",
       "memory": "In our own tracking over the last 180 days, this ticker has triggered the alert once before (2026-12-21, -8.8%), and 10 other names in the Aerospace & Defense group have also triggered it in the same window — indicating the group has been experiencing repeated sharp moves, making this a recurring volatility pattern rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T17:32:54.133929+00:00",
+    "type": "single_stock",
+    "headline": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lWVldzcHo0bHIxSThFX0NnTnFGdVE0R2FQYlRuaU1LQzYtdUdsejQzYllQR0tyNlAwTmxWS3ZuNlFkQVZidUFIUkxFckJ5X01ITFRMTnFnN0ZzMC1aTEtuV3J4RUZHbnAxWEFtWTc3dEpmOHRpOWIzVjJFblV4b3BtM2N0R2h5SDlITk1RQ3pEeHV3LWFTRkxhNjBwdTM5VnNENGs3TGZpU3RIa2JaWVllRXJHVjRhUE9aRDR2VGpHOGs?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "VST",
+      "company": "Vistra Corp.",
+      "pct": 7.005645402807037,
+      "last": 149.65809631347656,
+      "prev": 139.86000061035156,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "CEG",
+        "company": "Constellation Energy",
+        "pct": 3.144290585940368
+      },
+      {
+        "ticker": "NRG",
+        "company": "NRG Energy",
+        "pct": 1.9365346884675727
+      },
+      {
+        "ticker": "600023.SS",
+        "company": "Zhejiang Zheneng Electric Power",
+        "pct": 1.6790983863599562
+      }
+    ],
+    "analysis": {
+      "business_model": "Vistra Corp. is a U.S. independent power producer that generates and sells electricity across multiple fuel types, including nuclear, natural gas, and renewables, primarily into wholesale and retail supply markets.",
+      "sentiment": "Bullish - nuclear project agreement with Amazon-backed X-energy",
+      "why_moved": "Vistra and Amazon-backed X-energy signed an agreement on a proposed U.S. nuclear project, per Reuters. The stock jumped 7.0% intraday to $149.66 off a prior close of $139.86.",
+      "read_across": "Peers followed lower: Constellation Energy +3.1%, NRG Energy +1.9%, and Zhejiang Zheneng +1.7%, suggesting broad sector-level positive flows into nuclear-exposed utilities rather than a single-name event.",
+      "look_out": "The project is explicitly described as 'proposed,' so regulatory approvals, permitting timelines, and capital-commitment milestones from both Vistra and X-energy will be key near-term catalysts or risk points.",
+      "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently on 2026-10-06 with a +10.2% move, indicating at least one prior nuclear-related or similarly sized positive shock to the name."
+    }
   }
 ]
