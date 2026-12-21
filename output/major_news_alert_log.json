@@ -24230,5 +24230,46 @@
       "look_out": "With no identified driver, watch for follow-through risk in the session close and next day; a large unexplained intraday gap in a single name often sees partial reversal if volume does not sustain.",
       "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently on 2026-12-18 (+7.2%), and 12 other Semiconductors-group names have also triggered similar alerts in the same window, suggesting episodic single-name spikes are a recurring feature of the group rather than a one-off."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T01:47:34.770218+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2395.TW",
+      "company": "Advantech",
+      "pct": 7.345360824742264,
+      "last": 833.0,
+      "prev": 776.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "P",
+        "company": "Everpure",
+        "pct": 5.227528888779442
+      },
+      {
+        "ticker": "SNDK",
+        "company": "Sandisk",
+        "pct": -4.381153001793281
+      },
+      {
+        "ticker": "WDC",
+        "company": "Western Digital",
+        "pct": -3.9286352981970474
+      }
+    ],
+    "analysis": {
+      "business_model": "Advantech designs and manufactures industrial and embedded computing hardware, including IoT gateways, industrial PCs, and edge computing platforms sold into manufacturing, logistics, and infrastructure sectors.",
+      "sentiment": "Bullish - large single-day gain with no identifiable negative catalyst",
+      "why_moved": "No specific catalyst or news story was identified; the move is attributed to price action alone per the source data. The +7.3% intraday pop from a prior close of 776 TWD to 833 TWD appears to be a standalone or sector-flow-driven spike rather than an event-driven move.",
+      "read_across": "Peer action is mixed rather than uniformly directional — Everpure up 5.2% while Sandisk and Western Digital both fell (−4.4% and −3.9% respectively) — suggesting a narrower or idiosyncratic rally rather than a broad computer-hardware sector repricing.",
+      "look_out": "With no fundamental catalyst identified, watch whether the move holds on the next session or whether peer names in the Computer Hardware group follow or diverge further, which would signal a sector-level shift versus an isolated name-specific flow.",
+      "memory": "This ticker has triggered this alert once in our tracking over the last 180 days, most recently on 2026-12-18 (+9.9%), and 11 other names in the Computer Hardware group have also triggered the same alert in that window — indicating this is a recurrent pattern of sharp intraday moves across the group rather than a novel event."
+    }
   }
 ]
