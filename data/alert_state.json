@@ -1088,9 +1088,9 @@
       "last_move_asof": "2026-10-15"
     },
     "single:1024.HK": {
-      "last_alert_utc": "2026-10-16T04:09:14.067456+00:00",
-      "last_move_pct": 5.528341245359858,
-      "last_move_asof": "2026-10-16"
+      "last_alert_utc": "2026-12-21T02:17:41.327625+00:00",
+      "last_move_pct": 6.472800599759165,
+      "last_move_asof": "2026-12-21"
     },
     "single:068270.KS": {
       "last_alert_utc": "2026-10-16T06:17:48.238551+00:00",
@@ -1616,9 +1616,19 @@
       "last_alert_utc": "2026-12-21T02:02:13.976105+00:00",
       "last_move_pct": -7.040707729147266,
       "last_move_asof": "2026-12-21"
+    },
+    "single:2891.TW": {
+      "last_alert_utc": "2026-12-21T02:17:40.818351+00:00",
+      "last_move_pct": 6.818186251585212,
+      "last_move_asof": "2026-12-21"
+    },
+    "sector:taiwan technology": {
+      "last_alert_utc": "2026-12-21T02:17:41.838393+00:00",
+      "last_move_pct": 2.4538696562176665,
+      "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T02:00:48.282337+00:00",
+  "last_run_utc": "2026-12-21T02:15:35.074842+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3393,9 +3403,6 @@
     "single:8725.T": {
       "last_attempt_utc": "2026-11-06T04:38:39.843994+00:00"
     },
-    "single:2891.TW": {
-      "last_attempt_utc": "2026-12-16T01:47:15.131893+00:00"
-    },
     "single:8750.T": {
       "last_attempt_utc": "2026-11-06T04:40:10.260432+00:00"
     },
@@ -3956,9 +3963,6 @@
     },
     "single:WTC.AX": {
       "last_attempt_utc": "2026-12-08T23:17:06.358247+00:00"
-    },
-    "single:1024.HK": {
-      "last_attempt_utc": "2026-11-27T06:05:02.325570+00:00"
     },
     "single:8869.KL": {
       "last_attempt_utc": "2026-11-30T01:18:16.291774+00:00"

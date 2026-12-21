@@ -24353,5 +24353,128 @@
       "look_out": "Watch for any company disclosure, broker note, or regulatory filing that may emerge to explain the gap; absent one, the move may reflect positioning unwind or index/ETF flows specific to the stock.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T02:17:41.851535+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2891.TW",
+      "company": "CTBC Financial",
+      "pct": 6.818186251585212,
+      "last": 56.400001525878906,
+      "prev": 52.79999923706055,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2887.TW",
+        "company": "Taishin Financial",
+        "pct": 3.4369923752253673
+      },
+      {
+        "ticker": "8411.T",
+        "company": "Mizuho Financial Group, Inc.",
+        "pct": 3.087175302597589
+      },
+      {
+        "ticker": "HBAN",
+        "company": "Huntington Bancshares",
+        "pct": 2.439028712724922
+      }
+    ],
+    "analysis": {
+      "business_model": "CTBC Financial is a Taiwanese financial holding company whose core revenue drivers are retail and corporate banking (CTBC Bank), securities brokerage, insurance, and trust services.",
+      "sentiment": "Bullish - broad multi-geography bank sector rally with no offsetting negative",
+      "why_moved": "No specific catalyst is stated in the provided information; the move appears to be a sector-wide flow, with peers in Taiwan, Japan, and the U.S. all rallying simultaneously on the same session.",
+      "read_across": "The simultaneous gains across Taishin Financial, Mizuho Financial, and Huntington Bancshares suggest a cross-market financial-sector bid rather than a company-specific event, pointing to a macro or flow-driven move in bank equities.",
+      "look_out": "Without a named catalyst, follow-through risk is elevated; watch whether the move extends or reverses in the next 1-2 sessions to distinguish a genuine re-rating from a one-day flow anomaly.",
+      "memory": "No clear historical parallel comes to mind."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:17:41.851557+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "1024.HK",
+      "company": "Kuaishou",
+      "pct": 6.472800599759165,
+      "last": 22.700000762939453,
+      "prev": 21.31999969482422,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "RDDT",
+        "company": "Reddit",
+        "pct": 7.27145891510661
+      },
+      {
+        "ticker": "9888.HK",
+        "company": "Baidu",
+        "pct": 2.990031917356162
+      },
+      {
+        "ticker": "0700.HK",
+        "company": "Tencent Holdings Limited",
+        "pct": 1.9941313175861453
+      }
+    ],
+    "analysis": {
+      "business_model": "Kuaishou operates a short-video and live-streaming platform in China where users consume and create content; its primary revenue drivers are online marketing, e-commerce, and live-streaming virtual gifts.",
+      "sentiment": "Bullish - broad internet-content sector strength with no negative catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, regulatory action) is identified; the move appears to be sector-driven, with Reddit, Baidu, and Tencent all gaining simultaneously, suggesting a flow into the Internet Content & Information group rather than a company-specific event.",
+      "read_across": "The simultaneous gains in Reddit (+7.3%), Baidu (+3.0%), and Tencent (+2.0%) indicate a broad bid across internet content and information names globally, suggesting a sentiment shift favorable to the group rather than an isolated Kuaishou event.",
+      "look_out": "Watch whether the peer group (Reddit, Baidu, Tencent) follows through on subsequent sessions to confirm a sustained sector rotation, or if Kuaishou reverts toward its prior close if this proves a one-day flow.",
+      "memory": "Kuaishou triggered this same alert once in the last 180 days (2026-10-16, +5.5%), and four other names in the Internet Content & Information group also triggered it over that window, indicating this is a recurring pattern of group-wide volatility rather than an isolated shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:17:41.851561+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 9.95732574679944,
+      "last": 773.0,
+      "prev": 703.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2395.TW",
+        "company": "Advantech",
+        "pct": 7.60309278350515
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 5.831265508684869
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 5.238095238095242
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek designs and sells semiconductor integrated circuits, primarily Wi-Fi and Bluetooth connectivity chips, audio codecs, and USB interface controllers for consumer electronics, networking, and IoT devices.",
+      "sentiment": "Bullish - broad Taiwan tech supply chain bid, no single catalyst identified",
+      "why_moved": "No specific news story or corporate catalyst is identified in the available data. The +10.0% intraday move (773.00 TWD vs. prior close 703.00) appears driven by a broad sector-wide rally in Taiwan tech names rather than a company-specific event.",
+      "read_across": "Advantech (+7.6%), Largan (+5.8%), and Delta Electronics (+5.2%) are all moving in the same direction, indicating a sector-wide bid across Taiwan's hardware and electronics supply chain rather than an isolated idiosyncratic move in Realtek.",
+      "look_out": "Watch whether the broader Taiwan tech bid follows through into the next session, and whether any macro or policy catalyst (e.g., tariff, subsidy, or AI-infrastructure demand signal) emerges to confirm or reverse the move.",
+      "memory": "Realtek has triggered this alert 2x in the last 180 days per our tracking, most recently on 2026-12-21 with a +9.8% move, indicating this name is prone to sharp single-day spikes that may not always be followed by sustained trend."
+    }
   }
 ]
