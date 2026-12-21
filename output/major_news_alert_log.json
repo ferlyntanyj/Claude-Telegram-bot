@@ -25132,5 +25132,46 @@
       "look_out": "With no identifiable fundamental catalyst, the key question is whether the sector-wide bid sustains on volume or fades as a one-day flow event; a continued drift higher in the peer group would confirm broader sector momentum.",
       "memory": "Our own tracking shows this ticker triggered a similar alert once in the past 180 days, most recently on 2026-12-21 (+6.0%), indicating episodic sharp moves of this magnitude on Yaskawa are not unusual and warrant monitoring for follow-through rather than assuming a new regime."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T05:01:32.638383+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7201.T",
+      "company": "Nissan Motor Co., Ltd.",
+      "pct": 6.126914660831506,
+      "last": 242.5,
+      "prev": 228.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "2015.HK",
+        "company": "Li Auto",
+        "pct": 5.937920476859482
+      },
+      {
+        "ticker": "TSLA",
+        "company": "Tesla, Inc.",
+        "pct": 4.600693521561983
+      },
+      {
+        "ticker": "7203.T",
+        "company": "Toyota Motor Corp.",
+        "pct": 3.80205190102596
+      }
+    ],
+    "analysis": {
+      "business_model": "Nissan Motor Co., Ltd. is a Japanese automobile manufacturer whose core revenue comes from designing, producing, and selling passenger vehicles, crossovers, and light commercial vehicles globally.",
+      "sentiment": "Bullish - broad auto sector rally with no single named catalyst",
+      "why_moved": "No specific catalyst is identified in the available data; the headline explicitly notes 'no specific news story found — price move only.' The move appears to be part of a sector-wide bid, with all listed auto peers rising in tandem.",
+      "read_across": "Li Auto (+5.9%), Tesla (+4.6%), and Toyota (+3.8%) all moved in the same direction, suggesting a broad-based auto-sector rally rather than an idiosyncratic Nissan event.",
+      "look_out": "Without a named catalyst, follow-through risk is elevated; absence of a confirming news event on the next session would suggest a low-conviction, flow-driven move rather than a fundamental re-rating.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
