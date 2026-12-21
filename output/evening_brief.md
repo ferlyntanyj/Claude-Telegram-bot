@@ -1,22 +1,23 @@
-# Asia Market Evening Brief -- 19 Dec 2026, 00:14 SGT
+# Asia Market Evening Brief -- 22 Dec 2026, 03:49 SGT
 
 ## Macro & policy
-- [Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5) — Reuters
-- [BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027](https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027) — Nikkei Asia
-- [The yuan is chasing borrowers; the yen kept its investors](https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors) — Nikkei Asia
-- [Philippines hikes interest rates even as economy keeps slowing](https://asia.nikkei.com/economy/philippines-hikes-interest-rates-even-as-economy-keeps-slowing) — Nikkei Asia
-- [Nidec won't be delisted solely over lack of clean audit: Tokyo bourse](https://asia.nikkei.com/business/markets/equities/nidec-won-t-be-delisted-solely-over-lack-of-clean-audit-tokyo-bourse) — Nikkei Asia
+- [Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner](https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner) — Nikkei Asia
+- [Japan's parliament wraps up, BOJ governor speech, Thai rate decision](https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision) — Nikkei Asia
+- [SMFG to increase JGB buying in 2027, sees one more rate hike before summer, CEO says](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUTV2YldoTXVwazlDTGE5MjlubTBNRmVQdmFkT1ltSDNvbkpELTZXSV9pbi1HUmVTRVB0VGJ2akNpN2ZHZFg3NVlFUEJVVkgxMU9jbG5VVHZOVWE0alJMZWFkM1BlTURfMjFieWlpOWFqcDcxVElFSUtNMXFIZm5sbXo0bGplU2Y1TjRQMXF1UUtsSlc4LS1HZmZRLUJXQXB4dlA0TzdCWUVpeUVoeWZkSGZBMWFsOU1IT2YtUlZKSnpNVXc?oc=5) — Reuters
+- [Analysis:Bank of Japan's rate-hike push faces political test in 2027](https://www.channelnewsasia.com/business/analysisbank-japans-rate-hike-push-faces-political-test-in-2027-6729471) — CNA Business
+- [Malaysian stocks, ringgit hit over one-year lows as BN withdraws support for Anwar](https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support) — The Straits Times
 
 ## Markets
-- [Asian shares gain after Nvidia powers rise in US tech stocks](https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks) — Nikkei Asia
-- [Columbia-Nikkei journalism scholarship awarded to Thisanka Siripala](https://asia.nikkei.com/announcements/columbia-nikkei-journalism-scholarship-awarded-to-thisanka-siripala) — Nikkei Asia
-- [South Korea plans to double hacking prison terms as data breaches surge](https://www.straitstimes.com/asia/east-asia/south-korea-plans-to-double-hacking-prison-terms-as-data-breaches-surge) — The Straits Times
+- [Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll](https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll) — Nikkei Asia
+- [LG pivots to physical AI as Chinese rivals surge in appliances](https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances) — Nikkei Asia
+- [Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era](https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era) — Nikkei Asia
+- [Sony pulls bid for Japanese lens maker Tamron, Nikkei reports](https://www.channelnewsasia.com/business/sony-pulls-bid-japanese-lens-maker-tamron-nikkei-reports-6730311) — CNA Business
 
 ## Geopolitics
-- [Ousted Philippine VP Duterte says she accepts conviction](https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTJNQTJROFQwQzJfN3ZXR0dSRnlRN1o2RG1DZ2EwRUJNS3hXemp1a1hTQWRqRXgwZGpXemh3OUVEMmlrOW5PN1ZxazdHaUEwU25DcFNhOFFoMGVjNWh3QndpNUhqY29mOXlBNHByZ3NpdnBTbnd4RkVpZ01laGp2ZTQ4aHdQcnAxaFF4NGx2UHFhY0k4dG9v?oc=5) — Reuters
-- ['Time running out' as China bends Taiwan Strait status quo: think tank](https://asia.nikkei.com/politics/international-relations/taiwan-tensions/time-running-out-as-china-bends-taiwan-strait-status-quo-think-tank) — Nikkei Asia
-- [Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry](https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-singapore-s-tech-hub-status-tested-by-u.s.-china-rivalry) — Nikkei Asia
-- [Myanmar military's fight for border trade puts Thailand in a bind](https://asia.nikkei.com/politics/international-relations/myanmar-military-s-fight-for-border-trade-puts-thailand-in-a-bind) — Nikkei Asia
-- [Foxconn says Nvidia AI chips stolen in Taiwan](https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan) — Nikkei Asia
+- [Schools become senior homes as Taiwan, Singapore adapt to low birth rates](https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates) — Nikkei Asia
+- [Taiwan's diplomatic scene bustles despite international exclusion](https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion) — Nikkei Asia
+- [Trump hints at possible meeting with North Korea's Kim next year](https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year) — Nikkei Asia
+- [China accuses US of 'abusing export controls' in response to proposed chip restrictions](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTkZ4RTNXUVlSc3R6bGNRYU1kaWZzM1NRcEJaRy1QUVJjb3FIQldvcl9NYnppb1Raak1Ua1NRdlZjSF8xaWY5aXUza3dNQTNkZHdLbm9sdkxPOEQ5eVNjMU5DQ2ZHbTBSVXVXRkllRkdjTGdwOGRkZzhoQ3VwQ0hWbF92Y2pMcjIzc0RGOFJhZ1ZhQkYtamx1RHQ0LTdPbTRxQl9kTW5ZQnd4RVdqb2t1MThMMlRic0hjNldTT1Z6ejRNM0NqOXBjckk4dkJpUnhkMVRsQUx4MEFyQQ?oc=5) — Yahoo Finance
+- [Washington’s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.](https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMzdBbWV2MV9xV1pyeEFDRmlPV1pVRG5LWW1yWHU3VnVKZWdiNDdzMmR6Znp4VElHMUxLRnJYSUpNLTJxVm9nQTB6WDVrRjZTeDZWcm1sbXZJRG5VZzZzcmVCMmlhZ01NM0lvU25rR1BEa3dtdTY0dEQzRFduaWNfMnJqUllud19IYmlLQlRFZW1PMGlBdERwUUc4VGMyZGpwTUJEQTZNVC1DT2FoQW5YZEdVM1o1eVE0RlRibXpXMmJMYkJ3cVlyTzNUUGtIUGlyNjRXREktcndlNHdxeGUxYTBwZVF2Tk5k?oc=5) — MarketWatch
 
-_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (13 headlines, 14h window)._
+_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (14 headlines, 14h window)._
