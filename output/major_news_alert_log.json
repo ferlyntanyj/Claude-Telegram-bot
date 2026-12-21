@@ -25009,5 +25009,128 @@
       "look_out": "Watch whether the sector-wide momentum holds through the close and into the next session, since the absence of a named catalyst raises follow-through risk if buying was purely technical or flow-driven.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T04:49:42.863638+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2454.TW",
+      "company": "MediaTek",
+      "pct": 6.060606060606055,
+      "last": 3850.0,
+      "prev": 3630.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 9.95732574679944
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "pct": -6.215326943527943
+      },
+      {
+        "ticker": "6723.T",
+        "company": "Renesas Electronics Corp.",
+        "pct": -5.959766873472461
+      }
+    ],
+    "analysis": {
+      "business_model": "MediaTek designs and sells semiconductor chipsets, primarily for mobile devices and other consumer electronics, generating revenue from licensing and chip sales to OEMs.",
+      "sentiment": "Mixed - peers diverging with Realtek up, Micron and Renesas down",
+      "why_moved": "No specific catalyst is identified in the available data; this is a price-move-only alert. The +6.1% intraday gain (3850 TWD from a 3630 prior close) appears to be a standalone or flow-driven move rather than a news-driven event.",
+      "read_across": "Semiconductor peers are notably split: Realtek (+10.0%) moves in the same direction while Micron (-6.2%) and Renesas (-6.0%) move sharply lower, suggesting the move is not a broad sector re-rating but more likely product-line- or region-specific.",
+      "look_out": "The key follow-through risk is whether this is another instance of repeated volatility rather than a sustained signal, and whether the divergence from Micron and Renesas resolves in the next session.",
+      "memory": "MediaTek has triggered this same alert 3x in the last 180 days (most recently 2026-09-29 at -6.1%), and 12 other semiconductor names have done so in the same window, indicating a pattern of recurrent intra-group volatility rather than a one-off shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T04:49:42.863651+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6920.T",
+      "company": "Lasertec Corp.",
+      "pct": 6.063774176685843,
+      "last": 40580.0,
+      "prev": 38260.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -3.8087779533455324
+      },
+      {
+        "ticker": "7735.T",
+        "company": "Screen Holdings Co., Ltd.",
+        "pct": -3.0771178928707066
+      },
+      {
+        "ticker": "6857.T",
+        "company": "Advantest Corp.",
+        "pct": 2.065904046440159
+      }
+    ],
+    "analysis": {
+      "business_model": "Lasertec is a Japanese maker of laser-based automatic wafer inspection and metrology equipment, selling systems to semiconductor fabs that detect defects on wafers during fabrication.",
+      "sentiment": "Mixed - no catalyst identified, peers sharply divergent",
+      "why_moved": "No specific catalyst is stated in the available data; this is a price-only move of +6.1% (38,260 to 40,580 JPY) with no accompanying headline or corporate event identified.",
+      "read_across": "Peer divergence is notable: Teradyne -3.8% and Screen Holdings -3.1% while Advantest is only +2.1%, suggesting a company-specific or flow-driven move rather than a sector-wide catalyst in semiconductor test & inspection.",
+      "look_out": "Watch whether the +6.1% move follows through into the close or on the next session, and whether the peer divergence (TER, Screen lagging) resolves or widens.",
+      "memory": "This ticker has triggered the same alert 7 times in the last 180 days, most recently on 2026-10-28 (+5.2%), making today's +6.1% move consistent with a recurring pattern of sharp single-day swings rather than a novel shock; 5 other names in the Semiconductor Equipment & Materials group have also triggered it in the same window."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T04:49:42.863656+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6506.T",
+      "company": "Yaskawa Electric Corp.",
+      "pct": 6.404302126619399,
+      "last": 4353.0,
+      "prev": 4091.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "6503.T",
+        "company": "Mitsubishi Electric Corp.",
+        "pct": 3.8531005418422692
+      },
+      {
+        "ticker": "6504.T",
+        "company": "Fuji Electric Co., Ltd.",
+        "pct": 3.113478082752974
+      },
+      {
+        "ticker": "5801.T",
+        "company": "Furukawa Electric Co., Ltd.",
+        "pct": 1.0553470919324681
+      }
+    ],
+    "analysis": {
+      "business_model": "Yaskawa Electric designs and manufactures industrial robots, motion control components, and servo systems used in automotive, electronics, and general manufacturing automation lines.",
+      "sentiment": "Bullish - broad Japanese industrial-electric sector rally, no single catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) is identified in the available data; this is a price-move-only alert. The +6.4% intraday move is accompanied by a coordinated sector-wide gain among Japanese industrial-electric peers, suggesting a broad sector flow rather than a company-specific event.",
+      "read_across": "Mitsubishi Electric (+3.9%), Fuji Electric (+3.1%), and Furukawa Electric (+1.1%) are all meaningfully higher, indicating the move is sector-driven across Japanese industrial electrification and automation names rather than idiosyncratic to Yaskawa.",
+      "look_out": "With no identifiable fundamental catalyst, the key question is whether the sector-wide bid sustains on volume or fades as a one-day flow event; a continued drift higher in the peer group would confirm broader sector momentum.",
+      "memory": "Our own tracking shows this ticker triggered a similar alert once in the past 180 days, most recently on 2026-12-21 (+6.0%), indicating episodic sharp moves of this magnitude on Yaskawa are not unusual and warrant monitoring for follow-through rather than assuming a new regime."
+    }
   }
 ]
