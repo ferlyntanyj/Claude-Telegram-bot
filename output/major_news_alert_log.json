@@ -25296,5 +25296,46 @@
       "look_out": "Without a confirmed catalyst, the key question is follow-through: whether volume and price hold into the next session or the move reverses as a spike-and-fade. Any subsequent earnings or macro data (construction permits, freight volumes) will need to validate the repricing.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T15:47:05.794526+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "MTX.DE",
+      "company": "MTU Aero Engines",
+      "pct": 6.984444116921207,
+      "last": 323.20001220703125,
+      "prev": 302.1000061035156,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "HII",
+        "company": "Huntington Ingalls Industries",
+        "pct": 2.9886551768891767
+      },
+      {
+        "ticker": "GE",
+        "company": "GE Aerospace",
+        "pct": 2.6529003117029326
+      },
+      {
+        "ticker": "AXON",
+        "company": "Axon Enterprise",
+        "pct": 2.5816122469635827
+      }
+    ],
+    "analysis": {
+      "business_model": "MTU Aero Engines is a German manufacturer of commercial, business-jet, and turbine aircraft engines and components, with revenue driven by engine sales and aftermarket parts/services to global airline and OEM customers.",
+      "sentiment": "Bullish - no named catalyst, intraday +7% sector-wide A&D rally",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade) is identified in the available data — this is a price move only. The +7.0% intraday advance in MTU coincided with broad positive moves across Aerospace & Defense peers (HII +3.0%, GE +2.7%, AXON +2.6%), consistent with a sector-wide flow or sentiment shift.",
+      "read_across": "The simultaneous positive moves in HII, GE Aerospace, and Axon suggest a group-level bid across Aerospace & Defense rather than an idiosyncratic MTU story. International engine and defense peers may see sustained elevation if the sector flow persists.",
+      "look_out": "Watch whether the move holds above the 323 EUR level into close and whether the broader A&D group continues to outperform on subsequent sessions. The prior -8.8% alert on 2026-12-21 makes follow-through or a reversion within days a key risk to monitor.",
+      "memory": "In our own tracking over the last 180 days, this ticker has triggered the alert once before (2026-12-21, -8.8%), and 10 other names in the Aerospace & Defense group have also triggered it in the same window — indicating the group has been experiencing repeated sharp moves, making this a recurring volatility pattern rather than a one-off event."
+    }
   }
 ]
