@@ -23994,5 +23994,46 @@
       "look_out": "With no identifiable fundamental catalyst, the move carries elevated reversal risk if it proves to be pure positioning or algorithmic flow. Watch whether the price holds above prior close on volume or fades intraday.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T00:16:28.489797+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6723.T",
+      "company": "Renesas Electronics Corp.",
+      "pct": -8.023517205602626,
+      "last": 2659.5,
+      "prev": 2891.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "2408.TW",
+        "company": "Nanya Technology",
+        "pct": -8.976377952755909
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "pct": -6.215326943527943
+      },
+      {
+        "ticker": "IFX.DE",
+        "company": "Infineon Technologies",
+        "pct": 4.253546610654135
+      }
+    ],
+    "analysis": {
+      "business_model": "Renesas Electronics designs and sells semiconductor products including microcontrollers, power ICs, and analog chips, primarily serving automotive and industrial customers.",
+      "sentiment": "Bearish - broad semiconductor group selling with 12 peers also triggering alert",
+      "why_moved": "No specific catalyst is identified; the headline explicitly notes 'no specific news story found — price move only.' The move appears to be part of a broad semiconductor sector sell-off rather than a company-specific event.",
+      "read_across": "Multiple peers matched the decline — Nanya Technology fell 9.0% and Micron 6.2% — while Infineon bucked the move at +4.3%, suggesting a group-wide flow rather than a single-name issue. Twelve other names in the Semiconductors group triggered the same alert within the last 180 days, indicating persistent sector-level pressure.",
+      "look_out": "Watch whether the broader semiconductor group sees follow-through selling or a stabilization, particularly whether Micron and Nanya can recover from their steeper drops. The Infineon outperformance is a potential early signal of a split in the group worth monitoring.",
+      "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently 2026-10-15 at -8.4%, indicating this is a repeat rather than an isolated event. Twelve other Semiconductors names have also triggered the same alert in the same window, pointing to a recurring pattern of sharp intra-group moves."
+    }
   }
 ]
