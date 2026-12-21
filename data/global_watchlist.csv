@@ -1,840 +1,1175 @@
 ticker,company_name,exchange,region,currency,market_cap_usd,sector,industry
-AAPL,Apple Inc.,NYSE/Nasdaq,US,USD,4840669912897,Technology,Consumer Electronics
-GOOGL,Alphabet Inc. (Class A),NYSE/Nasdaq,US,USD,3314708219971,Communication Services,Internet Content & Information
-GOOG,Alphabet Inc. (Class C),NYSE/Nasdaq,US,USD,3267007439941,Communication Services,Internet Content & Information
-MSFT,Microsoft,NYSE/Nasdaq,US,USD,3207513212067,Technology,Software - Infrastructure
-NVDA,Nvidia,NYSE/Nasdaq,US,USD,3005791259766,Technology,Semiconductors
-AMZN,Amazon,NYSE/Nasdaq,US,USD,2741022488586,Consumer Cyclical,Internet Retail
-META,Meta Platforms,NYSE/Nasdaq,US,USD,1695241190536,Communication Services,Internet Content & Information
-AVGO,Broadcom,NYSE/Nasdaq,US,USD,1689435363004,Technology,Semiconductors
-2330.TW,TSMC,TWSE,Taiwan,TWD,1608561485435,Technology,Semiconductors
-TSLA,"Tesla, Inc.",NYSE/Nasdaq,US,USD,1434910483669,Consumer Cyclical,Auto Manufacturers
-LLY,Lilly (Eli),NYSE/Nasdaq,US,USD,1210691686493,Healthcare,Drug Manufacturers - General
-BRK-B,Berkshire Hathaway,NYSE/Nasdaq,US,USD,1195626363220,Financial Services,Insurance - Diversified
-WMT,Walmart,NYSE/Nasdaq,US,USD,969695816460,Consumer Defensive,Discount Stores
-MU,Micron Technology,NYSE/Nasdaq,US,USD,874427195945,Technology,Semiconductors
-V,Visa Inc.,NYSE/Nasdaq,US,USD,801201238960,Financial Services,Credit Services
-JPM,JPMorgan Chase,NYSE/Nasdaq,US,USD,781997335357,Financial Services,Banks - Diversified
-AMD,Advanced Micro Devices,NYSE/Nasdaq,US,USD,688159728740,Technology,Semiconductors
-JNJ,Johnson & Johnson,NYSE/Nasdaq,US,USD,625515490702,Healthcare,Drug Manufacturers - General
-XOM,ExxonMobil,NYSE/Nasdaq,US,USD,618308129501,Energy,Oil & Gas Integrated
-MA,Mastercard,NYSE/Nasdaq,US,USD,573299231855,Financial Services,Credit Services
-ABBV,AbbVie,NYSE/Nasdaq,US,USD,508189687975,Healthcare,Drug Manufacturers - General
-CSCO,Cisco,NYSE/Nasdaq,US,USD,474315931392,Technology,Communication Equipment
-COST,Costco,NYSE/Nasdaq,US,USD,460452422188,Consumer Defensive,Discount Stores
-PLTR,Palantir Technologies,NYSE/Nasdaq,US,USD,425621353200,Technology,Software - Infrastructure
-0700.HK,Tencent Holdings Limited,HKEX,Hong Kong,HKD,403678083042,Communication Services,Internet Content & Information
-KO,Coca-Cola Company (The),NYSE/Nasdaq,US,USD,401539548195,Consumer Defensive,Beverages - Non-Alcoholic
-PG,Procter & Gamble,NYSE/Nasdaq,US,USD,401405267962,Consumer Defensive,Household & Personal Products
-CVX,Chevron Corporation,NYSE/Nasdaq,US,USD,385157963889,Energy,Oil & Gas Integrated
-PANW,Palo Alto Networks,NYSE/Nasdaq,US,USD,356030753998,Technology,Software - Infrastructure
-GE,GE Aerospace,NYSE/Nasdaq,US,USD,352238664266,Industrials,Aerospace & Defense
-HD,Home Depot (The),NYSE/Nasdaq,US,USD,341115796727,Consumer Cyclical,Home Improvement Retail
-1398.HK,Industrial and Commercial Bank of China,HKEX,Hong Kong,HKD,340755605785,Financial Services,Banks - Diversified
-MRK,Merck & Co.,NYSE/Nasdaq,US,USD,340055996221,Healthcare,Drug Manufacturers - General
-0939.HK,China Construction Bank,HKEX,Hong Kong,HKD,323243352048,Financial Services,Banks - Diversified
-ORCL,Oracle Corporation,NYSE/Nasdaq,US,USD,311677277164,Technology,Software - Infrastructure
-BAC,Bank of America,NYSE/Nasdaq,US,USD,306161581849,Financial Services,Banks - Diversified
-UNH,UnitedHealth Group,NYSE/Nasdaq,US,USD,304692477933,Healthcare,Healthcare Plans
-PM,Philip Morris International,NYSE/Nasdaq,US,USD,283566207168,Consumer Defensive,Tobacco
-INTC,Intel,NYSE/Nasdaq,US,USD,279240007858,Technology,Semiconductors
-RTX,RTX Corporation,NYSE/Nasdaq,US,USD,276878201755,Industrials,Aerospace & Defense
-0005.HK,HSBC Holdings plc,HKEX,Hong Kong,HKD,268466377811,Financial Services,Banks - Diversified
-IBM,IBM,NYSE/Nasdaq,US,USD,258008519327,Technology,Information Technology Services
-AMGN,Amgen,NYSE/Nasdaq,US,USD,255899814823,Healthcare,Drug Manufacturers - General
-MS,Morgan Stanley,NYSE/Nasdaq,US,USD,250786471944,Financial Services,Capital Markets
-7203.T,Toyota Motor Corp.,TSE,Japan,JPY,250233332354,Consumer Cyclical,Auto Manufacturers
-TMO,Thermo Fisher Scientific,NYSE/Nasdaq,US,USD,248419763163,Healthcare,Diagnostics & Research
-CAT,Caterpillar Inc.,NYSE/Nasdaq,US,USD,244963896988,Industrials,Farm & Heavy Construction Machinery
-NFLX,Netflix,NYSE/Nasdaq,US,USD,243669379711,Communication Services,Entertainment
-TXN,Texas Instruments,NYSE/Nasdaq,US,USD,243451245286,Technology,Semiconductors
-ANET,Arista Networks,NYSE/Nasdaq,US,USD,242175273500,Technology,Computer Hardware
-AMAT,Applied Materials,NYSE/Nasdaq,US,USD,238095096130,Technology,Semiconductor Equipment & Materials
-CRWD,CrowdStrike,NYSE/Nasdaq,US,USD,236001445294,Technology,Software - Infrastructure
-3988.HK,Bank of China Ltd,HKEX,Hong Kong,HKD,232795493234,Financial Services,Banks - Diversified
-LIN,Linde plc,NYSE/Nasdaq,US,USD,232581021875,Basic Materials,Specialty Chemicals
-SAP.DE,SAP,XETRA,Germany,EUR,228260799362,Technology,Software - Application
-DIS,Walt Disney Company (The),NYSE/Nasdaq,US,USD,226211453400,Communication Services,Entertainment
-GS,Goldman Sachs,NYSE/Nasdaq,US,USD,225767839099,Financial Services,Capital Markets
-WFC,Wells Fargo,NYSE/Nasdaq,US,USD,223112515650,Financial Services,Banks - Diversified
-LRCX,Lam Research,NYSE/Nasdaq,US,USD,220253839869,Technology,Semiconductor Equipment & Materials
-9988.HK,Alibaba Group,HKEX,Hong Kong,HKD,216601319121,Consumer Cyclical,Internet Retail
-0941.HK,China Mobile Ltd,HKEX,Hong Kong,HKD,215342021159,Communication Services,Telecom Services
-SIE.DE,Siemens,XETRA,Germany,EUR,213495598749,Industrials,Specialty Industrial Machinery
-0857.HK,PetroChina Company Limited,HKEX,Hong Kong,HKD,210728502229,Energy,Oil & Gas Integrated
-8306.T,"Mitsubishi Ufj Financial Group, Inc.",TSE,Japan,JPY,210651993196,Financial Services,Banks - Diversified
-MCD,McDonald's,NYSE/Nasdaq,US,USD,202849595858,Consumer Cyclical,Restaurants
-AXP,American Express,NYSE/Nasdaq,US,USD,202080902356,Financial Services,Credit Services
-VZ,Verizon,NYSE/Nasdaq,US,USD,200598565787,Communication Services,Telecom Services
-GILD,Gilead Sciences,NYSE/Nasdaq,US,USD,197511527707,Healthcare,Drug Manufacturers - General
-DELL,Dell Technologies,NYSE/Nasdaq,US,USD,190376841216,Technology,Computer Hardware
-PEP,PepsiCo,NYSE/Nasdaq,US,USD,187594943715,Consumer Defensive,Beverages - Non-Alcoholic
-WELL,Welltower,NYSE/Nasdaq,US,USD,187114529866,Real Estate,REIT - Healthcare Facilities
-GEV,GE Vernova,NYSE/Nasdaq,US,USD,186599980885,Industrials,Specialty Industrial Machinery
-ALV.DE,Allianz,XETRA,Germany,EUR,182194076236,Financial Services,Insurance - Diversified
-APH,Amphenol,NYSE/Nasdaq,US,USD,181465999431,Technology,Electronic Components
-ABT,Abbott Laboratories,NYSE/Nasdaq,US,USD,180546256953,Healthcare,Medical Devices
-KLAC,KLA Corporation,NYSE/Nasdaq,US,USD,179261574193,Technology,Semiconductor Equipment & Materials
-C,Citigroup,NYSE/Nasdaq,US,USD,176676526822,Financial Services,Banks - Diversified
-DE,Deere & Company,NYSE/Nasdaq,US,USD,169142764874,Industrials,Farm & Heavy Construction Machinery
-UNP,Union Pacific Corporation,NYSE/Nasdaq,US,USD,169126646174,Industrials,Railroads
-TMUS,T-Mobile US,NYSE/Nasdaq,US,USD,168657380048,Communication Services,Telecom Services
-NEE,NextEra Energy,NYSE/Nasdaq,US,USD,168602431999,Utilities,Utilities - Regulated Electric
-BLK,BlackRock,NYSE/Nasdaq,US,USD,167251366288,Financial Services,Asset Management
-2454.TW,MediaTek,TWSE,Taiwan,TWD,166725102772,Technology,Semiconductors
-3968.HK,China Merchants Bank,HKEX,Hong Kong,HKD,165631781884,Financial Services,Banks - Regional
-ADI,Analog Devices,NYSE/Nasdaq,US,USD,160345110291,Technology,Semiconductors
-QCOM,Qualcomm,NYSE/Nasdaq,US,USD,160296697388,Technology,Semiconductors
-PFE,Pfizer,NYSE/Nasdaq,US,USD,158484434786,Healthcare,Drug Manufacturers - General
-DHR,Danaher Corporation,NYSE/Nasdaq,US,USD,157780858886,Healthcare,Diagnostics & Research
-SCHW,Charles Schwab Corporation,NYSE/Nasdaq,US,USD,156617935465,Financial Services,Capital Markets
-TJX,TJX Companies,NYSE/Nasdaq,US,USD,152337544847,Consumer Cyclical,Apparel Retail
-T,AT&T,NYSE/Nasdaq,US,USD,152176254893,Communication Services,Telecom Services
-6758.T,Sony Group Corp.,TSE,Japan,JPY,150191592587,Technology,Consumer Electronics
-COP,ConocoPhillips,NYSE/Nasdaq,US,USD,149411684400,Energy,Oil & Gas E&P
-6501.T,"Hitachi, Ltd.",TSE,Japan,JPY,148177654163,Industrials,Conglomerates
-9983.T,"Fast Retailing Co., Ltd.",TSE,Japan,JPY,147116148841,Consumer Cyclical,Apparel Retail
-APP,AppLovin,NYSE/Nasdaq,US,USD,144088659006,Communication Services,Advertising Agencies
-ISRG,Intuitive Surgical,NYSE/Nasdaq,US,USD,142569362827,Healthcare,Medical Instruments & Supplies
-6098.T,"Recruit Holdings Co., Ltd.",TSE,Japan,JPY,141992490496,Communication Services,Internet Content & Information
-LMT,Lockheed Martin,NYSE/Nasdaq,US,USD,140905893493,Industrials,Aerospace & Defense
-DTE.DE,Deutsche Telekom,XETRA,Germany,EUR,139700539677,Communication Services,Telecom Services
-ACN,Accenture,NYSE/Nasdaq,US,USD,137895844463,Technology,Information Technology Services
-MRVL,Marvell Technology,NYSE/Nasdaq,US,USD,137512136862,Technology,Semiconductors
-CB,Chubb Limited,NYSE/Nasdaq,US,USD,136016378509,Financial Services,Insurance - Property & Casualty
-8316.T,"Sumitomo Mitsui Financial Group, Inc.",TSE,Japan,JPY,135813414457,Financial Services,Banks - Diversified
-VRTX,Vertex Pharmaceuticals,NYSE/Nasdaq,US,USD,134068181064,Healthcare,Biotechnology
-CRM,Salesforce,NYSE/Nasdaq,US,USD,131678302429,Technology,Software - Application
-SPGI,S&P Global,NYSE/Nasdaq,US,USD,130301353354,Financial Services,Financial Data & Stock Exchanges
-0883.HK,CNOOC Limited,HKEX,Hong Kong,HKD,128501802962,Energy,Oil & Gas E&P
-PGR,Progressive Corporation,NYSE/Nasdaq,US,USD,128139635590,Financial Services,Insurance - Property & Casualty
-LOW,Lowe's,NYSE/Nasdaq,US,USD,127122237835,Consumer Cyclical,Home Improvement Retail
-MO,Altria,NYSE/Nasdaq,US,USD,125606125005,Consumer Defensive,Tobacco
-FTNT,Fortinet,NYSE/Nasdaq,US,USD,124834534784,Technology,Software - Infrastructure
-ETN,Eaton Corporation,NYSE/Nasdaq,US,USD,124793970474,Industrials,Specialty Industrial Machinery
-9984.T,Softbank Group Corp.,TSE,Japan,JPY,123736360849,Communication Services,Telecom Services
-UBER,Uber,NYSE/Nasdaq,US,USD,123136663734,Technology,Software - Application
-ADP,Automatic Data Processing,NYSE/Nasdaq,US,USD,122312260965,Technology,Software - Application
-BA,Boeing,NYSE/Nasdaq,US,USD,122100688206,Industrials,Aerospace & Defense
-MCK,McKesson,NYSE/Nasdaq,US,USD,122011141070,Healthcare,Medical Distribution
-STX,Seagate Technology,NYSE/Nasdaq,US,USD,121180719340,Technology,Computer Hardware
-PLD,Prologis,NYSE/Nasdaq,US,USD,120981293480,Real Estate,REIT - Industrial
-WDC,Western Digital,NYSE/Nasdaq,US,USD,118965550651,Technology,Computer Hardware
-6857.T,Advantest Corp.,TSE,Japan,JPY,118674422344,Technology,Semiconductor Equipment & Materials
-SBUX,Starbucks,NYSE/Nasdaq,US,USD,118234072588,Consumer Cyclical,Restaurants
-PH,Parker Hannifin,NYSE/Nasdaq,US,USD,118210704211,Industrials,Specialty Industrial Machinery
-2318.HK,Ping An Insurance,HKEX,Hong Kong,HKD,117997693287,Financial Services,Insurance - Life
-8058.T,Mitsubishi Corp.,TSE,Japan,JPY,116538645112,Industrials,Conglomerates
-MDT,Medtronic,NYSE/Nasdaq,US,USD,114557594135,Healthcare,Medical Devices
-BKNG,Booking Holdings,NYSE/Nasdaq,US,USD,113295446768,Consumer Cyclical,Travel Services
-ENR.DE,Siemens Energy,XETRA,Germany,EUR,112697971501,Industrials,Specialty Industrial Machinery
-CME,CME Group,NYSE/Nasdaq,US,USD,112591681677,Financial Services,Financial Data & Stock Exchanges
-SYK,Stryker Corporation,NYSE/Nasdaq,US,USD,111812798003,Healthcare,Medical Devices
-6861.T,Keyence Corp.,TSE,Japan,JPY,111694956532,Technology,Scientific & Technical Instruments
-BMY,Bristol Myers Squibb,NYSE/Nasdaq,US,USD,111177827100,Healthcare,Drug Manufacturers - General
-1088.HK,China Shenhua Energy,HKEX,Hong Kong,HKD,110532254198,Energy,Thermal Coal
-ABNB,Airbnb,NYSE/Nasdaq,US,USD,109893888582,Consumer Cyclical,Travel Services
-8035.T,Tokyo Electron Ltd.,TSE,Japan,JPY,109124307141,Technology,Semiconductor Equipment & Materials
-NEM,Newmont,NYSE/Nasdaq,US,USD,108543725002,Basic Materials,Gold
-SO,Southern Company,NYSE/Nasdaq,US,USD,107903712523,Utilities,Utilities - Regulated Electric
-8411.T,"Mizuho Financial Group, Inc.",TSE,Japan,JPY,107731209383,Financial Services,Banks - Regional
-REGN,Regeneron Pharmaceuticals,NYSE/Nasdaq,US,USD,107124399950,Healthcare,Biotechnology
-MAR,Marriott International,NYSE/Nasdaq,US,USD,106469054563,Consumer Cyclical,Lodging
-CVS,CVS Health,NYSE/Nasdaq,US,USD,102012481304,Healthcare,Healthcare Plans
-COF,Capital One,NYSE/Nasdaq,US,USD,101361346883,Financial Services,Credit Services
-SNDK,Sandisk,NYSE/Nasdaq,US,USD,101349873071,Technology,Computer Hardware
-GD,General Dynamics,NYSE/Nasdaq,US,USD,101033946516,Industrials,Aerospace & Defense
-HCA,HCA Healthcare,NYSE/Nasdaq,US,USD,100373891732,Healthcare,Medical Care Facilities
-MRSH,Marsh McLennan,NYSE/Nasdaq,US,USD,99957869871,Financial Services,Insurance Brokers
-ICE,Intercontinental Exchange,NYSE/Nasdaq,US,USD,99747844007,Financial Services,Financial Data & Stock Exchanges
-DUK,Duke Energy,NYSE/Nasdaq,US,USD,99319240730,Utilities,Utilities - Regulated Electric
-0300.HK,Midea Group,HKEX,Hong Kong,HKD,98182386986,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-EQIX,Equinix,NYSE/Nasdaq,US,USD,97645045800,Real Estate,REIT - Specialty
-8766.T,"Tokio Marine Holdings, Inc.",TSE,Japan,JPY,95892627671,Financial Services,Insurance - Property & Casualty
-8001.T,Itochu Corp.,TSE,Japan,JPY,95743442712,Industrials,Conglomerates
-WM,Waste Management,NYSE/Nasdaq,US,USD,95476119923,Industrials,Waste Management
-HWM,Howmet Aerospace,NYSE/Nasdaq,US,USD,95259571593,Industrials,Aerospace & Defense
-MMM,3M,NYSE/Nasdaq,US,USD,94918056710,Industrials,Conglomerates
-MPC,Marathon Petroleum,NYSE/Nasdaq,US,USD,94638516795,Energy,Oil & Gas Refining & Marketing
-CMCSA,Comcast,NYSE/Nasdaq,US,USD,93586770333,Communication Services,Telecom Services
-1299.HK,AIA Group Limited,HKEX,Hong Kong,HKD,93313580701,Financial Services,Insurance - Life
-MRNA,Moderna,NYSE/Nasdaq,US,USD,92981901290,Healthcare,Biotechnology
-UPS,United Parcel Service,NYSE/Nasdaq,US,USD,92520665080,Industrials,Integrated Freight & Logistics
-VLO,Valero Energy,NYSE/Nasdaq,US,USD,92079266093,Energy,Oil & Gas Refining & Marketing
-PSX,Phillips 66,NYSE/Nasdaq,US,USD,91936155952,Energy,Oil & Gas Refining & Marketing
-MSI,Motorola Solutions,NYSE/Nasdaq,US,USD,91818199543,Technology,Communication Equipment
-BNY,BNY Mellon,NYSE/Nasdaq,US,USD,91601674729,Financial Services,Banks - Diversified
-2317.TW,Hon Hai,TWSE,Taiwan,TWD,89004843523,Technology,Electronic Components
-BX,Blackstone Inc.,NYSE/Nasdaq,US,USD,88684879364,Financial Services,Asset Management
-CSX,CSX Corporation,NYSE/Nasdaq,US,USD,88271120192,Industrials,Railroads
-AMT,American Tower,NYSE/Nasdaq,US,USD,88263483184,Real Estate,REIT - Specialty
-9432.T,Nippon Telegraph & Telephone Corp.,TSE,Japan,JPY,87975663421,Communication Services,Telecom Services
-CTAS,Cintas,NYSE/Nasdaq,US,USD,87944189901,Industrials,Specialty Business Services
-PWR,Quanta Services,NYSE/Nasdaq,US,USD,87891485082,Industrials,Engineering & Construction
-TT,Trane Technologies,NYSE/Nasdaq,US,USD,87740910536,Industrials,Building Products & Equipment
-GLW,Corning Inc.,NYSE/Nasdaq,US,USD,87664787666,Technology,Electronic Components
-WMB,Williams Companies,NYSE/Nasdaq,US,USD,87620442189,Energy,Oil & Gas Midstream
-SNPS,Synopsys,NYSE/Nasdaq,US,USD,86804144718,Technology,Software - Infrastructure
-RCL,Royal Caribbean Group,NYSE/Nasdaq,US,USD,86034698715,Consumer Cyclical,Travel Services
-ECL,Ecolab,NYSE/Nasdaq,US,USD,85276226606,Basic Materials,Specialty Chemicals
-EMR,Emerson Electric,NYSE/Nasdaq,US,USD,85222267670,Industrials,Specialty Industrial Machinery
-2899.HK,Zijin Mining,HKEX,Hong Kong,HKD,85072410599,Basic Materials,Gold
-CDNS,Cadence Design Systems,NYSE/Nasdaq,US,USD,84547149079,Technology,Software - Application
-MNST,Monster Beverage,NYSE/Nasdaq,US,USD,84544937223,Consumer Defensive,Beverages - Non-Alcoholic
-CEG,Constellation Energy,NYSE/Nasdaq,US,USD,83986967239,Utilities,Utilities - Independent Power Producers
-SHW,Sherwin-Williams,NYSE/Nasdaq,US,USD,83545988828,Basic Materials,Specialty Chemicals
-1810.HK,Xiaomi,HKEX,Hong Kong,HKD,82698735560,Technology,Consumer Electronics
-NOC,Northrop Grumman,NYSE/Nasdaq,US,USD,81317005956,Industrials,Aerospace & Defense
-2628.HK,China Life,HKEX,Hong Kong,HKD,81034523090,Financial Services,Insurance - Life
-HLT,Hilton Worldwide,NYSE/Nasdaq,US,USD,80987137577,Consumer Cyclical,Lodging
-MCO,Moody's Corporation,NYSE/Nasdaq,US,USD,80579806888,Financial Services,Financial Data & Stock Exchanges
-JCI,Johnson Controls,NYSE/Nasdaq,US,USD,80447773813,Industrials,Building Products & Equipment
-USB,U.S. Bancorp,NYSE/Nasdaq,US,USD,80356828630,Financial Services,Banks - Regional
-ADBE,Adobe Inc.,NYSE/Nasdaq,US,USD,80280285663,Technology,Software - Application
-8031.T,"Mitsui & Co., Ltd.",TSE,Japan,JPY,80087719148,Industrials,Conglomerates
-NOW,ServiceNow,NYSE/Nasdaq,US,USD,79867709983,Technology,Software - Application
-MDLZ,Mondelez International,NYSE/Nasdaq,US,USD,79773135224,Consumer Defensive,Confectioners
-KKR,KKR & Co.,NYSE/Nasdaq,US,USD,79480707817,Financial Services,Asset Management
-ELV,Elevance Health,NYSE/Nasdaq,US,USD,79407021355,Healthcare,Healthcare Plans
-ITW,Illinois Tool Works,NYSE/Nasdaq,US,USD,77569548694,Industrials,Specialty Industrial Machinery
-MUV2.DE,Munich Re,XETRA,Germany,EUR,77449250115,Financial Services,Insurance - Reinsurance
-PNC,PNC Financial Services,NYSE/Nasdaq,US,USD,77238788458,Financial Services,Banks - Regional
-TRV,Travelers Companies (The),NYSE/Nasdaq,US,USD,77220710105,Financial Services,Insurance - Property & Casualty
-CL,Colgate-Palmolive,NYSE/Nasdaq,US,USD,76491225150,Consumer Defensive,Household & Personal Products
-DASH,DoorDash,NYSE/Nasdaq,US,USD,75635354050,Consumer Cyclical,Internet Retail
-RSG,Republic Services,NYSE/Nasdaq,US,USD,74880427637,Industrials,Waste Management
-2308.TW,Delta Electronics,TWSE,Taiwan,TWD,73880926656,Technology,Electronic Components
-4519.T,"Chugai Pharmaceutical Co., Ltd.",TSE,Japan,JPY,73833936327,Healthcare,Drug Manufacturers - General
-SPG,Simon Property Group,NYSE/Nasdaq,US,USD,73534495746,Real Estate,REIT - Retail
-TGT,Target Corporation,NYSE/Nasdaq,US,USD,73534377387,Consumer Defensive,Discount Stores
-INTU,Intuit,NYSE/Nasdaq,US,USD,72838736461,Technology,Software - Application
-EOG,EOG Resources,NYSE/Nasdaq,US,USD,72569642513,Energy,Oil & Gas E&P
-9434.T,Softbank Corp.,TSE,Japan,JPY,72456291490,Communication Services,Telecom Services
-ORLY,O'Reilly Automotive,NYSE/Nasdaq,US,USD,72152303286,Consumer Cyclical,Auto Parts
-HON,Honeywell Technologies,NYSE/Nasdaq,US,USD,71929306168,Industrials,Conglomerates
-4502.T,"Takeda Pharmaceutical Co., Ltd.",TSE,Japan,JPY,71644886116,Healthcare,Drug Manufacturers - Specialty & Generic
-2359.HK,WuXi AppTec,HKEX,Hong Kong,HKD,71630461655,Healthcare,Diagnostics & Research
-NSC,Norfolk Southern,NYSE/Nasdaq,US,USD,71497736772,Industrials,Railroads
-9999.HK,NetEase,HKEX,Hong Kong,HKD,71236011224,Communication Services,Electronic Gaming & Multimedia
-MRK.DE,Merck,XETRA,Germany,EUR,70788662450,Healthcare,Drug Manufacturers - Specialty & Generic
-FCX,Freeport-McMoRan,NYSE/Nasdaq,US,USD,70620377132,Basic Materials,Copper
-AJG,Arthur J. Gallagher & Co.,NYSE/Nasdaq,US,USD,70606430644,Financial Services,Insurance Brokers
-VIC.VN,Vingroup,HOSE,Vietnam,VND,70552661855,Real Estate,Real Estate Services
-9633.HK,Nongfu Spring,HKEX,Hong Kong,HKD,69999616157,Consumer Defensive,Beverages - Non-Alcoholic
-TDG,TransDigm Group,NYSE/Nasdaq,US,USD,69911567669,Industrials,Aerospace & Defense
-GM,General Motors,NYSE/Nasdaq,US,USD,69559084648,Consumer Cyclical,Auto Manufacturers
-KMI,Kinder Morgan,NYSE/Nasdaq,US,USD,69549267920,Energy,Oil & Gas Midstream
-1211.HK,BYD Company,HKEX,Hong Kong,HKD,69129542441,Consumer Cyclical,Auto Manufacturers
-FDX,FedEx,NYSE/Nasdaq,US,USD,69054852802,Industrials,Integrated Freight & Logistics
-COR,Cencora,NYSE/Nasdaq,US,USD,68538625377,Healthcare,Medical Distribution
-DHL.DE,Deutsche Post,XETRA,Germany,EUR,68138850764,Industrials,Integrated Freight & Logistics
-AON,Aon plc,NYSE/Nasdaq,US,USD,67889234498,Financial Services,Insurance Brokers
-2914.T,Japan Tobacco Inc.,TSE,Japan,JPY,67795661100,Consumer Defensive,Tobacco
-CI,Cigna,NYSE/Nasdaq,US,USD,67411860663,Healthcare,Healthcare Plans
-0386.HK,Sinopec Corp,HKEX,Hong Kong,HKD,67364286044,Energy,Oil & Gas Integrated
-3711.TW,ASE Group,TWSE,Taiwan,TWD,67331370823,Technology,Semiconductors
-VRT,Vertiv,NYSE/Nasdaq,US,USD,67010137414,Industrials,Electrical Equipment & Parts
-AEP,American Electric Power,NYSE/Nasdaq,US,USD,67003966568,Utilities,Utilities - Regulated Electric
-GWW,W. W. Grainger,NYSE/Nasdaq,US,USD,66822984597,Industrials,Industrial Distribution
-BSX,Boston Scientific,NYSE/Nasdaq,US,USD,65929290387,Healthcare,Medical Devices
-APD,Air Products,NYSE/Nasdaq,US,USD,65581211016,Basic Materials,Specialty Chemicals
-9433.T,Kddi Corp.,TSE,Japan,JPY,64897603667,Communication Services,Telecom Services
-MPWR,Monolithic Power Systems,NYSE/Nasdaq,US,USD,64568832000,Technology,Semiconductors
-URI,United Rentals,NYSE/Nasdaq,US,USD,64506246270,Industrials,Rental & Leasing Services
-DDOG,Datadog,NYSE/Nasdaq,US,USD,64319727188,Technology,Software - Application
-KMB,Kimberly-Clark,NYSE/Nasdaq,US,USD,64267146322,Consumer Defensive,Household & Personal Products
-SLB,Schlumberger,NYSE/Nasdaq,US,USD,63690680053,Energy,Oil & Gas Equipment & Services
-APO,Apollo Global Management,NYSE/Nasdaq,US,USD,63506927294,Financial Services,Asset Management
-TRGP,Targa Resources,NYSE/Nasdaq,US,USD,62981767339,Energy,Oil & Gas Midstream
-IFX.DE,Infineon Technologies,XETRA,Germany,EUR,62754353726,Technology,Semiconductors
-7011.T,"Mitsubishi Heavy Ind., Ltd.",TSE,Japan,JPY,62449138420,Industrials,Specialty Industrial Machinery
-ALL,Allstate,NYSE/Nasdaq,US,USD,62124669862,Financial Services,Insurance - Property & Casualty
-NXPI,NXP Semiconductors,NYSE/Nasdaq,US,USD,61947063938,Technology,Semiconductors
-6503.T,Mitsubishi Electric Corp.,TSE,Japan,JPY,61828813705,Industrials,Electrical Equipment & Parts
-CAH,Cardinal Health,NYSE/Nasdaq,US,USD,61722734326,Healthcare,Medical Distribution
-DLR,Digital Realty,NYSE/Nasdaq,US,USD,61549838992,Real Estate,REIT - Specialty
-ROST,Ross Stores,NYSE/Nasdaq,US,USD,61509288561,Consumer Cyclical,Apparel Retail
-PSA,Public Storage,NYSE/Nasdaq,US,USD,61279046197,Real Estate,REIT - Industrial
-4063.T,"Shin-Etsu Chemical Co., Ltd.",TSE,Japan,JPY,61258954076,Basic Materials,Chemicals
-NDAQ,"Nasdaq, Inc.",NYSE/Nasdaq,US,USD,61195740690,Financial Services,Financial Data & Stock Exchanges
-EW,Edwards Lifesciences,NYSE/Nasdaq,US,USD,61042002106,Healthcare,Medical Devices
-7974.T,"Nintendo Co., Ltd.",TSE,Japan,JPY,60923395059,Communication Services,Electronic Gaming & Multimedia
-HOOD,Robinhood Markets,NYSE/Nasdaq,US,USD,60630079329,Financial Services,Capital Markets
-FAST,Fastenal,NYSE/Nasdaq,US,USD,59935031659,Industrials,Industrial Distribution
-DB1.DE,Deutsche Börse,XETRA,Germany,EUR,59670368123,Financial Services,Financial Data & Stock Exchanges
-2388.HK,BOC Hong Kong (Holdings) Ltd,HKEX,Hong Kong,HKD,59247441134,Financial Services,Banks - Regional
-CRH,CRH plc,NYSE/Nasdaq,US,USD,59178927000,Basic Materials,Building Materials
-BAYN.DE,Bayer,XETRA,Germany,EUR,59061583425,Healthcare,Drug Manufacturers - General
-6981.T,"Murata Manufacturing Co., Ltd.",TSE,Japan,JPY,58658731153,Technology,Electronic Components
-TEL,TE Connectivity,NYSE/Nasdaq,US,USD,58550881010,Technology,Electronic Components
-CMI,Cummins,NYSE/Nasdaq,US,USD,58451914612,Industrials,Specialty Industrial Machinery
-DBK.DE,Deutsche Bank,XETRA,Germany,EUR,57667741573,Financial Services,Banks - Regional
-0388.HK,HKEx Limited,HKEX,Hong Kong,HKD,57568824185,Financial Services,Financial Data & Stock Exchanges
-CVNA,Carvana,NYSE/Nasdaq,US,USD,57029344265,Consumer Cyclical,Auto & Truck Dealerships
-BDX,Becton Dickinson,NYSE/Nasdaq,US,USD,56760801334,Healthcare,Medical Instruments & Supplies
-PCAR,Paccar,NYSE/Nasdaq,US,USD,56625649741,Industrials,Farm & Heavy Construction Machinery
-3690.HK,Meituan,HKEX,Hong Kong,HKD,56487163573,Consumer Cyclical,Internet Retail
-O,Realty Income,NYSE/Nasdaq,US,USD,56370351471,Real Estate,REIT - Retail
-D,Dominion Energy,NYSE/Nasdaq,US,USD,56186682002,Utilities,Utilities - Regulated Electric
-OKE,Oneok,NYSE/Nasdaq,US,USD,55545837868,Energy,Oil & Gas Midstream
-AFL,Aflac,NYSE/Nasdaq,US,USD,55403409524,Financial Services,Insurance - Life
-MET,MetLife,NYSE/Nasdaq,US,USD,55387749616,Financial Services,Insurance - Life
-0981.HK,Semiconductor Manufacturing International Corporation,HKEX,Hong Kong,HKD,55304935811,Technology,Semiconductors
-NUE,Nucor,NYSE/Nasdaq,US,USD,54876257112,Basic Materials,Steel
-HPE,Hewlett Packard Enterprise,NYSE/Nasdaq,US,USD,54785081406,Technology,Communication Equipment
-IDXX,Idexx Laboratories,NYSE/Nasdaq,US,USD,54588639046,Healthcare,Diagnostics & Research
-DAL,Delta Air Lines,NYSE/Nasdaq,US,USD,54241585968,Industrials,Airlines
-LITE,Lumentum,NYSE/Nasdaq,US,USD,53815147851,Technology,Communication Equipment
-EOAN.DE,E.ON,XETRA,Germany,EUR,53061913628,Utilities,Utilities - Diversified
-AME,Ametek,NYSE/Nasdaq,US,USD,52672051520,Industrials,Specialty Industrial Machinery
-BE,Bloom Energy,NYSE/Nasdaq,US,USD,52623935699,Industrials,Electrical Equipment & Parts
-GRMN,Garmin,NYSE/Nasdaq,US,USD,52619306436,Technology,Scientific & Technical Instruments
-SHL.DE,Siemens Healthineers,XETRA,Germany,EUR,52590543628,Healthcare,Medical Devices
-KEYS,Keysight Technologies,NYSE/Nasdaq,US,USD,51932484952,Technology,Scientific & Technical Instruments
-NKE,"Nike, Inc.",NYSE/Nasdaq,US,USD,51592203082,Consumer Cyclical,Footwear & Accessories
-VMRK,Vivmark Residential,NYSE/Nasdaq,US,USD,51431125289,Real Estate,REIT - Residential
-HONA,Honeywell Aerospace,NYSE/Nasdaq,US,USD,51265633621,Industrials,Aerospace & Defense
-SRE,Sempra,NYSE/Nasdaq,US,USD,51230646167,Utilities,Utilities - Diversified
-7741.T,Hoya Corp.,TSE,Japan,JPY,51189427477,Healthcare,Medical Instruments & Supplies
-COHR,Coherent Corp.,NYSE/Nasdaq,US,USD,51173802822,Technology,Scientific & Technical Instruments
-AZO,AutoZone,NYSE/Nasdaq,US,USD,49917160697,Consumer Cyclical,Auto Parts
-TFC,Truist Financial,NYSE/Nasdaq,US,USD,49851126960,Financial Services,Banks - Regional
-2881.TW,Fubon Financial,TWSE,Taiwan,TWD,49826605955,Financial Services,Insurance - Life
-LHX,L3Harris,NYSE/Nasdaq,US,USD,49598288340,Industrials,Aerospace & Defense
-OXY,Occidental Petroleum,NYSE/Nasdaq,US,USD,49567280568,Energy,Oil & Gas E&P
-A,Agilent Technologies,NYSE/Nasdaq,US,USD,49456117194,Healthcare,Diagnostics & Research
-XEL,Xcel Energy,NYSE/Nasdaq,US,USD,49408284655,Utilities,Utilities - Regulated Electric
-RWE.DE,RWE,XETRA,Germany,EUR,49288692810,Utilities,Utilities - Diversified
-HUM,Humana,NYSE/Nasdaq,US,USD,48945677326,Healthcare,Healthcare Plans
-1303.TW,Nan Ya Plastics,TWSE,Taiwan,TWD,48354281320,Technology,Electronic Components
-ETR,Entergy,NYSE/Nasdaq,US,USD,48169750901,Utilities,Utilities - Regulated Electric
-WAB,Wabtec,NYSE/Nasdaq,US,USD,47642455118,Industrials,Railroads
-CMG,Chipotle Mexican Grill,NYSE/Nasdaq,US,USD,47632632081,Consumer Cyclical,Restaurants
-KDP,Keurig Dr Pepper,NYSE/Nasdaq,US,USD,47618098239,Consumer Defensive,Beverages - Non-Alcoholic
-VTR,Ventas,NYSE/Nasdaq,US,USD,47379628546,Real Estate,REIT - Healthcare Facilities
-FERG,Ferguson Enterprises,NYSE/Nasdaq,US,USD,47343209390,Industrials,Industrial Distribution
-ADSK,Autodesk,NYSE/Nasdaq,US,USD,47342880127,Technology,Software - Application
-FANG,Diamondback Energy,NYSE/Nasdaq,US,USD,46981154088,Energy,Oil & Gas E&P
-8053.T,Sumitomo Corp.,TSE,Japan,JPY,46594404556,Industrials,Conglomerates
-DVN,Devon Energy,NYSE/Nasdaq,US,USD,46557327824,Energy,Oil & Gas E&P
-0267.HK,CITIC Limited,HKEX,Hong Kong,HKD,46416621514,Industrials,Conglomerates
-F,Ford Motor Company,NYSE/Nasdaq,US,USD,46341286865,Consumer Cyclical,Auto Manufacturers
-BAS.DE,BASF,XETRA,Germany,EUR,45789390273,Basic Materials,Chemicals
-8002.T,Marubeni Corp.,TSE,Japan,JPY,45719308095,Industrials,Conglomerates
-MSCI,MSCI,NYSE/Nasdaq,US,USD,45697079651,Financial Services,Financial Data & Stock Exchanges
-ROP,Roper Technologies,NYSE/Nasdaq,US,USD,45663715353,Technology,Software - Application
-WAT,Waters Corporation,NYSE/Nasdaq,US,USD,45647288187,Healthcare,Diagnostics & Research
-VYLR,Vylor,NYSE/Nasdaq,US,USD,45633519132,Financial Services,Shell Companies
-LYV,Live Nation Entertainment,NYSE/Nasdaq,US,USD,45628492896,Communication Services,Entertainment
-PYPL,PayPal,NYSE/Nasdaq,US,USD,45619752205,Financial Services,Credit Services
-YUM,Yum! Brands,NYSE/Nasdaq,US,USD,45591900542,Consumer Cyclical,Restaurants
-EBAY,eBay Inc.,NYSE/Nasdaq,US,USD,45585319633,Consumer Cyclical,Internet Retail
-EXC,Exelon,NYSE/Nasdaq,US,USD,45162890745,Utilities,Utilities - Regulated Electric
-XYZ,"Block, Inc.",NYSE/Nasdaq,US,USD,45097340278,Technology,Software - Infrastructure
-BKR,Baker Hughes,NYSE/Nasdaq,US,USD,44807699641,Energy,Oil & Gas Equipment & Services
-7267.T,"Honda Motor Co., Ltd.",TSE,Japan,JPY,44630725283,Consumer Cyclical,Auto Manufacturers
-RKT,Rocket Companies,NYSE/Nasdaq,US,USD,44484029198,Financial Services,Mortgage Finance
-BIIB,Biogen,NYSE/Nasdaq,US,USD,44161291621,Healthcare,Drug Manufacturers - General
-8725.T,"Ms&Ad Insurance Group Holdings, Inc.",TSE,Japan,JPY,44113423340,Financial Services,Insurance - Property & Casualty
-VST,Vistra Corp.,NYSE/Nasdaq,US,USD,43690276093,Utilities,Utilities - Independent Power Producers
-ED,Consolidated Edison,NYSE/Nasdaq,US,USD,43365429152,Utilities,Utilities - Regulated Electric
-VEEV,Veeva Systems,NYSE/Nasdaq,US,USD,43228465688,Healthcare,Health Information Services
-6701.T,Nec Corp.,TSE,Japan,JPY,43048900838,Technology,Information Technology Services
-ROK,Rockwell Automation,NYSE/Nasdaq,US,USD,42500753493,Industrials,Specialty Industrial Machinery
-IQV,IQVIA,NYSE/Nasdaq,US,USD,42178912402,Healthcare,Diagnostics & Research
-6752.T,Panasonic Holdings Corp.,TSE,Japan,JPY,42071748028,Technology,Consumer Electronics
-STT,State Street Corporation,NYSE/Nasdaq,US,USD,41880971166,Financial Services,Asset Management
-FITB,Fifth Third Bancorp,NYSE/Nasdaq,US,USD,41549631861,Financial Services,Banks - Regional
-CARR,Carrier Global,NYSE/Nasdaq,US,USD,41505266876,Industrials,Building Products & Equipment
-2882.TW,Cathay Financial,TWSE,Taiwan,TWD,41501139032,Financial Services,Insurance - Life
-4578.T,"Otsuka Holdings Co., Ltd.",TSE,Japan,JPY,40594060691,Healthcare,Drug Manufacturers - General
-TTWO,Take-Two Interactive,NYSE/Nasdaq,US,USD,40411903634,Communication Services,Electronic Gaming & Multimedia
-AMP,Ameriprise Financial,NYSE/Nasdaq,US,USD,40411204320,Financial Services,Asset Management
-RHM.DE,Rheinmetall,XETRA,Germany,EUR,40193216445,Industrials,Aerospace & Defense
-6367.T,"Daikin Industries, Ltd.",TSE,Japan,JPY,40080901201,Industrials,Building Products & Equipment
-6702.T,Fujitsu Ltd.,TSE,Japan,JPY,39914570867,Technology,Information Technology Services
-MLM,Martin Marietta Materials,NYSE/Nasdaq,US,USD,39851241333,Basic Materials,Building Materials
-EL,Estée Lauder Companies (The),NYSE/Nasdaq,US,USD,39700548392,Consumer Defensive,Household & Personal Products
-2412.TW,Chunghwa Telecom,TWSE,Taiwan,TWD,39668627631,Communication Services,Telecom Services
-SKYD,Skydance,NYSE/Nasdaq,US,USD,39647588486,Communication Services,Entertainment
-KR,Kroger,NYSE/Nasdaq,US,USD,39515739288,Consumer Defensive,Grocery Stores
-FOXA,Fox Corporation (Class A),NYSE/Nasdaq,US,USD,39384266294,Communication Services,Entertainment
-0016.HK,Sun Hung Kai Properties Limited,HKEX,Hong Kong,HKD,39320097657,Real Estate,Real Estate - Development
-PAYX,Paychex,NYSE/Nasdaq,US,USD,38958503834,Technology,Software - Application
-WDAY,"Workday, Inc.",NYSE/Nasdaq,US,USD,38901338959,Technology,Software - Application
-AIG,American International Group,NYSE/Nasdaq,US,USD,38774044160,Financial Services,Insurance - Diversified
-CBRE,CBRE Group,NYSE/Nasdaq,US,USD,38514547209,Real Estate,Real Estate Services
-CCL,Carnival Corporation,NYSE/Nasdaq,US,USD,38442403793,Consumer Cyclical,Travel Services
-CBOE,Cboe Global Markets,NYSE/Nasdaq,US,USD,38412305158,Financial Services,Financial Data & Stock Exchanges
-FIX,Comfort Systems USA,NYSE/Nasdaq,US,USD,38397029640,Industrials,Engineering & Construction
-HEN3.DE,Henkel,XETRA,Germany,EUR,38305294538,Consumer Defensive,Household & Personal Products
-SYY,Sysco,NYSE/Nasdaq,US,USD,38259283757,Consumer Defensive,Food Distribution
-MBG.DE,Mercedes-Benz Group,XETRA,Germany,EUR,38137614034,Consumer Cyclical,Auto Manufacturers
-8750.T,"Dai-Ichi Life Holdings, Inc.",TSE,Japan,JPY,38093641650,Financial Services,Insurance - Life
-WEC,WEC Energy Group,NYSE/Nasdaq,US,USD,38089087392,Utilities,Utilities - Regulated Electric
-DHI,D. R. Horton,NYSE/Nasdaq,US,USD,37602031030,Consumer Cyclical,Residential Construction
-HNR1.DE,Hannover Re,XETRA,Germany,EUR,37559429302,Financial Services,Insurance - Reinsurance
-6178.T,"Japan Post Holdings Co., Ltd.",TSE,Japan,JPY,37519010303,Financial Services,Banks - Regional
-9618.HK,JD.com,HKEX,Hong Kong,HKD,37484181515,Consumer Cyclical,Internet Retail
-BMW.DE,BMW,XETRA,Germany,EUR,37443762617,Consumer Cyclical,Auto Manufacturers
-8630.T,"Sompo Holdings, Inc.",TSE,Japan,JPY,37439178618,Financial Services,Insurance - Property & Casualty
-CBK.DE,Commerzbank,XETRA,Germany,EUR,37274996711,Financial Services,Banks - Regional
-DTG.DE,Daimler Truck,XETRA,Germany,EUR,36951081917,Industrials,Farm & Heavy Construction Machinery
-PEG,Public Service Enterprise Group,NYSE/Nasdaq,US,USD,36581059930,Utilities,Utilities - Regulated Electric
-CCI,Crown Castle,NYSE/Nasdaq,US,USD,36567980659,Real Estate,REIT - Specialty
-PRU,Prudential Financial,NYSE/Nasdaq,US,USD,36433460419,Financial Services,Insurance - Life
-VMC,Vulcan Materials Company,NYSE/Nasdaq,US,USD,36432166923,Basic Materials,Building Materials
-CIEN,Ciena,NYSE/Nasdaq,US,USD,36286869987,Technology,Communication Equipment
-4661.T,"Oriental Land Co., Ltd.",TSE,Japan,JPY,36150885653,Consumer Cyclical,Leisure
-HSY,Hershey Company (The),NYSE/Nasdaq,US,USD,35857914754,Consumer Defensive,Confectioners
-P,Everpure,NYSE/Nasdaq,US,USD,35840631491,Technology,Computer Hardware
-8015.T,Toyota Tsusho Corp.,TSE,Japan,JPY,35838019009,Industrials,Conglomerates
-VOW3.DE,Volkswagen Group,XETRA,Germany,EUR,35793723218,Consumer Cyclical,Auto Manufacturers
-UAL,United Airlines Holdings,NYSE/Nasdaq,US,USD,35595426932,Industrials,Airlines
-IBKR,Interactive Brokers,NYSE/Nasdaq,US,USD,35577708776,Financial Services,Capital Markets
-TER,Teradyne,NYSE/Nasdaq,US,USD,35256871418,Technology,Semiconductor Equipment & Materials
-GEHC,GE HealthCare,NYSE/Nasdaq,US,USD,34841740153,Healthcare,Medical Devices
-ODFL,Old Dominion,NYSE/Nasdaq,US,USD,34456049255,Industrials,Trucking
-8591.T,Orix Corp.,TSE,Japan,JPY,34388527661,Financial Services,Financial Conglomerates
-HEI.DE,Heidelberg Materials,XETRA,Germany,EUR,34385758578,Basic Materials,Building Materials
-OKTA,"Okta, Inc.",NYSE/Nasdaq,US,USD,34324302581,Technology,Software - Infrastructure
-SN,SharkNinja,NYSE/Nasdaq,US,USD,34144265463,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-2891.TW,CTBC Financial,TWSE,Taiwan,TWD,34054384816,Financial Services,Banks - Regional
-RMD,ResMed,NYSE/Nasdaq,US,USD,33800596416,Healthcare,Medical Instruments & Supplies
-4568.T,"Daiichi Sankyo Co., Ltd.",TSE,Japan,JPY,33605543336,Healthcare,Drug Manufacturers - General
-HIG,Hartford (The),NYSE/Nasdaq,US,USD,33559044991,Financial Services,Insurance - Diversified
-5108.T,Bridgestone Corp.,TSE,Japan,JPY,33446349049,Consumer Cyclical,Auto Parts
-MTD,Mettler Toledo,NYSE/Nasdaq,US,USD,33109169481,Healthcare,Diagnostics & Research
-ACGL,Arch Capital Group,NYSE/Nasdaq,US,USD,32904101559,Financial Services,Insurance - Diversified
-2382.TW,Quanta,TWSE,Taiwan,TWD,32871565948,Technology,Computer Hardware
-EXR,Extra Space Storage,NYSE/Nasdaq,US,USD,32736662148,Real Estate,REIT - Industrial
-ZTS,Zoetis,NYSE/Nasdaq,US,USD,32594681808,Healthcare,Drug Manufacturers - Specialty & Generic
-IR,Ingersoll Rand,NYSE/Nasdaq,US,USD,32449671241,Industrials,Specialty Industrial Machinery
-6301.T,Komatsu Ltd.,TSE,Japan,JPY,32408691246,Industrials,Farm & Heavy Construction Machinery
-NTAP,NetApp,NYSE/Nasdaq,US,USD,32401262108,Technology,Software - Infrastructure
-AXON,Axon Enterprise,NYSE/Nasdaq,US,USD,32087746532,Industrials,Aerospace & Defense
-WTW,Willis Towers Watson,NYSE/Nasdaq,US,USD,31858864844,Financial Services,Insurance Brokers
-AWK,American Water Works,NYSE/Nasdaq,US,USD,31767149270,Utilities,Utilities - Regulated Water
-6954.T,Fanuc Corp.,TSE,Japan,JPY,31515832391,Industrials,Specialty Industrial Machinery
-0001.HK,CK Hutchison Holdings Limited,HKEX,Hong Kong,HKD,31485134930,Industrials,Conglomerates
-6723.T,Renesas Electronics Corp.,TSE,Japan,JPY,31463050977,Technology,Semiconductors
-MCHP,Microchip Technology,NYSE/Nasdaq,US,USD,31418029738,Technology,Semiconductors
-2303.TW,UMC,TWSE,Taiwan,TWD,31368576320,Technology,Semiconductors
-0669.HK,Techtronic Industries,HKEX,Hong Kong,HKD,31319924320,Industrials,Tools & Accessories
-PCG,PG&E Corporation,NYSE/Nasdaq,US,USD,31142356757,Utilities,Utilities - Regulated Electric
-FRE.DE,Fresenius,XETRA,Germany,EUR,31130891091,Healthcare,Medical Care Facilities
-3382.T,"Seven & I Holdings Co., Ltd.",TSE,Japan,JPY,31000842096,Consumer Defensive,Grocery Stores
-6902.T,Denso Corp.,TSE,Japan,JPY,30993630045,Consumer Cyclical,Auto Parts
-4503.T,Astellas Pharma Inc.,TSE,Japan,JPY,30960059069,Healthcare,Drug Manufacturers - General
-DG,Dollar General,NYSE/Nasdaq,US,USD,30877992157,Consumer Defensive,Discount Stores
-EQT,EQT Corporation,NYSE/Nasdaq,US,USD,30708221516,Energy,Oil & Gas E&P
-ILMN,"Illumina, Inc.",NYSE/Nasdaq,US,USD,30653532092,Healthcare,Diagnostics & Research
-8802.T,"Mitsubishi Estate Co., Ltd.",TSE,Japan,JPY,30628028794,Real Estate,Real Estate - Diversified
-LH,Labcorp,NYSE/Nasdaq,US,USD,30577890991,Healthcare,Diagnostics & Research
-IRM,Iron Mountain,NYSE/Nasdaq,US,USD,30536897715,Real Estate,REIT - Specialty
-TDY,Teledyne Technologies,NYSE/Nasdaq,US,USD,30130834926,Technology,Scientific & Technical Instruments
-3037.TW,Unimicron,TWSE,Taiwan,TWD,30073770828,Technology,Electronic Components
-2408.TW,Nanya Technology,TWSE,Taiwan,TWD,29909649210,Technology,Semiconductors
-CNC,Centene Corporation,NYSE/Nasdaq,US,USD,29847650173,Healthcare,Healthcare Plans
-ADS.DE,Adidas,XETRA,Germany,EUR,29688204396,Consumer Cyclical,Footwear & Accessories
-ADM,Archer Daniels Midland,NYSE/Nasdaq,US,USD,29516508506,Consumer Defensive,Farm Products
-AEE,Ameren,NYSE/Nasdaq,US,USD,29479995072,Utilities,Utilities - Regulated Electric
-VRSN,Verisign,NYSE/Nasdaq,US,USD,29458377328,Technology,Software - Infrastructure
-2020.HK,Anta Sports,HKEX,Hong Kong,HKD,29282240151,Consumer Cyclical,Leisure
-4901.T,Fujifilm Holdings Corp.,TSE,Japan,JPY,29250864887,Industrials,Conglomerates
-STLD,Steel Dynamics,NYSE/Nasdaq,US,USD,29205783217,Basic Materials,Steel
-DXCM,Dexcom,NYSE/Nasdaq,US,USD,29187139952,Healthcare,Medical Devices
-EXPE,Expedia Group,NYSE/Nasdaq,US,USD,29115920709,Consumer Cyclical,Travel Services
-DGX,Quest Diagnostics,NYSE/Nasdaq,US,USD,29084093252,Healthcare,Diagnostics & Research
-ARES,Ares Management,NYSE/Nasdaq,US,USD,29004351825,Financial Services,Asset Management
-RJF,Raymond James Financial,NYSE/Nasdaq,US,USD,28916737946,Financial Services,Asset Management
-6762.T,Tdk Corp.,TSE,Japan,JPY,28903985194,Technology,Electronic Components
-KHC,Kraft Heinz,NYSE/Nasdaq,US,USD,28755206182,Consumer Defensive,Packaged Foods
-VLTO,Veralto,NYSE/Nasdaq,US,USD,28530260738,Industrials,Pollution & Treatment Controls
-7832.T,Bandai Namco Holdings Inc.,TSE,Japan,JPY,28520640060,Consumer Cyclical,Leisure
-9020.T,East Japan Railway Co.,TSE,Japan,JPY,28395568068,Industrials,Railroads
-ATO,Atmos Energy,NYSE/Nasdaq,US,USD,28380929885,Utilities,Utilities - Regulated Gas
-CPRT,Copart,NYSE/Nasdaq,US,USD,28352891544,Industrials,Specialty Business Services
-9961.HK,Trip.com Group,HKEX,Hong Kong,HKD,28133334551,Consumer Cyclical,Travel Services
-2345.TW,Accton,TWSE,Taiwan,TWD,28096901880,Technology,Communication Equipment
-DTE,DTE Energy,NYSE/Nasdaq,US,USD,28010423671,Utilities,Utilities - Regulated Electric
-3692.HK,Hansoh Pharmaceutical Group,HKEX,Hong Kong,HKD,27984171541,Healthcare,Drug Manufacturers - Specialty & Generic
-EME,Emcor,NYSE/Nasdaq,US,USD,27927884049,Industrials,Engineering & Construction
-CPAY,Corpay,NYSE/Nasdaq,US,USD,27919864332,Technology,Software - Infrastructure
-CASY,Casey's,NYSE/Nasdaq,US,USD,27919291967,Consumer Cyclical,Specialty Retail
-0992.HK,Lenovo,HKEX,Hong Kong,HKD,27898330219,Technology,Computer Hardware
-NTRS,Northern Trust,NYSE/Nasdaq,US,USD,27727324257,Financial Services,Asset Management
-DLTR,Dollar Tree,NYSE/Nasdaq,US,USD,27587666360,Consumer Defensive,Discount Stores
-5802.T,"Sumitomo Electric Ind., Ltd.",TSE,Japan,JPY,27448515018,Consumer Cyclical,Auto Parts
-8309.T,"Sumitomo Mitsui Trust Holdings, Inc.",TSE,Japan,JPY,27341962327,Financial Services,Banks - Regional
-ECHO,EchoStar,NYSE/Nasdaq,US,USD,27335942683,Communication Services,Telecom Services
-VRSK,Verisk Analytics,NYSE/Nasdaq,US,USD,27333987810,Industrials,Consulting Services
-MTB,M&T Bank,NYSE/Nasdaq,US,USD,27218835091,Financial Services,Banks - Regional
-CTSH,Cognizant,NYSE/Nasdaq,US,USD,27188390312,Technology,Information Technology Services
-WRB,W. R. Berkley Corporation,NYSE/Nasdaq,US,USD,27180095533,Financial Services,Insurance - Property & Casualty
-CINF,Cincinnati Financial,NYSE/Nasdaq,US,USD,27122971221,Financial Services,Insurance - Property & Casualty
-OTIS,Otis Worldwide,NYSE/Nasdaq,US,USD,26891487899,Industrials,Specialty Industrial Machinery
-FLEX,Flex Ltd.,NYSE/Nasdaq,US,USD,26832090890,Technology,Electronic Components
-9766.T,Konami Group Corp.,TSE,Japan,JPY,26656571278,Communication Services,Electronic Gaming & Multimedia
-CNP,CenterPoint Energy,NYSE/Nasdaq,US,USD,26627872559,Utilities,Utilities - Regulated Electric
-VICI,Vici Properties,NYSE/Nasdaq,US,USD,26563689714,Real Estate,REIT - Diversified
-6690.HK,Haier,HKEX,Hong Kong,HKD,26540087395,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-ULTA,Ulta Beauty,NYSE/Nasdaq,US,USD,26413493489,Consumer Cyclical,Specialty Retail
-PPG,PPG Industries,NYSE/Nasdaq,US,USD,26354474567,Basic Materials,Specialty Chemicals
-FE,FirstEnergy,NYSE/Nasdaq,US,USD,26238687384,Utilities,Utilities - Regulated Electric
-DRI,Darden Restaurants,NYSE/Nasdaq,US,USD,26234518796,Consumer Cyclical,Restaurants
-8801.T,"Mitsui Fudosan Co., Ltd.",TSE,Japan,JPY,26213685803,Real Estate,Real Estate - Diversified
-FOX,Fox Corporation (Class B),NYSE/Nasdaq,US,USD,26176996332,Communication Services,Entertainment
-TWLO,Twilio,NYSE/Nasdaq,US,USD,26143863086,Technology,Software - Infrastructure
-9022.T,"Central Japan Railway Co., Ltd.",TSE,Japan,JPY,26128596920,Industrials,Railroads
-CHD,Church & Dwight,NYSE/Nasdaq,US,USD,26103965079,Consumer Defensive,Household & Personal Products
-8308.T,"Resona Holdings, Inc.",TSE,Japan,JPY,26088584200,Financial Services,Banks - Regional
-HBAN,Huntington Bancshares,NYSE/Nasdaq,US,USD,26028726270,Financial Services,Banks - Regional
-7269.T,Suzuki Motor Corp.,TSE,Japan,JPY,25899962933,Consumer Cyclical,Auto Manufacturers
-ES,Eversource Energy,NYSE/Nasdaq,US,USD,25892621785,Utilities,Utilities - Regulated Electric
-EXPD,Expeditors International,NYSE/Nasdaq,US,USD,25721427636,Industrials,Integrated Freight & Logistics
-DOV,Dover Corporation,NYSE/Nasdaq,US,USD,25697084722,Industrials,Specialty Industrial Machinery
-FISV,Fiserv,NYSE/Nasdaq,US,USD,25612776916,,
-WST,West Pharmaceutical Services,NYSE/Nasdaq,US,USD,25602603386,Healthcare,Medical Instruments & Supplies
-7751.T,Canon Inc.,TSE,Japan,JPY,25479361286,Technology,Computer Hardware
-COIN,Coinbase,NYSE/Nasdaq,US,USD,25335185855,Financial Services,Financial Data & Stock Exchanges
-0002.HK,CLP Holdings Limited,HKEX,Hong Kong,HKD,25332197575,Utilities,Utilities - Regulated Electric
-1109.HK,China Resources Land Limited,HKEX,Hong Kong,HKD,25177627502,Real Estate,Real Estate - Development
-INCY,Incyte,NYSE/Nasdaq,US,USD,25007188783,Healthcare,Biotechnology
-2802.T,"Ajinomoto Co., Inc.",TSE,Japan,JPY,24708257745,Consumer Defensive,Packaged Foods
-PPL,PPL Corporation,NYSE/Nasdaq,US,USD,24705183387,Utilities,Utilities - Regulated Electric
-6669.TW,Wiwynn,TWSE,Taiwan,TWD,24651764334,Technology,Computer Hardware
-OMC,Omnicom Group,NYSE/Nasdaq,US,USD,24548087029,Communication Services,Advertising Agencies
-8604.T,"Nomura Holdings, Inc.",TSE,Japan,JPY,24444809509,Financial Services,Capital Markets
-HPQ,HP Inc.,NYSE/Nasdaq,US,USD,24435167262,Technology,Computer Hardware
-0066.HK,MTR Corporation Ltd,HKEX,Hong Kong,HKD,24397169401,Industrials,Railroads
-BRO,Brown & Brown,NYSE/Nasdaq,US,USD,24372716708,Financial Services,Insurance Brokers
-2885.TW,Yuanta Financial,TWSE,Taiwan,TWD,24331597624,Financial Services,Financial Conglomerates
-STE,Steris,NYSE/Nasdaq,US,USD,24289379387,Healthcare,Medical Devices
-JBL,Jabil,NYSE/Nasdaq,US,USD,24198819595,Technology,Electronic Components
-EIX,Edison International,NYSE/Nasdaq,US,USD,24156941265,Utilities,Utilities - Regulated Electric
-ON,ON Semiconductor,NYSE/Nasdaq,US,USD,24133691480,Technology,Semiconductors
-STZ,Constellation Brands,NYSE/Nasdaq,US,USD,24024762720,Consumer Defensive,Beverages - Brewers
-6273.T,Smc Corp.,TSE,Japan,JPY,23850895456,Industrials,Specialty Industrial Machinery
-TPR,"Tapestry, Inc.",NYSE/Nasdaq,US,USD,23729366892,Consumer Cyclical,Luxury Goods
-LVS,Las Vegas Sands,NYSE/Nasdaq,US,USD,23609312693,Consumer Cyclical,Resorts & Casinos
-2269.HK,WuXi Biologics,HKEX,Hong Kong,HKD,23592417611,Healthcare,Biotechnology
-4452.T,Kao Corp.,TSE,Japan,JPY,23368006822,Consumer Defensive,Household & Personal Products
-9992.HK,Pop Mart,HKEX,Hong Kong,HKD,23123940410,Consumer Cyclical,Leisure
-1038.HK,Cheung Kong Infrastructure Holdings Limited,HKEX,Hong Kong,HKD,23092651526,Utilities,Utilities - Regulated Electric
-4543.T,Terumo Corp.,TSE,Japan,JPY,23082010728,Healthcare,Medical Devices
-1605.T,Inpex Corp.,TSE,Japan,JPY,22995769684,Energy,Oil & Gas E&P
-GPN,Global Payments,NYSE/Nasdaq,US,USD,22977003396,Industrials,Specialty Business Services
-5803.T,Fujikura Ltd.,TSE,Japan,JPY,22964788810,Industrials,Conglomerates
-2887.TW,Taishin Financial,TWSE,Taiwan,TWD,22911901425,Financial Services,Banks - Regional
-HUBB,Hubbell Incorporated,NYSE/Nasdaq,US,USD,22778240031,Industrials,Electrical Equipment & Parts
-RL,Ralph Lauren Corporation,NYSE/Nasdaq,US,USD,22751203601,Consumer Cyclical,Apparel Manufacturing
-CFG,Citizens Financial Group,NYSE/Nasdaq,US,USD,22724562138,Financial Services,Banks - Regional
-FFIV,"F5, Inc.",NYSE/Nasdaq,US,USD,22659067697,Technology,Software - Infrastructure
-1113.HK,CK Asset Holdings,HKEX,Hong Kong,HKD,22493440304,Real Estate,Real Estate - Development
-HAL,Halliburton,NYSE/Nasdaq,US,USD,22444073479,Energy,Oil & Gas Equipment & Services
-6971.T,Kyocera Corp.,TSE,Japan,JPY,22424661564,Industrials,Conglomerates
-9888.HK,Baidu,HKEX,Hong Kong,HKD,22365154649,Communication Services,Internet Content & Information
-PHM,PulteGroup,NYSE/Nasdaq,US,USD,22332485011,Consumer Cyclical,Residential Construction
-VTRS,Viatris,NYSE/Nasdaq,US,USD,22224025184,Healthcare,Drug Manufacturers - Specialty & Generic
-BR,Broadridge Financial Solutions,NYSE/Nasdaq,US,USD,22124710893,Technology,Information Technology Services
-4689.T,Ly Corp.,TSE,Japan,JPY,22053579331,Consumer Cyclical,Internet Retail
-CMS,CMS Energy,NYSE/Nasdaq,US,USD,22022791279,Utilities,Utilities - Regulated Electric
-5401.T,Nippon Steel Corp.,TSE,Japan,JPY,21982499951,Basic Materials,Steel
-XYL,Xylem Inc.,NYSE/Nasdaq,US,USD,21979426457,Industrials,Specialty Industrial Machinery
-Q,Qnity Electronics,NYSE/Nasdaq,US,USD,21944325872,Technology,Semiconductor Equipment & Materials
-TSN,Tyson Foods,NYSE/Nasdaq,US,USD,21719181980,Consumer Defensive,Farm Products
-6920.T,Lasertec Corp.,TSE,Japan,JPY,21472401738,Technology,Semiconductor Equipment & Materials
-PTC,PTC Inc.,NYSE/Nasdaq,US,USD,21405558793,Technology,Software - Application
-PKG,Packaging Corporation of America,NYSE/Nasdaq,US,USD,21328370842,Consumer Cyclical,Packaging & Containers
-NRG,NRG Energy,NYSE/Nasdaq,US,USD,21306658215,Utilities,Utilities - Independent Power Producers
-L,Loews Corporation,NYSE/Nasdaq,US,USD,21248815425,Financial Services,Insurance - Property & Casualty
-2886.TW,Mega Financial,TWSE,Taiwan,TWD,21139886883,Financial Services,Banks - Regional
-6505.TW,Formosa Petrochemical,TWSE,Taiwan,TWD,21070158870,Energy,Oil & Gas Refining & Marketing
-WSM,"Williams-Sonoma, Inc.",NYSE/Nasdaq,US,USD,20999515805,Consumer Cyclical,Specialty Retail
-1378.HK,China Hongqiao Group,HKEX,Hong Kong,HKD,20912951899,Basic Materials,Aluminum
-CDW,CDW Corporation,NYSE/Nasdaq,US,USD,20903064883,Technology,Information Technology Services
-8830.T,"Sumitomo Realty & Development Co., Ltd.",TSE,Japan,JPY,20767634283,Real Estate,Real Estate Services
-LUV,Southwest Airlines,NYSE/Nasdaq,US,USD,20766485396,Industrials,Airlines
-2884.TW,E.SUN Financial,TWSE,Taiwan,TWD,20512701198,Financial Services,Banks - Regional
-RF,Regions Financial Corporation,NYSE/Nasdaq,US,USD,20508237414,Financial Services,Banks - Regional
-IFF,International Flavors & Fragrances,NYSE/Nasdaq,US,USD,20460723591,Basic Materials,Specialty Chemicals
-NI,NiSource,NYSE/Nasdaq,US,USD,20369128956,Utilities,Utilities - Regulated Gas
-DD,DuPont,NYSE/Nasdaq,US,USD,20368895351,Basic Materials,Specialty Chemicals
-SW,Smurfit Westrock,NYSE/Nasdaq,US,USD,20346401879,Consumer Cyclical,Packaging & Containers
-8267.T,"Aeon Co., Ltd.",TSE,Japan,JPY,20312063634,Consumer Cyclical,Department Stores
-TROW,T. Rowe Price,NYSE/Nasdaq,US,USD,20271296729,Financial Services,Asset Management
-2327.TW,Yageo,TWSE,Taiwan,TWD,20188555911,Technology,Electronic Components
-EFX,Equifax,NYSE/Nasdaq,US,USD,20184876858,Industrials,Consulting Services
-JBHT,J.B. Hunt,NYSE/Nasdaq,US,USD,20181853313,Industrials,Integrated Freight & Logistics
-ZBH,Zimmer Biomet,NYSE/Nasdaq,US,USD,20149861686,Healthcare,Medical Devices
-CHTR,Charter Communications,NYSE/Nasdaq,US,USD,20088432529,Communication Services,Telecom Services
-MTX.DE,MTU Aero Engines,XETRA,Germany,EUR,19996679507,Industrials,Aerospace & Defense
-0175.HK,Geely Auto,HKEX,Hong Kong,HKD,19923724635,Consumer Cyclical,Auto Manufacturers
-BBY,Best Buy,NYSE/Nasdaq,US,USD,19917773643,Consumer Cyclical,Specialty Retail
-0762.HK,China Unicom,HKEX,Hong Kong,HKD,19782827383,Communication Services,Telecom Services
-PFG,Principal Financial Group,NYSE/Nasdaq,US,USD,19587482264,Financial Services,Asset Management
-AMCR,Amcor,NYSE/Nasdaq,US,USD,19554546585,Consumer Cyclical,Packaging & Containers
-SYF,Synchrony Financial,NYSE/Nasdaq,US,USD,19349140081,Financial Services,Credit Services
-EVRG,Evergy,NYSE/Nasdaq,US,USD,19191205550,Utilities,Utilities - Regulated Electric
-BEI.DE,Beiersdorf,XETRA,Germany,EUR,18978529221,Consumer Defensive,Household & Personal Products
-EXE,Expand Energy,NYSE/Nasdaq,US,USD,18974300643,Energy,Oil & Gas E&P
-FTV,Fortive,NYSE/Nasdaq,US,USD,18958463534,Technology,Scientific & Technical Instruments
-5020.T,"Eneos Holdings, Inc.",TSE,Japan,JPY,18773391423,Energy,Oil & Gas Refining & Marketing
-KEY,KeyCorp,NYSE/Nasdaq,US,USD,18748919912,Financial Services,Banks - Regional
-SBAC,SBA Communications,NYSE/Nasdaq,US,USD,18705140880,Real Estate,REIT - Specialty
-9503.T,"The Kansai Electric Power Co., Inc.",TSE,Japan,JPY,18679995814,Utilities,Utilities - Regulated Electric
-GEN,Gen Digital,NYSE/Nasdaq,US,USD,18566574969,Technology,Software - Infrastructure
-TSCO,Tractor Supply,NYSE/Nasdaq,US,USD,18513081129,Consumer Cyclical,Specialty Retail
-SWKS,Skyworks Solutions,NYSE/Nasdaq,US,USD,18480710621,Technology,Semiconductors
-9735.T,"Secom Co., Ltd.",TSE,Japan,JPY,18430126758,Industrials,Security & Protection Services
-DOW,Dow Inc.,NYSE/Nasdaq,US,USD,18404696933,Basic Materials,Chemicals
-NDSN,Nordson Corporation,NYSE/Nasdaq,US,USD,18266607760,Industrials,Specialty Industrial Machinery
-LNT,Alliant Energy,NYSE/Nasdaq,US,USD,18238311289,Utilities,Utilities - Regulated Electric
-VHM.VN,Vinhomes,HOSE,Vietnam,VND,18234133167,Real Estate,Real Estate - Development
-0027.HK,Galaxy Entertainment Group Ltd.,HKEX,Hong Kong,HKD,18230316749,Consumer Cyclical,Resorts & Casinos
-RDDT,Reddit,NYSE/Nasdaq,US,USD,18175912369,Communication Services,Internet Content & Information
-ROL,"Rollins, Inc.",NYSE/Nasdaq,US,USD,18053379707,Consumer Cyclical,Personal Services
-TPL,Texas Pacific Land Corporation,NYSE/Nasdaq,US,USD,17943763361,Energy,Oil & Gas E&P
-1925.T,"Daiwa House Ind. Co., Ltd.",TSE,Japan,JPY,17927867476,Real Estate,Real Estate - Development
-0006.HK,Power Assets Holdings Limited,HKEX,Hong Kong,HKD,17926940025,Utilities,Utilities - Independent Power Producers
-2395.TW,Advantech,TWSE,Taiwan,TWD,17837971848,Technology,Computer Hardware
-2880.TW,Hua Nan Financial,TWSE,Taiwan,TWD,17699027555,Financial Services,Banks - Regional
-4507.T,"Shionogi & Co., Ltd.",TSE,Japan,JPY,17690358278,Healthcare,Drug Manufacturers - Specialty & Generic
-SNA,Snap-on,NYSE/Nasdaq,US,USD,17677403921,Industrials,Tools & Accessories
-FDXF,FedEx Freight,NYSE/Nasdaq,US,USD,17634523647,Industrials,Integrated Freight & Logistics
-LEN,Lennar,NYSE/Nasdaq,US,USD,17529678530,Consumer Cyclical,Residential Construction
-ESS,Essex Property Trust,NYSE/Nasdaq,US,USD,17519748280,Real Estate,REIT - Residential
-0012.HK,Henderson Land Development Company Limited,HKEX,Hong Kong,HKD,17489287097,Real Estate,Real Estate - Diversified
-J,Jacobs Solutions,NYSE/Nasdaq,US,USD,17314740882,Industrials,Engineering & Construction
-LDOS,Leidos,NYSE/Nasdaq,US,USD,17255540811,Technology,Information Technology Services
-2890.TW,Bank SinoPac,TWSE,Taiwan,TWD,17172556283,Financial Services,Banks - Regional
-BG,Bunge Global,NYSE/Nasdaq,US,USD,17064161013,Consumer Defensive,Farm Products
-7013.T,Ihi Corp.,TSE,Japan,JPY,17051797754,Industrials,Specialty Industrial Machinery
-VNA.DE,Vonovia,XETRA,Germany,EUR,17037564898,Real Estate,Real Estate Services
-0003.HK,Hong Kong and China Gas Company Limited,HKEX,Hong Kong,HKD,17018713243,Utilities,Utilities - Regulated Gas
-HST,Host Hotels & Resorts,NYSE/Nasdaq,US,USD,16967889482,Real Estate,REIT - Hotel & Motel
-BALL,Ball Corporation,NYSE/Nasdaq,US,USD,16844766187,Consumer Cyclical,Packaging & Containers
-9101.T,Nippon Yusen K.K.,TSE,Japan,JPY,16791892674,Industrials,Marine Shipping
-GIS,General Mills,NYSE/Nasdaq,US,USD,16773136156,Consumer Defensive,Packaged Foods
-6326.T,Kubota Corp.,TSE,Japan,JPY,16722187850,Industrials,Farm & Heavy Construction Machinery
-2357.TW,Asus,TWSE,Taiwan,TWD,16676090996,Technology,Computer Hardware
-IEX,IDEX Corporation,NYSE/Nasdaq,US,USD,16667909468,Industrials,Specialty Industrial Machinery
-KIM,Kimco Realty,NYSE/Nasdaq,US,USD,16620123005,Real Estate,REIT - Retail
-CHRW,C.H. Robinson,NYSE/Nasdaq,US,USD,16566775927,Industrials,Integrated Freight & Logistics
-GPC,Genuine Parts Company,NYSE/Nasdaq,US,USD,16563062811,Consumer Cyclical,Auto Parts
-HAS,Hasbro,NYSE/Nasdaq,US,USD,16513575841,Consumer Cyclical,Leisure
-3659.T,"Nexon Co., Ltd.",TSE,Japan,JPY,16505435039,Communication Services,Electronic Gaming & Multimedia
-RVTY,Revvity,NYSE/Nasdaq,US,USD,16494626347,Healthcare,Diagnostics & Research
-2502.T,"Asahi Group Holdings, Ltd.",TSE,Japan,JPY,16492621616,Consumer Defensive,Beverages - Brewers
-2603.TW,Evergreen Marine,TWSE,Taiwan,TWD,16475788012,Industrials,Marine Shipping
-TYL,Tyler Technologies,NYSE/Nasdaq,US,USD,16376550923,Technology,Software - Application
-CON.DE,Continental,XETRA,Germany,EUR,16361586687,Consumer Cyclical,Auto Parts
-IP,International Paper,NYSE/Nasdaq,US,USD,16166117331,Consumer Cyclical,Packaging & Containers
-CF,CF Industries,NYSE/Nasdaq,US,USD,15912872440,Basic Materials,Agricultural Inputs
-AKAM,Akamai Technologies,NYSE/Nasdaq,US,USD,15814729259,Technology,Software - Infrastructure
-BEN,Franklin Resources,NYSE/Nasdaq,US,USD,15790124726,Financial Services,Asset Management
-INVH,Invitation Homes,NYSE/Nasdaq,US,USD,15757827326,Real Estate,REIT - Residential
-2057.HK,ZTO Express,HKEX,Hong Kong,HKD,15700779171,Industrials,Integrated Freight & Logistics
-MAS,Masco,NYSE/Nasdaq,US,USD,15677911500,Industrials,Building Products & Equipment
-0688.HK,China Overseas Land & Investment Limited,HKEX,Hong Kong,HKD,15675444800,Real Estate,Real Estate - Development
-4004.T,Resonac Holdings Corp.,TSE,Japan,JPY,15632710626,Basic Materials,Chemicals
-TKO,TKO Group Holdings,NYSE/Nasdaq,US,USD,15626082715,Communication Services,Entertainment
-NWS,News Corp (Class B),NYSE/Nasdaq,US,USD,15544745531,Communication Services,Entertainment
-CRL,Charles River Laboratories,NYSE/Nasdaq,US,USD,15542508894,Healthcare,Diagnostics & Research
-FSLR,First Solar,NYSE/Nasdaq,US,USD,15526727795,Technology,Solar
-ALLE,Allegion,NYSE/Nasdaq,US,USD,15509240370,Industrials,Security & Protection Services
-3008.TW,Largan,TWSE,Taiwan,TWD,15494415703,Technology,Electronic Components
-2892.TW,First Financial,TWSE,Taiwan,TWD,15445886935,Financial Services,Banks - Regional
-2503.T,"Kirin Holdings Co., Ltd.",TSE,Japan,JPY,15379980995,Consumer Defensive,Beverages - Brewers
-VCB.VN,Vietcombank,HOSE,Vietnam,VND,15337990380,Financial Services,Banks - Regional
-3231.TW,Wistron,TWSE,Taiwan,TWD,15203845589,Technology,Computer Hardware
-1929.HK,Chow Tai Fook,HKEX,Hong Kong,HKD,15125668187,Consumer Cyclical,Luxury Goods
-LYB,LyondellBasell,NYSE/Nasdaq,US,USD,15098656692,Basic Materials,Specialty Chemicals
-6618.HK,JD Health,HKEX,Hong Kong,HKD,14958286687,Healthcare,Pharmaceutical Retailers
-SWK,Stanley Black & Decker,NYSE/Nasdaq,US,USD,14911257362,Industrials,Tools & Accessories
-1802.T,Obayashi Corp.,TSE,Japan,JPY,14799745290,Industrials,Engineering & Construction
-SY1.DE,Symrise,XETRA,Germany,EUR,14713146347,Basic Materials,Specialty Chemicals
-AIZ,Assurant,NYSE/Nasdaq,US,USD,14694049929,Financial Services,Insurance - Property & Casualty
-6988.T,Nitto Denko Corp.,TSE,Japan,JPY,14646446270,Basic Materials,Specialty Chemicals
-ZBRA,Zebra Technologies,NYSE/Nasdaq,US,USD,14489280068,Technology,Communication Equipment
-SOLV,Solventum,NYSE/Nasdaq,US,USD,14487125537,Healthcare,Medical Instruments & Supplies
-WY,Weyerhaeuser,NYSE/Nasdaq,US,USD,14482515790,Real Estate,REIT - Specialty
-EG,Everest Group,NYSE/Nasdaq,US,USD,14409354652,Financial Services,Insurance - Reinsurance
-2883.TW,KGI Financial,TWSE,Taiwan,TWD,14329985826,Financial Services,Insurance - Life
-SMCI,Supermicro,NYSE/Nasdaq,US,USD,14140427525,Technology,Computer Hardware
-9104.T,"Mitsui O.S.K.Lines, Ltd.",TSE,Japan,JPY,14096217520,Industrials,Marine Shipping
-8601.T,Daiwa Securities Group Inc.,TSE,Japan,JPY,14082002914,Financial Services,Capital Markets
-1812.T,Kajima Corp.,TSE,Japan,JPY,14073695259,Industrials,Engineering & Construction
-9531.T,"Tokyo Gas Co., Ltd.",TSE,Japan,JPY,14072241963,Utilities,Utilities - Regulated Gas
-ERIE,Erie Indemnity,NYSE/Nasdaq,US,USD,13900738318,Financial Services,Insurance Brokers
-NWSA,News Corp (Class A),NYSE/Nasdaq,US,USD,13864884090,Communication Services,Entertainment
-DOC,Healthpeak Properties,NYSE/Nasdaq,US,USD,13856381223,Real Estate,REIT - Healthcare Facilities
-9532.T,"Osaka Gas Co., Ltd.",TSE,Japan,JPY,13836977831,Utilities,Utilities - Regulated Gas
-NVR,"NVR, Inc.",NYSE/Nasdaq,US,USD,13785852536,Consumer Cyclical,Residential Construction
-1177.HK,Sino Biopharm,HKEX,Hong Kong,HKD,13757243949,Healthcare,Biotechnology
-TXT,Textron,NYSE/Nasdaq,US,USD,13709540352,Industrials,Aerospace & Defense
-REG,Regency Centers,NYSE/Nasdaq,US,USD,13626337725,Real Estate,REIT - Retail
-SJM,J.M. Smucker Company (The),NYSE/Nasdaq,US,USD,13608489673,Consumer Defensive,Packaged Foods
-MAA,Mid-America Apartment Communities,NYSE/Nasdaq,US,USD,13582804831,Real Estate,REIT - Residential
-8795.T,"T&D Holdings, Inc.",TSE,Japan,JPY,13528311224,Financial Services,Insurance - Life
-CLX,Clorox,NYSE/Nasdaq,US,USD,13515203202,Consumer Defensive,Household & Personal Products
-1216.TW,Uni-President,TWSE,Taiwan,TWD,13496268583,Consumer Defensive,Packaged Foods
-AVY,Avery Dennison,NYSE/Nasdaq,US,USD,13461800970,Consumer Cyclical,Packaging & Containers
-BAX,Baxter International,NYSE/Nasdaq,US,USD,13396731565,Healthcare,Medical Instruments & Supplies
-APA,APA Corporation,NYSE/Nasdaq,US,USD,13367387133,Energy,Oil & Gas E&P
-2301.TW,Lite-On,TWSE,Taiwan,TWD,13319800599,Technology,Computer Hardware
-8697.T,"Japan Exchange Group, Inc.",TSE,Japan,JPY,13288711490,Financial Services,Financial Data & Stock Exchanges
-1928.T,"Sekisui House, Ltd.",TSE,Japan,JPY,13259635787,Consumer Cyclical,Residential Construction
-FICO,Fair Isaac,NYSE/Nasdaq,US,USD,13230304586,Technology,Software - Application
-BF-B,Brown–Forman,NYSE/Nasdaq,US,USD,13201525114,Consumer Defensive,Beverages - Wineries & Distilleries
-MKC,McCormick & Company,NYSE/Nasdaq,US,USD,13184159471,Consumer Defensive,Packaged Foods
-0823.HK,Link REIT,HKEX,Hong Kong,HKD,13018469948,Real Estate,REIT - Retail
-7733.T,Olympus Corp.,TSE,Japan,JPY,12973312152,Healthcare,Medical Devices
-3407.T,Asahi Kasei Corp.,TSE,Japan,JPY,12862866970,Industrials,Conglomerates
-0836.HK,China Resources Power,HKEX,Hong Kong,HKD,12813763065,Utilities,Utilities - Independent Power Producers
-CSGP,CoStar Group,NYSE/Nasdaq,US,USD,12770186699,Real Estate,Real Estate Services
-6594.T,Nidec Corp.,TSE,Japan,JPY,12752711450,Industrials,Specialty Industrial Machinery
-3402.T,"Toray Industries, Inc.",TSE,Japan,JPY,12684994201,Consumer Cyclical,Textile Manufacturing
-1997.HK,Wharf Real Estate Investment Company Limited,HKEX,Hong Kong,HKD,12658036297,Real Estate,Real Estate Services
-G1A.DE,GEA Group,XETRA,Germany,EUR,12406738710,Industrials,Specialty Industrial Machinery
-1093.HK,CSPC Pharmaceutical Group,HKEX,Hong Kong,HKD,12338662051,Healthcare,Drug Manufacturers - General
-TRMB,Trimble Inc.,NYSE/Nasdaq,US,USD,12294302388,Technology,Scientific & Technical Instruments
-GNRC,Generac,NYSE/Nasdaq,US,USD,12231955344,Industrials,Specialty Industrial Machinery
-LII,Lennox International,NYSE/Nasdaq,US,USD,12115600467,Industrials,Building Products & Equipment
-HII,Huntington Ingalls Industries,NYSE/Nasdaq,US,USD,12092340217,Industrials,Aerospace & Defense
-DPZ,Domino's,NYSE/Nasdaq,US,USD,12078445323,Consumer Cyclical,Restaurants
-0316.HK,Orient Overseas (International) Limited,HKEX,Hong Kong,HKD,12071142956,Industrials,Marine Shipping
-7270.T,Subaru Corp.,TSE,Japan,JPY,12067029538,Consumer Cyclical,Auto Manufacturers
-9843.T,"Nitori Holdings Co., Ltd.",TSE,Japan,JPY,12026814453,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-3045.TW,Taiwan Mobile,TWSE,Taiwan,TWD,11921935142,Consumer Cyclical,Specialty Retail
-1801.T,Taisei Corp.,TSE,Japan,JPY,11853950617,Industrials,Engineering & Construction
-IVZ,Invesco,NYSE/Nasdaq,US,USD,11812340209,Financial Services,Asset Management
-PNW,Pinnacle West Capital,NYSE/Nasdaq,US,USD,11792877811,Utilities,Utilities - Regulated Electric
-1024.HK,Kuaishou,HKEX,Hong Kong,HKD,11779350822,Communication Services,Internet Content & Information
-UDR,"UDR, Inc.",NYSE/Nasdaq,US,USD,11762910804,Real Estate,REIT - Residential
-FIS,Fidelity National Information Services,NYSE/Nasdaq,US,USD,11732102871,Technology,Information Technology Services
-9502.T,"Chubu Electric Power Co., Inc.",TSE,Japan,JPY,11711616347,Utilities,Utilities - Diversified
-GDDY,GoDaddy,NYSE/Nasdaq,US,USD,11707620714,Technology,Software - Infrastructure
-4904.TW,Far EasTone,TWSE,Taiwan,TWD,11680366652,Communication Services,Telecom Services
-1209.HK,China Resources Mixc Lifestyle,HKEX,Hong Kong,HKD,11432880298,Real Estate,Real Estate Services
-2015.HK,Li Auto,HKEX,Hong Kong,HKD,11376987076,Consumer Cyclical,Auto Manufacturers
-COO,Cooper Companies (The),NYSE/Nasdaq,US,USD,11278674973,Healthcare,Medical Instruments & Supplies
-9107.T,"Kawasaki Kisen Kaisha, Ltd.",TSE,Japan,JPY,11206722663,Industrials,Marine Shipping
-0288.HK,WH Group,HKEX,Hong Kong,HKD,11136760300,Consumer Defensive,Packaged Foods
-IT,Gartner,NYSE/Nasdaq,US,USD,11060683853,Technology,Information Technology Services
-2319.HK,Mengniu Dairy,HKEX,Hong Kong,HKD,11057609532,Consumer Defensive,Packaged Foods
-PNR,Pentair,NYSE/Nasdaq,US,USD,10925169938,Industrials,Specialty Industrial Machinery
-GL,Globe Life,NYSE/Nasdaq,US,USD,10852805361,Financial Services,Insurance - Life
-1301.TW,Formosa Plastics,TWSE,Taiwan,TWD,10805714921,Basic Materials,Specialty Chemicals
-1876.HK,Budweiser Brewing Company APAC,HKEX,Hong Kong,HKD,10723630917,Consumer Defensive,Beverages - Brewers
-JKHY,Jack Henry & Associates,NYSE/Nasdaq,US,USD,10645397660,Technology,Information Technology Services
-4911.T,"Shiseido Co., Ltd.",TSE,Japan,JPY,10585797655,Consumer Defensive,Household & Personal Products
-FDS,FactSet,NYSE/Nasdaq,US,USD,10535096579,Financial Services,Financial Data & Stock Exchanges
-FME.DE,Fresenius Medical Care,XETRA,Germany,EUR,10472409175,Healthcare,Medical Care Facilities
-7272.T,"Yamaha Motor Co., Ltd.",TSE,Japan,JPY,10434435689,Consumer Cyclical,Auto Manufacturers
-1928.HK,Sands China,HKEX,Hong Kong,HKD,10424061053,Consumer Cyclical,Resorts & Casinos
-HRL,Hormel Foods,NYSE/Nasdaq,US,USD,10385673175,Consumer Defensive,Packaged Foods
-7186.T,"Concordia Financial Group, Ltd.",TSE,Japan,JPY,10377636207,Financial Services,Banks - Regional
-2801.T,Kikkoman Corp.,TSE,Japan,JPY,10284717325,Consumer Defensive,Packaged Foods
-UHS,Universal Health Services,NYSE/Nasdaq,US,USD,10228062288,Healthcare,Medical Care Facilities
-6504.T,"Fuji Electric Co., Ltd.",TSE,Japan,JPY,10211863244,Industrials,Electrical Equipment & Parts
-2379.TW,Realtek,TWSE,Taiwan,TWD,10195497388,Technology,Semiconductors
-ALGN,Align Technology,NYSE/Nasdaq,US,USD,10155774725,Healthcare,Medical Instruments & Supplies
-DECK,Deckers Brands,NYSE/Nasdaq,US,USD,10127794014,Consumer Cyclical,Footwear & Accessories
-DVA,DaVita,NYSE/Nasdaq,US,USD,10108344615,Healthcare,Medical Care Facilities
-6361.T,Ebara Corp.,TSE,Japan,JPY,10072835832,Industrials,Specialty Industrial Machinery
-BXP,"BXP, Inc.",NYSE/Nasdaq,US,USD,10067525572,Real Estate,REIT - Office
-LULU,Lululemon Athletica,NYSE/Nasdaq,US,USD,10057917754,Consumer Cyclical,Apparel Retail
-QIA.DE,Qiagen,XETRA,Germany,EUR,10045207056,Healthcare,Diagnostics & Research
-1326.TW,Formosa Chemicals & Fibre,TWSE,Taiwan,TWD,9963981509,Basic Materials,Chemicals
-5713.T,"Sumitomo Metal Mining Co., Ltd.",TSE,Japan,JPY,9887141666,Basic Materials,Other Industrial Metals & Mining
-0291.HK,China Resources Beer,HKEX,Hong Kong,HKD,9880232317,Consumer Defensive,Beverages - Brewers
-CPT,Camden Property Trust,NYSE/Nasdaq,US,USD,9817836464,Real Estate,REIT - Residential
-9201.T,"Japan Airlines Co., Ltd.",TSE,Japan,JPY,9778462338,Industrials,Airlines
-9602.T,"Toho Co., Ltd",TSE,Japan,JPY,9714867016,Communication Services,Entertainment
-7012.T,"Kawasaki Heavy Ind., Ltd.",TSE,Japan,JPY,9677077252,Industrials,Conglomerates
-8331.T,"The Chiba Bank, Ltd.",TSE,Japan,JPY,9666360160,Financial Services,Banks - Regional
-0322.HK,Tingyi,HKEX,Hong Kong,HKD,9642695890,Consumer Defensive,Packaged Foods
-4523.T,"Eisai Co., Ltd.",TSE,Japan,JPY,9526864914,Healthcare,Drug Manufacturers - Specialty & Generic
-HSIC,Henry Schein,NYSE/Nasdaq,US,USD,9476469577,Healthcare,Medical Distribution
-FRT,Federal Realty Investment Trust,NYSE/Nasdaq,US,USD,9469253372,Real Estate,REIT - Retail
-PODD,Insulet Corporation,NYSE/Nasdaq,US,USD,9468800176,Healthcare,Medical Devices
-1803.T,Shimizu Corp.,TSE,Japan,JPY,9403339240,Industrials,Engineering & Construction
-ALB,Albemarle Corporation,NYSE/Nasdaq,US,USD,9348386547,Basic Materials,Specialty Chemicals
-9021.T,West Japan Railway Co.,TSE,Japan,JPY,9254030919,Industrials,Railroads
-5831.T,"Shizuoka Financial Group, Inc.",TSE,Japan,JPY,9201871635,Financial Services,Banks - Regional
-9202.T,Ana Holdings Inc.,TSE,Japan,JPY,9125530250,Industrials,Airlines
-2207.TW,Hotai Motor,TWSE,Taiwan,TWD,9052140408,Consumer Cyclical,Auto & Truck Dealerships
-2801.TW,Chang Hwa Bank,TWSE,Taiwan,TWD,9049983288,Financial Services,Banks - Regional
-7202.T,Isuzu Motors Ltd.,TSE,Japan,JPY,8908644295,Consumer Cyclical,Auto Manufacturers
-2382.HK,Sunny Optical,HKEX,Hong Kong,HKD,8796046000,Technology,Electronic Components
-CTG.VN,VietinBank,HOSE,Vietnam,VND,8784044530,Financial Services,Banks - Regional
-4188.T,Mitsubishi Chemical Group Corp.,TSE,Japan,JPY,8760841204,Basic Materials,Specialty Chemicals
-4151.T,"Kyowa Kirin Co., Ltd.",TSE,Japan,JPY,8697148781,Healthcare,Drug Manufacturers - Specialty & Generic
-WYNN,Wynn Resorts,NYSE/Nasdaq,US,USD,8614335324,Consumer Cyclical,Resorts & Casinos
-5801.T,"Furukawa Electric Co., Ltd.",TSE,Japan,JPY,8611055067,Industrials,Electrical Equipment & Parts
-TCB.VN,Techcombank,HOSE,Vietnam,VND,8572065017,Financial Services,Banks - Regional
-BID.VN,BIDV,HOSE,Vietnam,VND,8562371426,Financial Services,Banks - Regional
-7735.T,"Screen Holdings Co., Ltd.",TSE,Japan,JPY,8543588940,Technology,Semiconductor Equipment & Materials
-AOS,A. O. Smith,NYSE/Nasdaq,US,USD,8517799079,Industrials,Specialty Industrial Machinery
-2313.HK,Shenzhou International,HKEX,Hong Kong,HKD,8471426074,Consumer Cyclical,Textile Manufacturing
-NCLH,Norwegian Cruise Line Holdings,NYSE/Nasdaq,US,USD,8441482294,Consumer Cyclical,Travel Services
-MGM,MGM Resorts,NYSE/Nasdaq,US,USD,8388564377,Consumer Cyclical,Resorts & Casinos
-9147.T,"Nippon Express Holdings, Inc.",TSE,Japan,JPY,8340762054,Industrials,Integrated Freight & Logistics
-BNR.DE,Brenntag,XETRA,Germany,EUR,8317093972,Basic Materials,Specialty Chemicals
-5019.T,"Idemitsu Kosan Co., Ltd.",TSE,Japan,JPY,8168946857,Energy,Oil & Gas Refining & Marketing
-3034.TW,Novatek,TWSE,Taiwan,TWD,8113649845,Technology,Semiconductors
-5333.T,"Ngk Insulators, Ltd.",TSE,Japan,JPY,8085480892,Industrials,Specialty Industrial Machinery
-2269.T,"Meiji Holdings Co., Ltd.",TSE,Japan,JPY,8068439857,Consumer Defensive,Packaged Foods
-2002.TW,China Steel,TWSE,Taiwan,TWD,7906082007,Basic Materials,Steel
-PAH3.DE,Porsche SE,XETRA,Germany,EUR,7796950964,Consumer Cyclical,Auto Manufacturers
-4755.T,"Rakuten Group, Inc.",TSE,Japan,JPY,7750653159,Consumer Cyclical,Internet Retail
-3099.T,Isetan Mitsukoshi Holdings Ltd.,TSE,Japan,JPY,7689646737,Consumer Cyclical,Department Stores
-VPB.VN,VPBank,HOSE,Vietnam,VND,7661290323,Financial Services,Banks - Regional
-5876.TW,Shanghai Commercial & Savings Bank,TWSE,Taiwan,TWD,7515081409,Financial Services,Banks - Regional
-5101.T,"The Yokohama Rubber Co., Ltd.",TSE,Japan,JPY,7431815600,Consumer Cyclical,Auto Parts
-6479.T,Minebea Mitsumi Inc.,TSE,Japan,JPY,7380813596,Technology,Electronic Components
-2618.HK,JD Logistics,HKEX,Hong Kong,HKD,7363365069,Industrials,Integrated Freight & Logistics
-2413.T,"M3, Inc.",TSE,Japan,JPY,7276692952,Healthcare,Health Information Services
-8354.T,"Fukuoka Financial Group, Inc.",TSE,Japan,JPY,7260196867,Financial Services,Banks - Regional
-5411.T,"Jfe Holdings, Inc.",TSE,Japan,JPY,7251427081,Basic Materials,Steel
-ZAL.DE,Zalando,XETRA,Germany,EUR,7241392742,Consumer Cyclical,Internet Retail
-APTV,Aptiv,NYSE/Nasdaq,US,USD,7210559020,Consumer Cyclical,Auto Parts
-3481.TW,InnoLux,TWSE,Taiwan,TWD,7167530166,Technology,Electronic Components
-2688.HK,ENN Energy,HKEX,Hong Kong,HKD,7103427881,Utilities,Utilities - Regulated Gas
-1099.HK,Sinopharm Group,HKEX,Hong Kong,HKD,7082613655,Healthcare,Medical Distribution
-MBB.VN,MB Bank,HOSE,Vietnam,VND,7075964781,Financial Services,Banks - Regional
-6862.HK,Haidilao,HKEX,Hong Kong,HKD,7037209376,Consumer Cyclical,Restaurants
-6841.T,Yokogawa Electric Corp.,TSE,Japan,JPY,6884998462,Industrials,Specialty Industrial Machinery
-7912.T,"Dai Nippon Printing Co., Ltd.",TSE,Japan,JPY,6807886689,Industrials,Conglomerates
-G24.DE,Scout24,XETRA,Germany,EUR,6675882206,Communication Services,Internet Content & Information
-ARE,Alexandria Real Estate Equities,NYSE/Nasdaq,US,USD,6663385985,Real Estate,REIT - Healthcare Facilities
-7911.T,Toppan Holdings Inc.,TSE,Japan,JPY,6595761523,Industrials,Conglomerates
-MOS,Mosaic Company (The),NYSE/Nasdaq,US,USD,6542457196,Basic Materials,Agricultural Inputs
-GAS.VN,PV Gas,HOSE,Vietnam,VND,6504956715,Energy,Oil & Gas Integrated
-4938.TW,Pegatron,TWSE,Taiwan,TWD,6476308377,Technology,Computer Hardware
-2912.TW,President Chain Store,TWSE,Taiwan,TWD,6432955688,Consumer Defensive,Grocery Stores
-HPG.VN,Hoa Phat Group,HOSE,Vietnam,VND,6419765649,Basic Materials,Steel
-5201.T,Agc Inc.,TSE,Japan,JPY,6399531067,Industrials,Conglomerates
-2768.T,Sojitz Corp.,TSE,Japan,JPY,6355576100,Industrials,Conglomerates
-4704.T,Trend Micro Inc.,TSE,Japan,JPY,6246936565,Technology,Software - Infrastructure
-6305.T,"Hitachi Const. Mach. Co., Ltd.",TSE,Japan,JPY,6243868201,Industrials,Farm & Heavy Construction Machinery
-6976.T,"Taiyo Yuden Co., Ltd.",TSE,Japan,JPY,5928896658,Technology,Electronic Components
-6506.T,Yaskawa Electric Corp.,TSE,Japan,JPY,5924525114,Industrials,Electrical Equipment & Parts
-6645.T,Omron Corp.,TSE,Japan,JPY,5911170971,Technology,Electronic Components
-1590.TW,AirTac,TWSE,Taiwan,TWD,5761142526,Industrials,Specialty Industrial Machinery
-0241.HK,Alibaba Health,HKEX,Hong Kong,HKD,5657424989,Healthcare,Pharmaceutical Retailers
-4324.T,Dentsu Group Inc.,TSE,Japan,JPY,5610132541,Communication Services,Advertising Agencies
-6724.T,Seiko Epson Corp.,TSE,Japan,JPY,5500468351,Technology,Computer Hardware
-7752.T,"Ricoh Co., Ltd.",TSE,Japan,JPY,5464535472,Industrials,Business Equipment & Supplies
-9005.T,Tokyu Corp.,TSE,Japan,JPY,5463821185,Consumer Cyclical,Department Stores
-4506.T,"Sumitomo Pharma Co., Ltd.",TSE,Japan,JPY,5449239995,Healthcare,Drug Manufacturers - Specialty & Generic
-7201.T,"Nissan Motor Co., Ltd.",TSE,Japan,JPY,5346527891,Consumer Cyclical,Auto Manufacturers
-1101.TW,Taiwan Cement,TWSE,Taiwan,TWD,5328142399,Basic Materials,Building Materials
-5332.T,Toto Ltd.,TSE,Japan,JPY,5322105875,Industrials,Building Products & Equipment
-3289.T,Tokyu Fudosan Holdings Corp.,TSE,Japan,JPY,5320707597,Real Estate,Real Estate - Diversified
-4021.T,Nissan Chemical Corp.,TSE,Japan,JPY,5273651561,Basic Materials,Chemicals
-2501.T,Sapporo Holdings Ltd.,TSE,Japan,JPY,5231653406,Consumer Defensive,Beverages - Brewers
-0285.HK,BYD Electronics,HKEX,Hong Kong,HKD,5212432954,Technology,Electronic Components
-STB.VN,Sacombank,HOSE,Vietnam,VND,5067784183,Financial Services,Banks - Regional
+AAPL,Apple Inc.,NYSE/Nasdaq,US,USD,4908389934236,Technology,Consumer Electronics
+GOOGL,Alphabet Inc. (Class A),NYSE/Nasdaq,US,USD,3472931939941,Communication Services,Internet Content & Information
+GOOG,Alphabet Inc. (Class C),NYSE/Nasdaq,US,USD,3425231159912,Communication Services,Internet Content & Information
+NVDA,Nvidia,NYSE/Nasdaq,US,USD,3389280029297,Technology,Semiconductors
+MSFT,Microsoft,NYSE/Nasdaq,US,USD,3357753821361,Technology,Software - Infrastructure
+AMZN,Amazon,NYSE/Nasdaq,US,USD,2858777558139,Consumer Cyclical,Internet Retail
+AVGO,Broadcom,NYSE/Nasdaq,US,USD,1870773874890,Technology,Semiconductors
+META,Meta Platforms,NYSE/Nasdaq,US,USD,1821219699280,Communication Services,Internet Content & Information
+2330.TW,TSMC,TWSE,Taiwan,TWD,1722963442957,Technology,Semiconductors
+TSLA,"Tesla, Inc.",NYSE/Nasdaq,US,USD,1554738229824,Consumer Cyclical,Auto Manufacturers
+BRK-B,Berkshire Hathaway,NYSE/Nasdaq,US,USD,1224084210170,Financial Services,Insurance - Diversified
+LLY,Lilly (Eli),NYSE/Nasdaq,US,USD,1171329715765,Healthcare,Drug Manufacturers - General
+WMT,Walmart,NYSE/Nasdaq,US,USD,964311254512,Consumer Defensive,Discount Stores
+MU,Micron Technology,NYSE/Nasdaq,US,USD,911726328113,Technology,Semiconductors
+005930.KS,Samsung Electronics,KRX,South Korea,KRW,906238242758,Technology,Consumer Electronics
+AMD,Advanced Micro Devices,NYSE/Nasdaq,US,USD,848783872905,Technology,Semiconductors
+JPM,JPMorgan Chase,NYSE/Nasdaq,US,USD,807916110098,Financial Services,Banks - Diversified
+V,Visa Inc.,NYSE/Nasdaq,US,USD,798311541076,Financial Services,Credit Services
+000660.KS,SK Hynix,KRX,South Korea,KRW,659351793179,Technology,Semiconductors
+XOM,ExxonMobil,NYSE/Nasdaq,US,USD,629464805375,Energy,Oil & Gas Integrated
+JNJ,Johnson & Johnson,NYSE/Nasdaq,US,USD,611721613163,Healthcare,Drug Manufacturers - General
+MA,Mastercard,NYSE/Nasdaq,US,USD,570446108813,Financial Services,Credit Services
+CSCO,Cisco,NYSE/Nasdaq,US,USD,516342443471,Technology,Communication Equipment
+ABBV,AbbVie,NYSE/Nasdaq,US,USD,504071165717,Healthcare,Drug Manufacturers - General
+PLTR,Palantir Technologies,NYSE/Nasdaq,US,USD,492163940803,Technology,Software - Infrastructure
+COST,Costco,NYSE/Nasdaq,US,USD,461976822808,Consumer Defensive,Discount Stores
+601398.SS,Industrial and Commercial Bank of China,Shanghai/Shenzhen,China,CNY,458191804455,Financial Services,Banks - Diversified
+601939.SS,China Construction Bank,Shanghai/Shenzhen,China,CNY,445162680055,Financial Services,Banks - Diversified
+PG,Procter & Gamble,NYSE/Nasdaq,US,USD,403943243333,Consumer Defensive,Household & Personal Products
+KO,Coca-Cola Company (The),NYSE/Nasdaq,US,USD,401711628227,Consumer Defensive,Beverages - Non-Alcoholic
+PANW,Palo Alto Networks,NYSE/Nasdaq,US,USD,400196460022,Technology,Software - Infrastructure
+CVX,Chevron Corporation,NYSE/Nasdaq,US,USD,391362966092,Energy,Oil & Gas Integrated
+601288.SS,Agricultural Bank of China,Shanghai/Shenzhen,China,CNY,380512785930,Financial Services,Banks - Diversified
+ORCL,Oracle Corporation,NYSE/Nasdaq,US,USD,378177782746,Technology,Software - Infrastructure
+GE,GE Aerospace,NYSE/Nasdaq,US,USD,350760978587,Industrials,Aerospace & Defense
+600941.SS,China Mobile,Shanghai/Shenzhen,China,CNY,335987081608,Communication Services,Telecom Services
+601857.SS,PetroChina,Shanghai/Shenzhen,China,CNY,335465211621,Energy,Oil & Gas Integrated
+MRK,Merck & Co.,NYSE/Nasdaq,US,USD,335322729014,Healthcare,Drug Manufacturers - General
+HD,Home Depot (The),NYSE/Nasdaq,US,USD,331486528634,Consumer Cyclical,Home Improvement Retail
+601988.SS,Bank of China,Shanghai/Shenzhen,China,CNY,324370070609,Financial Services,Banks - Diversified
+BAC,Bank of America,NYSE/Nasdaq,US,USD,321273740795,Financial Services,Banks - Diversified
+INTC,Intel,NYSE/Nasdaq,US,USD,312521995945,Technology,Semiconductors
+UNH,UnitedHealth Group,NYSE/Nasdaq,US,USD,311170731254,Healthcare,Healthcare Plans
+ANET,Arista Networks,NYSE/Nasdaq,US,USD,285781604321,Technology,Computer Hardware
+PM,Philip Morris International,NYSE/Nasdaq,US,USD,282023153317,Consumer Defensive,Tobacco
+600519.SS,Kweichow Moutai,Shanghai/Shenzhen,China,CNY,279829536902,Consumer Defensive,Beverages - Wineries & Distilleries
+TXN,Texas Instruments,NYSE/Nasdaq,US,USD,274039712191,Technology,Semiconductors
+RTX,RTX Corporation,NYSE/Nasdaq,US,USD,272182154413,Industrials,Aerospace & Defense
+TMO,Thermo Fisher Scientific,NYSE/Nasdaq,US,USD,263951804632,Healthcare,Diagnostics & Research
+CRWD,CrowdStrike,NYSE/Nasdaq,US,USD,262946395739,Technology,Software - Infrastructure
+MS,Morgan Stanley,NYSE/Nasdaq,US,USD,262919619026,Financial Services,Capital Markets
+IBM,IBM,NYSE/Nasdaq,US,USD,261401499556,Technology,Information Technology Services
+CAT,Caterpillar Inc.,NYSE/Nasdaq,US,USD,261336602010,Industrials,Farm & Heavy Construction Machinery
+AMAT,Applied Materials,NYSE/Nasdaq,US,USD,258382504143,Technology,Semiconductor Equipment & Materials
+AMGN,Amgen,NYSE/Nasdaq,US,USD,257225054577,Healthcare,Drug Manufacturers - General
+NFLX,Netflix,NYSE/Nasdaq,US,USD,252662227799,Communication Services,Entertainment
+7203.T,Toyota Motor Corp.,TSE,Japan,JPY,249792157427,Consumer Cyclical,Auto Manufacturers
+LRCX,Lam Research,NYSE/Nasdaq,US,USD,246311528631,Technology,Semiconductor Equipment & Materials
+GS,Goldman Sachs,NYSE/Nasdaq,US,USD,237358582113,Financial Services,Capital Markets
+WFC,Wells Fargo,NYSE/Nasdaq,US,USD,235345069433,Financial Services,Banks - Diversified
+SAP.DE,SAP,XETRA,Germany,EUR,233581867198,Technology,Software - Application
+LIN,Linde plc,NYSE/Nasdaq,US,USD,226856246591,Basic Materials,Specialty Chemicals
+DELL,Dell Technologies,NYSE/Nasdaq,US,USD,220886264846,Technology,Computer Hardware
+DIS,Walt Disney Company (The),NYSE/Nasdaq,US,USD,220540782392,Communication Services,Entertainment
+GEV,GE Vernova,NYSE/Nasdaq,US,USD,216415842678,Industrials,Specialty Industrial Machinery
+SIE.DE,Siemens,XETRA,Germany,EUR,212595244686,Industrials,Specialty Industrial Machinery
+8306.T,"Mitsubishi Ufj Financial Group, Inc.",TSE,Japan,JPY,211935557912,Financial Services,Banks - Diversified
+600938.SS,CNOOC Limited,Shanghai/Shenzhen,China,CNY,210390454465,Energy,Oil & Gas E&P
+VZ,Verizon,NYSE/Nasdaq,US,USD,207685825147,Communication Services,Telecom Services
+AXP,American Express,NYSE/Nasdaq,US,USD,202654231699,Financial Services,Credit Services
+MCD,McDonald's,NYSE/Nasdaq,US,USD,199454772962,Consumer Cyclical,Restaurants
+KLAC,KLA Corporation,NYSE/Nasdaq,US,USD,199118728860,Technology,Semiconductor Equipment & Materials
+GILD,Gilead Sciences,NYSE/Nasdaq,US,USD,194187410380,Healthcare,Drug Manufacturers - General
+APH,Amphenol,NYSE/Nasdaq,US,USD,194133321383,Technology,Electronic Components
+BHP.AX,BHP,ASX,Australia,AUD,190248255911,Basic Materials,Other Industrial Metals & Mining
+PEP,PepsiCo,NYSE/Nasdaq,US,USD,189925219338,Consumer Defensive,Beverages - Non-Alcoholic
+WELL,Welltower,NYSE/Nasdaq,US,USD,185948092870,Real Estate,REIT - Healthcare Facilities
+2454.TW,MediaTek,TWSE,Taiwan,TWD,185156262673,Technology,Semiconductors
+ALV.DE,Allianz,XETRA,Germany,EUR,184962817088,Financial Services,Insurance - Diversified
+C,Citigroup,NYSE/Nasdaq,US,USD,182800791119,Financial Services,Banks - Diversified
+ABT,Abbott Laboratories,NYSE/Nasdaq,US,USD,181732632721,Healthcare,Medical Devices
+QCOM,Qualcomm,NYSE/Nasdaq,US,USD,180669506531,Technology,Semiconductors
+ADI,Analog Devices,NYSE/Nasdaq,US,USD,177214642087,Technology,Semiconductors
+TMUS,T-Mobile US,NYSE/Nasdaq,US,USD,174737610424,Communication Services,Telecom Services
+CBA.AX,Commonwealth Bank,ASX,Australia,AUD,172765216332,Financial Services,Banks - Diversified
+NEE,NextEra Energy,NYSE/Nasdaq,US,USD,172482444989,Utilities,Utilities - Regulated Electric
+BLK,BlackRock,NYSE/Nasdaq,US,USD,170840183935,Financial Services,Asset Management
+DE,Deere & Company,NYSE/Nasdaq,US,USD,167897581567,Industrials,Farm & Heavy Construction Machinery
+UNP,Union Pacific Corporation,NYSE/Nasdaq,US,USD,167531085258,Industrials,Railroads
+DHR,Danaher Corporation,NYSE/Nasdaq,US,USD,164042278845,Healthcare,Diagnostics & Research
+601088.SS,China Shenhua Energy,Shanghai/Shenzhen,China,CNY,163547404808,Energy,Thermal Coal
+APP,AppLovin,NYSE/Nasdaq,US,USD,162914371225,Communication Services,Advertising Agencies
+6501.T,"Hitachi, Ltd.",TSE,Japan,JPY,161605799572,Industrials,Conglomerates
+SCHW,Charles Schwab Corporation,NYSE/Nasdaq,US,USD,160138992763,Financial Services,Capital Markets
+600036.SS,China Merchants Bank,Shanghai/Shenzhen,China,CNY,159930178071,Financial Services,Banks - Regional
+9984.T,Softbank Group Corp.,TSE,Japan,JPY,159432023676,Communication Services,Telecom Services
+T,AT&T,NYSE/Nasdaq,US,USD,159115508141,Communication Services,Telecom Services
+MRVL,Marvell Technology,NYSE/Nasdaq,US,USD,157555391512,Technology,Semiconductors
+RIO.AX,Rio Tinto,ASX,Australia,AUD,157134562490,Basic Materials,Other Industrial Metals & Mining
+COP,ConocoPhillips,NYSE/Nasdaq,US,USD,153478910863,Energy,Oil & Gas E&P
+TJX,TJX Companies,NYSE/Nasdaq,US,USD,153190975161,Consumer Cyclical,Apparel Retail
+6758.T,Sony Group Corp.,TSE,Japan,JPY,151239205338,Technology,Consumer Electronics
+688981.SS,Semiconductor Manufacturing International Corporation,Shanghai/Shenzhen,China,CNY,149728713292,Technology,Semiconductors
+9983.T,"Fast Retailing Co., Ltd.",TSE,Japan,JPY,147340660607,Consumer Cyclical,Apparel Retail
+PFE,Pfizer,NYSE/Nasdaq,US,USD,146999232992,Healthcare,Drug Manufacturers - General
+601318.SS,Ping An Insurance,Shanghai/Shenzhen,China,CNY,145318076087,Financial Services,Insurance - Life
+601628.SS,China Life Insurance Company,Shanghai/Shenzhen,China,CNY,145178504831,Financial Services,Insurance - Life
+ISRG,Intuitive Surgical,NYSE/Nasdaq,US,USD,144720282443,Healthcare,Medical Instruments & Supplies
+300750.SZ,CATL,Shanghai/Shenzhen,China,CNY,144094754736,Industrials,Electrical Equipment & Parts
+DTE.DE,Deutsche Telekom,XETRA,Germany,EUR,143560151862,Communication Services,Telecom Services
+6098.T,"Recruit Holdings Co., Ltd.",TSE,Japan,JPY,142411872487,Communication Services,Internet Content & Information
+STX,Seagate Technology,NYSE/Nasdaq,US,USD,140851811330,Technology,Computer Hardware
+FTNT,Fortinet,NYSE/Nasdaq,US,USD,139462608418,Technology,Software - Infrastructure
+LMT,Lockheed Martin,NYSE/Nasdaq,US,USD,138870743179,Industrials,Aerospace & Defense
+8316.T,"Sumitomo Mitsui Financial Group, Inc.",TSE,Japan,JPY,137704051256,Financial Services,Banks - Diversified
+WDC,Western Digital,NYSE/Nasdaq,US,USD,136665427797,Technology,Computer Hardware
+CB,Chubb Limited,NYSE/Nasdaq,US,USD,135470008020,Financial Services,Insurance - Property & Casualty
+SPGI,S&P Global,NYSE/Nasdaq,US,USD,133739563107,Financial Services,Financial Data & Stock Exchanges
+VRTX,Vertex Pharmaceuticals,NYSE/Nasdaq,US,USD,133097142914,Healthcare,Biotechnology
+6857.T,Advantest Corp.,TSE,Japan,JPY,133086699510,Technology,Semiconductor Equipment & Materials
+ACN,Accenture,NYSE/Nasdaq,US,USD,131021692505,Technology,Information Technology Services
+PGR,Progressive Corporation,NYSE/Nasdaq,US,USD,130515985057,Financial Services,Insurance - Property & Casualty
+ETN,Eaton Corporation,NYSE/Nasdaq,US,USD,130279588577,Industrials,Specialty Industrial Machinery
+MO,Altria,NYSE/Nasdaq,US,USD,127069944922,Consumer Defensive,Tobacco
+CRM,Salesforce,NYSE/Nasdaq,US,USD,125497362915,Technology,Software - Application
+BA,Boeing,NYSE/Nasdaq,US,USD,123891620718,Industrials,Aerospace & Defense
+ADP,Automatic Data Processing,NYSE/Nasdaq,US,USD,122778074204,Technology,Software - Application
+PLD,Prologis,NYSE/Nasdaq,US,USD,122483105760,Real Estate,REIT - Industrial
+LOW,Lowe's,NYSE/Nasdaq,US,USD,122420653559,Consumer Cyclical,Home Improvement Retail
+MCK,McKesson,NYSE/Nasdaq,US,USD,122265140094,Healthcare,Medical Distribution
+UBER,Uber,NYSE/Nasdaq,US,USD,122166765267,Technology,Software - Application
+ENR.DE,Siemens Energy,XETRA,Germany,EUR,119926618193,Industrials,Specialty Industrial Machinery
+SBUX,Starbucks,NYSE/Nasdaq,US,USD,119573684869,Consumer Cyclical,Restaurants
+8035.T,Tokyo Electron Ltd.,TSE,Japan,JPY,119361858553,Technology,Semiconductor Equipment & Materials
+PH,Parker Hannifin,NYSE/Nasdaq,US,USD,118491897601,Industrials,Specialty Industrial Machinery
+6861.T,Keyence Corp.,TSE,Japan,JPY,117113068476,Technology,Scientific & Technical Instruments
+601138.SS,Foxconn Industrial Internet,Shanghai/Shenzhen,China,CNY,115392937405,Technology,Communication Equipment
+8058.T,Mitsubishi Corp.,TSE,Japan,JPY,115362948059,Industrials,Conglomerates
+MDT,Medtronic,NYSE/Nasdaq,US,USD,114312309451,Healthcare,Medical Devices
+BKNG,Booking Holdings,NYSE/Nasdaq,US,USD,113949907505,Consumer Cyclical,Travel Services
+8411.T,"Mizuho Financial Group, Inc.",TSE,Japan,JPY,112999736748,Financial Services,Banks - Regional
+BMY,Bristol Myers Squibb,NYSE/Nasdaq,US,USD,112383838053,Healthcare,Drug Manufacturers - General
+601328.SS,Bank of Communications,Shanghai/Shenzhen,China,CNY,112281617776,Financial Services,Banks - Diversified
+CME,CME Group,NYSE/Nasdaq,US,USD,111775592859,Financial Services,Financial Data & Stock Exchanges
+NEM.AX,Newmont,ASX,Australia,AUD,110582712838,Basic Materials,Gold
+SYK,Stryker Corporation,NYSE/Nasdaq,US,USD,110533635335,Healthcare,Medical Devices
+NEM,Newmont,NYSE/Nasdaq,US,USD,110279183646,Basic Materials,Gold
+600900.SS,China Yangtze Power,Shanghai/Shenzhen,China,CNY,109731293004,Utilities,Utilities - Renewable
+ABNB,Airbnb,NYSE/Nasdaq,US,USD,108325151992,Consumer Cyclical,Travel Services
+SO,Southern Company,NYSE/Nasdaq,US,USD,106855875820,Utilities,Utilities - Regulated Electric
+REGN,Regeneron Pharmaceuticals,NYSE/Nasdaq,US,USD,106540952510,Healthcare,Biotechnology
+SNDK,Sandisk,NYSE/Nasdaq,US,USD,105089233067,Technology,Computer Hardware
+EQIX,Equinix,NYSE/Nasdaq,US,USD,104364379351,Real Estate,REIT - Specialty
+MAR,Marriott International,NYSE/Nasdaq,US,USD,103766547173,Consumer Cyclical,Lodging
+600028.SS,China Petroleum & Chemical Corporation,Shanghai/Shenzhen,China,CNY,103311743502,Energy,Oil & Gas Integrated
+COF,Capital One,NYSE/Nasdaq,US,USD,102832090670,Financial Services,Credit Services
+000333.SZ,Midea Group,Shanghai/Shenzhen,China,CNY,102772982486,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+HCA,HCA Healthcare,NYSE/Nasdaq,US,USD,102411639090,Healthcare,Medical Care Facilities
+002594.SZ,BYD,Shanghai/Shenzhen,China,CNY,102225307547,Consumer Cyclical,Auto Manufacturers
+CVS,CVS Health,NYSE/Nasdaq,US,USD,101091258327,Healthcare,Healthcare Plans
+VLO,Valero Energy,NYSE/Nasdaq,US,USD,99662125099,Energy,Oil & Gas Refining & Marketing
+8001.T,Itochu Corp.,TSE,Japan,JPY,99527669729,Industrials,Conglomerates
+GD,General Dynamics,NYSE/Nasdaq,US,USD,99285598789,Industrials,Aerospace & Defense
+PWR,Quanta Services,NYSE/Nasdaq,US,USD,99147069653,Industrials,Engineering & Construction
+601658.SS,Postal Savings Bank of China,Shanghai/Shenzhen,China,CNY,98868724866,Financial Services,Banks - Regional
+8766.T,"Tokio Marine Holdings, Inc.",TSE,Japan,JPY,98750169744,Financial Services,Insurance - Property & Casualty
+MRSH,Marsh McLennan,NYSE/Nasdaq,US,USD,98664470321,Financial Services,Insurance Brokers
+ICE,Intercontinental Exchange,NYSE/Nasdaq,US,USD,98532325255,Financial Services,Financial Data & Stock Exchanges
+601899.SS,Zijin Mining Group,Shanghai/Shenzhen,China,CNY,98288464128,Basic Materials,Gold
+MPC,Marathon Petroleum,NYSE/Nasdaq,US,USD,97969886502,Energy,Oil & Gas Refining & Marketing
+DUK,Duke Energy,NYSE/Nasdaq,US,USD,97837799725,Utilities,Utilities - Regulated Electric
+MRNA,Moderna,NYSE/Nasdaq,US,USD,97416543718,Healthcare,Biotechnology
+2317.TW,Hon Hai,TWSE,Taiwan,TWD,97131464148,Technology,Electronic Components
+CEG,Constellation Energy,NYSE/Nasdaq,US,USD,96224704011,Utilities,Utilities - Independent Power Producers
+GLW,Corning Inc.,NYSE/Nasdaq,US,USD,96149593818,Technology,Electronic Components
+PSX,Phillips 66,NYSE/Nasdaq,US,USD,96141135538,Energy,Oil & Gas Refining & Marketing
+MMM,3M,NYSE/Nasdaq,US,USD,95817161122,Industrials,Conglomerates
+HWM,Howmet Aerospace,NYSE/Nasdaq,US,USD,95589630528,Industrials,Aerospace & Defense
+601728.SS,China Telecom Corporation,Shanghai/Shenzhen,China,CNY,95258662224,Communication Services,Telecom Services
+BNY,BNY Mellon,NYSE/Nasdaq,US,USD,94616257090,Financial Services,Banks - Diversified
+CMCSA,Comcast,NYSE/Nasdaq,US,USD,94527791618,Communication Services,Telecom Services
+WM,Waste Management,NYSE/Nasdaq,US,USD,93988963153,Industrials,Waste Management
+UPS,United Parcel Service,NYSE/Nasdaq,US,USD,93576485282,Industrials,Integrated Freight & Logistics
+MSI,Motorola Solutions,NYSE/Nasdaq,US,USD,92319166224,Technology,Communication Equipment
+AMT,American Tower,NYSE/Nasdaq,US,USD,91945759867,Real Estate,REIT - Specialty
+SNPS,Synopsys,NYSE/Nasdaq,US,USD,91506060800,Technology,Software - Infrastructure
+WMB,Williams Companies,NYSE/Nasdaq,US,USD,90152104192,Energy,Oil & Gas Midstream
+BX,Blackstone Inc.,NYSE/Nasdaq,US,USD,89877871689,Financial Services,Asset Management
+9432.T,Nippon Telegraph & Telephone Corp.,TSE,Japan,JPY,89272803669,Communication Services,Telecom Services
+EMR,Emerson Electric,NYSE/Nasdaq,US,USD,89229488435,Industrials,Specialty Industrial Machinery
+CTAS,Cintas,NYSE/Nasdaq,US,USD,89170573042,Industrials,Specialty Business Services
+CDNS,Cadence Design Systems,NYSE/Nasdaq,US,USD,88989337386,Technology,Software - Application
+CSX,CSX Corporation,NYSE/Nasdaq,US,USD,88722757816,Industrials,Railroads
+2308.TW,Delta Electronics,TWSE,Taiwan,TWD,87274062548,Technology,Electronic Components
+RCL,Royal Caribbean Group,NYSE/Nasdaq,US,USD,86989571876,Consumer Cyclical,Travel Services
+TT,Trane Technologies,NYSE/Nasdaq,US,USD,86748219381,Industrials,Building Products & Equipment
+MNST,Monster Beverage,NYSE/Nasdaq,US,USD,86717776651,Consumer Defensive,Beverages - Non-Alcoholic
+688256.SS,Cambricon Technologies,Shanghai/Shenzhen,China,CNY,85951478456,Technology,Semiconductors
+JCI,Johnson Controls,NYSE/Nasdaq,US,USD,85462440043,Industrials,Building Products & Equipment
+ECL,Ecolab,NYSE/Nasdaq,US,USD,84706877344,Basic Materials,Specialty Chemicals
+8031.T,"Mitsui & Co., Ltd.",TSE,Japan,JPY,82961101895,Industrials,Conglomerates
+NOW,ServiceNow,NYSE/Nasdaq,US,USD,82504020113,Technology,Software - Application
+SHW,Sherwin-Williams,NYSE/Nasdaq,US,USD,82325964641,Basic Materials,Specialty Chemicals
+KKR,KKR & Co.,NYSE/Nasdaq,US,USD,82290948710,Financial Services,Asset Management
+USB,U.S. Bancorp,NYSE/Nasdaq,US,USD,81650144808,Financial Services,Banks - Regional
+MCO,Moody's Corporation,NYSE/Nasdaq,US,USD,81258295230,Financial Services,Financial Data & Stock Exchanges
+ELV,Elevance Health,NYSE/Nasdaq,US,USD,80111365670,Healthcare,Healthcare Plans
+MDLZ,Mondelez International,NYSE/Nasdaq,US,USD,79887060871,Consumer Defensive,Confectioners
+ADBE,Adobe Inc.,NYSE/Nasdaq,US,USD,79821026575,Technology,Software - Application
+NOC,Northrop Grumman,NYSE/Nasdaq,US,USD,79651294620,Industrials,Aerospace & Defense
+PNC,PNC Financial Services,NYSE/Nasdaq,US,USD,78994532359,Financial Services,Banks - Regional
+HLT,Hilton Worldwide,NYSE/Nasdaq,US,USD,78007801005,Consumer Cyclical,Lodging
+TRV,Travelers Companies (The),NYSE/Nasdaq,US,USD,77934945122,Financial Services,Insurance - Property & Casualty
+300308.SZ,Zhongji Innolight,Shanghai/Shenzhen,China,CNY,77901010522,Technology,Communication Equipment
+ITW,Illinois Tool Works,NYSE/Nasdaq,US,USD,77777017816,Industrials,Specialty Industrial Machinery
+MUV2.DE,Munich Re,XETRA,Germany,EUR,77362160786,Financial Services,Insurance - Reinsurance
+601998.SS,China Citic Bank,Shanghai/Shenzhen,China,CNY,75852231538,Financial Services,Banks - Regional
+CL,Colgate-Palmolive,NYSE/Nasdaq,US,USD,75676430412,Consumer Defensive,Household & Personal Products
+TGT,Target Corporation,NYSE/Nasdaq,US,USD,75530971878,Consumer Defensive,Discount Stores
+MPWR,Monolithic Power Systems,NYSE/Nasdaq,US,USD,74989092703,Technology,Semiconductors
+DASH,DoorDash,NYSE/Nasdaq,US,USD,74844134913,Consumer Cyclical,Internet Retail
+WBC.AX,Westpac,ASX,Australia,AUD,74091064949,Financial Services,Banks - Diversified
+RSG,Republic Services,NYSE/Nasdaq,US,USD,73954320489,Industrials,Waste Management
+9434.T,Softbank Corp.,TSE,Japan,JPY,73902983919,Communication Services,Telecom Services
+VRT,Vertiv,NYSE/Nasdaq,US,USD,73858438412,Industrials,Electrical Equipment & Parts
+DDOG,Datadog,NYSE/Nasdaq,US,USD,73334959977,Technology,Software - Application
+EOG,EOG Resources,NYSE/Nasdaq,US,USD,73334409908,Energy,Oil & Gas E&P
+3711.TW,ASE Group,TWSE,Taiwan,TWD,73236100495,Technology,Semiconductors
+INTU,Intuit,NYSE/Nasdaq,US,USD,73181251451,Technology,Software - Application
+FCX,Freeport-McMoRan,NYSE/Nasdaq,US,USD,73023893894,Basic Materials,Copper
+4519.T,"Chugai Pharmaceutical Co., Ltd.",TSE,Japan,JPY,72734664558,Healthcare,Drug Manufacturers - General
+ANZ.AX,Australia & New Zealand Banking Group,ASX,Australia,AUD,72640321443,Financial Services,Banks - Diversified
+402340.KS,SK Square,KRX,South Korea,KRW,72523871292,Financial Services,Asset Management
+KMI,Kinder Morgan,NYSE/Nasdaq,US,USD,72467573680,Energy,Oil & Gas Midstream
+HON,Honeywell Technologies,NYSE/Nasdaq,US,USD,72199062845,Industrials,Conglomerates
+AJG,Arthur J. Gallagher & Co.,NYSE/Nasdaq,US,USD,71921840846,Financial Services,Insurance Brokers
+GM,General Motors,NYSE/Nasdaq,US,USD,71786054610,Consumer Cyclical,Auto Manufacturers
+SPG,Simon Property Group,NYSE/Nasdaq,US,USD,71475520300,Real Estate,REIT - Retail
+NSC,Norfolk Southern,NYSE/Nasdaq,US,USD,71304569713,Industrials,Railroads
+IFX.DE,Infineon Technologies,XETRA,Germany,EUR,71293943959,Technology,Semiconductors
+7011.T,"Mitsubishi Heavy Ind., Ltd.",TSE,Japan,JPY,70946446155,Industrials,Specialty Industrial Machinery
+603259.SS,WuXi AppTec,Shanghai/Shenzhen,China,CNY,70917472165,Healthcare,Diagnostics & Research
+NAB.AX,National Australia Bank,ASX,Australia,AUD,70882369862,Financial Services,Banks - Diversified
+MRK.DE,Merck,XETRA,Germany,EUR,70858372587,Healthcare,Drug Manufacturers - Specialty & Generic
+FDX,FedEx,NYSE/Nasdaq,US,USD,70531478007,Industrials,Integrated Freight & Logistics
+VIC.VN,Vingroup,HOSE,Vietnam,VND,70107245330,Real Estate,Real Estate Services
+TDG,TransDigm Group,NYSE/Nasdaq,US,USD,69247206966,Industrials,Aerospace & Defense
+ORLY,O'Reilly Automotive,NYSE/Nasdaq,US,USD,69160664939,Consumer Cyclical,Auto Parts
+NXPI,NXP Semiconductors,NYSE/Nasdaq,US,USD,68959176064,Technology,Semiconductors
+URI,United Rentals,NYSE/Nasdaq,US,USD,68337335152,Industrials,Rental & Leasing Services
+DHL.DE,Deutsche Post,XETRA,Germany,EUR,68270479819,Industrials,Integrated Freight & Logistics
+AON,Aon plc,NYSE/Nasdaq,US,USD,67892419964,Financial Services,Insurance Brokers
+4502.T,"Takeda Pharmaceutical Co., Ltd.",TSE,Japan,JPY,67831198599,Healthcare,Drug Manufacturers - Specialty & Generic
+AEP,American Electric Power,NYSE/Nasdaq,US,USD,67521264920,Utilities,Utilities - Regulated Electric
+APO,Apollo Global Management,NYSE/Nasdaq,US,USD,67380168108,Financial Services,Asset Management
+CI,Cigna,NYSE/Nasdaq,US,USD,67119372660,Healthcare,Healthcare Plans
+COR,Cencora,NYSE/Nasdaq,US,USD,67000353525,Healthcare,Medical Distribution
+GWW,W. W. Grainger,NYSE/Nasdaq,US,USD,66815024134,Industrials,Industrial Distribution
+6503.T,Mitsubishi Electric Corp.,TSE,Japan,JPY,66569155217,Industrials,Electrical Equipment & Parts
+SLB,Schlumberger,NYSE/Nasdaq,US,USD,66155646804,Energy,Oil & Gas Equipment & Services
+7974.T,"Nintendo Co., Ltd.",TSE,Japan,JPY,66073127225,Communication Services,Electronic Gaming & Multimedia
+9433.T,Kddi Corp.,TSE,Japan,JPY,66065765881,Communication Services,Telecom Services
+2914.T,Japan Tobacco Inc.,TSE,Japan,JPY,65938978889,Consumer Defensive,Tobacco
+HOOD,Robinhood Markets,NYSE/Nasdaq,US,USD,65861931450,Financial Services,Capital Markets
+688041.SS,Hygon Information Technology,Shanghai/Shenzhen,China,CNY,65578863024,Technology,Computer Hardware
+TRGP,Targa Resources,NYSE/Nasdaq,US,USD,65553193569,Energy,Oil & Gas Midstream
+DLR,Digital Realty,NYSE/Nasdaq,US,USD,65393631359,Real Estate,REIT - Specialty
+BSX,Boston Scientific,NYSE/Nasdaq,US,USD,65240787289,Healthcare,Medical Devices
+APD,Air Products,NYSE/Nasdaq,US,USD,64429885839,Basic Materials,Specialty Chemicals
+HPE,Hewlett Packard Enterprise,NYSE/Nasdaq,US,USD,63472032556,Technology,Communication Equipment
+4063.T,"Shin-Etsu Chemical Co., Ltd.",TSE,Japan,JPY,63430707882,Basic Materials,Chemicals
+ALL,Allstate,NYSE/Nasdaq,US,USD,63406456439,Financial Services,Insurance - Property & Casualty
+ROST,Ross Stores,NYSE/Nasdaq,US,USD,63382554763,Consumer Cyclical,Apparel Retail
+KMB,Kimberly-Clark,NYSE/Nasdaq,US,USD,63104233662,Consumer Defensive,Household & Personal Products
+BE,Bloom Energy,NYSE/Nasdaq,US,USD,62936437944,Industrials,Electrical Equipment & Parts
+LITE,Lumentum,NYSE/Nasdaq,US,USD,62680505929,Technology,Communication Equipment
+6981.T,"Murata Manufacturing Co., Ltd.",TSE,Japan,JPY,62503849118,Technology,Electronic Components
+NDAQ,"Nasdaq, Inc.",NYSE/Nasdaq,US,USD,62300119613,Financial Services,Financial Data & Stock Exchanges
+CAH,Cardinal Health,NYSE/Nasdaq,US,USD,61990853692,Healthcare,Medical Distribution
+005380.KS,Hyundai Motor,KRX,South Korea,KRW,61863085852,Consumer Cyclical,Auto Manufacturers
+373220.KS,LG Energy Solution,KRX,South Korea,KRW,61760867004,Industrials,Electrical Equipment & Parts
+TEL,TE Connectivity,NYSE/Nasdaq,US,USD,61467427047,Technology,Electronic Components
+CPG.L,Compass Group,LSE,UK,USD,61209071150,Consumer Cyclical,Restaurants
+601166.SS,Industrial Bank,Shanghai/Shenzhen,China,CNY,61010002644,Financial Services,Banks - Regional
+EW,Edwards Lifesciences,NYSE/Nasdaq,US,USD,60892500877,Healthcare,Medical Devices
+CSL.AX,CSL,ASX,Australia,AUD,60562907356,Healthcare,Biotechnology
+PSA,Public Storage,NYSE/Nasdaq,US,USD,60546617368,Real Estate,REIT - Industrial
+002371.SZ,NAURA Technology Group,Shanghai/Shenzhen,China,CNY,60052272261,Technology,Semiconductor Equipment & Materials
+NUE,Nucor,NYSE/Nasdaq,US,USD,59983615063,Basic Materials,Steel
+FAST,Fastenal,NYSE/Nasdaq,US,USD,59843245439,Industrials,Industrial Distribution
+CMI,Cummins,NYSE/Nasdaq,US,USD,59353878662,Industrials,Specialty Industrial Machinery
+DB1.DE,Deutsche Börse,XETRA,Germany,EUR,59090896309,Financial Services,Financial Data & Stock Exchanges
+600030.SS,CITIC Securities,Shanghai/Shenzhen,China,CNY,58674617168,Financial Services,Capital Markets
+COHR,Coherent Corp.,NYSE/Nasdaq,US,USD,57775855243,Technology,Scientific & Technical Instruments
+CVNA,Carvana,NYSE/Nasdaq,US,USD,57571379573,Consumer Cyclical,Auto & Truck Dealerships
+DBK.DE,Deutsche Bank,XETRA,Germany,EUR,57558083142,Financial Services,Banks - Regional
+002475.SZ,Luxshare Precision Industry,Shanghai/Shenzhen,China,CNY,57528436560,Technology,Electronic Components
+D,Dominion Energy,NYSE/Nasdaq,US,USD,57506027764,Utilities,Utilities - Regulated Electric
+CRH,CRH plc,NYSE/Nasdaq,US,USD,57096756576,Basic Materials,Building Materials
+MQG.AX,Macquarie Group,ASX,Australia,AUD,56755617972,Financial Services,Capital Markets
+KEYS,Keysight Technologies,NYSE/Nasdaq,US,USD,56692537032,Technology,Scientific & Technical Instruments
+009150.KS,Samsung Electro-Mechanics,KRX,South Korea,KRW,56646557641,Technology,Electronic Components
+OKE,Oneok,NYSE/Nasdaq,US,USD,56576620870,Energy,Oil & Gas Midstream
+BDX,Becton Dickinson,NYSE/Nasdaq,US,USD,56475108445,Healthcare,Medical Instruments & Supplies
+BAYN.DE,Bayer,XETRA,Germany,EUR,56456801845,Healthcare,Drug Manufacturers - General
+AFL,Aflac,NYSE/Nasdaq,US,USD,56202198869,Financial Services,Insurance - Life
+MET,MetLife,NYSE/Nasdaq,US,USD,56132452021,Financial Services,Insurance - Life
+IDXX,Idexx Laboratories,NYSE/Nasdaq,US,USD,55995760585,Healthcare,Diagnostics & Research
+O,Realty Income,NYSE/Nasdaq,US,USD,55290967790,Real Estate,REIT - Retail
+AME,Ametek,NYSE/Nasdaq,US,USD,55036319520,Industrials,Specialty Industrial Machinery
+PCAR,Paccar,NYSE/Nasdaq,US,USD,54551217459,Industrials,Farm & Heavy Construction Machinery
+WES.AX,Wesfarmers,ASX,Australia,AUD,54348226787,Consumer Cyclical,Home Improvement Retail
+HONA,Honeywell Aerospace,NYSE/Nasdaq,US,USD,54329744187,Industrials,Aerospace & Defense
+DAL,Delta Air Lines,NYSE/Nasdaq,US,USD,53718546831,Industrials,Airlines
+2881.TW,Fubon Financial,TWSE,Taiwan,TWD,53567547105,Financial Services,Insurance - Life
+SHL.DE,Siemens Healthineers,XETRA,Germany,EUR,53172917747,Healthcare,Medical Devices
+GRMN,Garmin,NYSE/Nasdaq,US,USD,52902568759,Technology,Scientific & Technical Instruments
+EOAN.DE,E.ON,XETRA,Germany,EUR,52366787608,Utilities,Utilities - Diversified
+600000.SS,Shanghai Pudong Development Bank,Shanghai/Shenzhen,China,CNY,52156015428,Financial Services,Banks - Regional
+A,Agilent Technologies,NYSE/Nasdaq,US,USD,52023765537,Healthcare,Diagnostics & Research
+HUM,Humana,NYSE/Nasdaq,US,USD,51854578188,Healthcare,Healthcare Plans
+7741.T,Hoya Corp.,TSE,Japan,JPY,51503397985,Healthcare,Medical Instruments & Supplies
+SRE,Sempra,NYSE/Nasdaq,US,USD,51021328098,Utilities,Utilities - Diversified
+VMRK,Vivmark Residential,NYSE/Nasdaq,US,USD,50919761323,Real Estate,REIT - Residential
+TFC,Truist Financial,NYSE/Nasdaq,US,USD,50456360316,Financial Services,Banks - Regional
+OXY,Occidental Petroleum,NYSE/Nasdaq,US,USD,50134721904,Energy,Oil & Gas E&P
+XEL,Xcel Energy,NYSE/Nasdaq,US,USD,50040531378,Utilities,Utilities - Regulated Electric
+207940.KS,Samsung Biologics,KRX,South Korea,KRW,49649453664,Healthcare,Biotechnology
+RWE.DE,RWE,XETRA,Germany,EUR,49312278937,Utilities,Utilities - Diversified
+ETR,Entergy,NYSE/Nasdaq,US,USD,49292647552,Utilities,Utilities - Regulated Electric
+LHX,L3Harris,NYSE/Nasdaq,US,USD,49158857338,Industrials,Aerospace & Defense
+002415.SZ,Hangzhou Hikvision Digital Technology,Shanghai/Shenzhen,China,CNY,49083612928,Technology,Computer Hardware
+8053.T,Sumitomo Corp.,TSE,Japan,JPY,48285245517,Industrials,Conglomerates
+1303.TW,Nan Ya Plastics,TWSE,Taiwan,TWD,48251817125,Technology,Electronic Components
+KDP,Keurig Dr Pepper,NYSE/Nasdaq,US,USD,47568131931,Consumer Defensive,Beverages - Non-Alcoholic
+WAT,Waters Corporation,NYSE/Nasdaq,US,USD,47500464896,Healthcare,Diagnostics & Research
+VST,Vistra Corp.,NYSE/Nasdaq,US,USD,47467740572,Utilities,Utilities - Independent Power Producers
+VTR,Ventas,NYSE/Nasdaq,US,USD,47440441716,Real Estate,REIT - Healthcare Facilities
+WAB,Wabtec,NYSE/Nasdaq,US,USD,47424308947,Industrials,Railroads
+FANG,Diamondback Energy,NYSE/Nasdaq,US,USD,47416659498,Energy,Oil & Gas E&P
+F,Ford Motor Company,NYSE/Nasdaq,US,USD,47359557776,Consumer Cyclical,Auto Manufacturers
+NKE,"Nike, Inc.",NYSE/Nasdaq,US,USD,47158555321,Consumer Cyclical,Footwear & Accessories
+6701.T,Nec Corp.,TSE,Japan,JPY,46918544964,Technology,Information Technology Services
+BKR,Baker Hughes,NYSE/Nasdaq,US,USD,46873304683,Energy,Oil & Gas Equipment & Services
+BAS.DE,BASF,XETRA,Germany,EUR,46746820352,Basic Materials,Chemicals
+8002.T,Marubeni Corp.,TSE,Japan,JPY,46683792609,Industrials,Conglomerates
+AZO,AutoZone,NYSE/Nasdaq,US,USD,46673872022,Consumer Cyclical,Auto Parts
+DVN,Devon Energy,NYSE/Nasdaq,US,USD,46648507056,Energy,Oil & Gas E&P
+FERG,Ferguson Enterprises,NYSE/Nasdaq,US,USD,46345920271,Industrials,Industrial Distribution
+ADSK,Autodesk,NYSE/Nasdaq,US,USD,46334078857,Technology,Software - Application
+601319.SS,People's Insurance Company of China,Shanghai/Shenzhen,China,CNY,46103068009,Financial Services,Insurance - Property & Casualty
+PYPL,PayPal,NYSE/Nasdaq,US,USD,45993549073,Financial Services,Credit Services
+MSCI,MSCI,NYSE/Nasdaq,US,USD,45458983429,Financial Services,Financial Data & Stock Exchanges
+CMG,Chipotle Mexican Grill,NYSE/Nasdaq,US,USD,45197556171,Consumer Cyclical,Restaurants
+ROP,Roper Technologies,NYSE/Nasdaq,US,USD,45100200853,Technology,Software - Application
+EXC,Exelon,NYSE/Nasdaq,US,USD,44945563389,Utilities,Utilities - Regulated Electric
+LYV,Live Nation Entertainment,NYSE/Nasdaq,US,USD,44916691926,Communication Services,Entertainment
+8725.T,"Ms&Ad Insurance Group Holdings, Inc.",TSE,Japan,JPY,44880630505,Financial Services,Insurance - Property & Casualty
+P,Everpure,NYSE/Nasdaq,US,USD,44724665382,Technology,Computer Hardware
+600276.SS,Jiangsu Hengrui Medicine,Shanghai/Shenzhen,China,CNY,44712577515,Healthcare,Drug Manufacturers - Specialty & Generic
+XYZ,"Block, Inc.",NYSE/Nasdaq,US,USD,44643948778,Technology,Software - Infrastructure
+VYLR,Vylor,NYSE/Nasdaq,US,USD,44629224814,Financial Services,Shell Companies
+7267.T,"Honda Motor Co., Ltd.",TSE,Japan,JPY,44524942344,Consumer Cyclical,Auto Manufacturers
+YUM,Yum! Brands,NYSE/Nasdaq,US,USD,44437044895,Consumer Cyclical,Restaurants
+601601.SS,China Pacific Insurance,Shanghai/Shenzhen,China,CNY,44420778213,Financial Services,Insurance - Life
+EBAY,eBay Inc.,NYSE/Nasdaq,US,USD,44374120804,Consumer Cyclical,Internet Retail
+IQV,IQVIA,NYSE/Nasdaq,US,USD,44316368604,Healthcare,Diagnostics & Research
+VEEV,Veeva Systems,NYSE/Nasdaq,US,USD,44304429264,Healthcare,Health Information Services
+RKT,Rocket Companies,NYSE/Nasdaq,US,USD,44242807881,Financial Services,Mortgage Finance
+BIIB,Biogen,NYSE/Nasdaq,US,USD,44159811975,Healthcare,Drug Manufacturers - General
+6702.T,Fujitsu Ltd.,TSE,Japan,JPY,43723837904,Technology,Information Technology Services
+ROK,Rockwell Automation,NYSE/Nasdaq,US,USD,43700414985,Industrials,Specialty Industrial Machinery
+000858.SZ,Wuliangye Yibin,Shanghai/Shenzhen,China,CNY,43487256179,Consumer Defensive,Beverages - Wineries & Distilleries
+6752.T,Panasonic Holdings Corp.,TSE,Japan,JPY,43355284843,Technology,Consumer Electronics
+2882.TW,Cathay Financial,TWSE,Taiwan,TWD,42848285819,Financial Services,Insurance - Life
+ED,Consolidated Edison,NYSE/Nasdaq,US,USD,42671314025,Utilities,Utilities - Regulated Electric
+FIX,Comfort Systems USA,NYSE/Nasdaq,US,USD,42591139982,Industrials,Engineering & Construction
+300059.SZ,East Money,Shanghai/Shenzhen,China,CNY,42522266105,Financial Services,Capital Markets
+SKYD,Skydance,NYSE/Nasdaq,US,USD,42119258697,Communication Services,Entertainment
+STT,State Street Corporation,NYSE/Nasdaq,US,USD,42085029698,Financial Services,Asset Management
+FITB,Fifth Third Bancorp,NYSE/Nasdaq,US,USD,42046636342,Financial Services,Banks - Regional
+CCL,Carnival Corporation,NYSE/Nasdaq,US,USD,41718750000,Consumer Cyclical,Travel Services
+601225.SS,Shaanxi Coal Industry Company,Shanghai/Shenzhen,China,CNY,41627873768,Energy,Thermal Coal
+CIEN,Ciena,NYSE/Nasdaq,US,USD,41577020661,Technology,Communication Equipment
+AMP,Ameriprise Financial,NYSE/Nasdaq,US,USD,40806199994,Financial Services,Asset Management
+600150.SS,China CSSC Holdings,Shanghai/Shenzhen,China,CNY,40663562572,Industrials,Aerospace & Defense
+2412.TW,Chunghwa Telecom,TWSE,Taiwan,TWD,40504875736,Communication Services,Telecom Services
+4578.T,"Otsuka Holdings Co., Ltd.",TSE,Japan,JPY,40455739835,Healthcare,Drug Manufacturers - General
+6367.T,"Daikin Industries, Ltd.",TSE,Japan,JPY,40298725210,Industrials,Building Products & Equipment
+CARR,Carrier Global,NYSE/Nasdaq,US,USD,40245299410,Industrials,Building Products & Equipment
+KR,Kroger,NYSE/Nasdaq,US,USD,40079903251,Consumer Defensive,Grocery Stores
+603993.SS,China Molybdenum,Shanghai/Shenzhen,China,CNY,40023508943,Basic Materials,Other Industrial Metals & Mining
+RHM.DE,Rheinmetall,XETRA,Germany,EUR,39703794133,Industrials,Aerospace & Defense
+WDS.AX,Woodside Energy Group,ASX,Australia,AUD,39602144334,Energy,Oil & Gas E&P
+601211.SS,Guotai Junan Securities,Shanghai/Shenzhen,China,CNY,39542708162,Financial Services,Capital Markets
+TTWO,Take-Two Interactive,NYSE/Nasdaq,US,USD,39316703586,Communication Services,Electronic Gaming & Multimedia
+OKTA,"Okta, Inc.",NYSE/Nasdaq,US,USD,39171105502,Technology,Software - Infrastructure
+PAYX,Paychex,NYSE/Nasdaq,US,USD,39090214871,Technology,Software - Application
+WDAY,"Workday, Inc.",NYSE/Nasdaq,US,USD,39034378693,Technology,Software - Application
+EL,Estée Lauder Companies (The),NYSE/Nasdaq,US,USD,38997626415,Consumer Defensive,Household & Personal Products
+FOXA,Fox Corporation (Class A),NYSE/Nasdaq,US,USD,38856113728,Communication Services,Entertainment
+8750.T,"Dai-Ichi Life Holdings, Inc.",TSE,Japan,JPY,38828395514,Financial Services,Insurance - Life
+CBRE,CBRE Group,NYSE/Nasdaq,US,USD,38811388998,Real Estate,Real Estate Services
+MLM,Martin Marietta Materials,NYSE/Nasdaq,US,USD,38776642067,Basic Materials,Building Materials
+028260.KS,Samsung C&T,KRX,South Korea,KRW,38772035384,Industrials,Engineering & Construction
+SYY,Sysco,NYSE/Nasdaq,US,USD,38722019470,Consumer Defensive,Food Distribution
+NTAP,NetApp,NYSE/Nasdaq,US,USD,38712258838,Technology,Software - Infrastructure
+CBOE,Cboe Global Markets,NYSE/Nasdaq,US,USD,38674175067,Financial Services,Financial Data & Stock Exchanges
+601816.SS,Beijing-Shanghai High Speed Railway,Shanghai/Shenzhen,China,CNY,38672966502,Industrials,Railroads
+GMG.AX,Goodman Group,ASX,Australia,AUD,38646467538,Real Estate,REIT - Diversified
+AIG,American International Group,NYSE/Nasdaq,US,USD,38613329374,Financial Services,Insurance - Diversified
+8630.T,"Sompo Holdings, Inc.",TSE,Japan,JPY,38385121628,Financial Services,Insurance - Property & Casualty
+TER,Teradyne,NYSE/Nasdaq,US,USD,38325503208,Technology,Semiconductor Equipment & Materials
+CCI,Crown Castle,NYSE/Nasdaq,US,USD,38306070926,Real Estate,REIT - Specialty
+688012.SS,Advanced Micro-Fabrication Equipment,Shanghai/Shenzhen,China,CNY,38290266941,Technology,Semiconductor Equipment & Materials
+032830.KS,Samsung Life,KRX,South Korea,KRW,38240058132,Financial Services,Insurance - Life
+MBG.DE,Mercedes-Benz Group,XETRA,Germany,EUR,38068804421,Consumer Cyclical,Auto Manufacturers
+6178.T,"Japan Post Holdings Co., Ltd.",TSE,Japan,JPY,37917130624,Financial Services,Banks - Regional
+WEC,WEC Energy Group,NYSE/Nasdaq,US,USD,37712389770,Utilities,Utilities - Regulated Electric
+HNR1.DE,Hannover Re,XETRA,Germany,EUR,37360855532,Financial Services,Insurance - Reinsurance
+DTG.DE,Daimler Truck,XETRA,Germany,EUR,37356316263,Industrials,Farm & Heavy Construction Machinery
+BMW.DE,BMW,XETRA,Germany,EUR,37284167816,Consumer Cyclical,Auto Manufacturers
+HEN3.DE,Henkel,XETRA,Germany,EUR,37089676662,Consumer Defensive,Household & Personal Products
+TLS.AX,Telstra,ASX,Australia,AUD,36955332128,Communication Services,Telecom Services
+PRU,Prudential Financial,NYSE/Nasdaq,US,USD,36923950523,Financial Services,Insurance - Life
+IBKR,Interactive Brokers,NYSE/Nasdaq,US,USD,36869057369,Financial Services,Capital Markets
+CBK.DE,Commerzbank,XETRA,Germany,EUR,36733536331,Financial Services,Banks - Regional
+PEG,Public Service Enterprise Group,NYSE/Nasdaq,US,USD,36625928296,Utilities,Utilities - Regulated Electric
+002714.SZ,Muyuan Foodstuff,Shanghai/Shenzhen,China,CNY,36591897826,Consumer Defensive,Farm Products
+105560.KS,KB Financial,KRX,South Korea,KRW,36493471736,Financial Services,Banks - Regional
+600919.SS,Bank of Jiangsu,Shanghai/Shenzhen,China,CNY,36099977602,Financial Services,Banks - Regional
+8015.T,Toyota Tsusho Corp.,TSE,Japan,JPY,36006513925,Industrials,Conglomerates
+AXON,Axon Enterprise,NYSE/Nasdaq,US,USD,35896353578,Industrials,Aerospace & Defense
+SN,SharkNinja,NYSE/Nasdaq,US,USD,35653428585,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+VOW3.DE,Volkswagen Group,XETRA,Germany,EUR,35564718487,Consumer Cyclical,Auto Manufacturers
+VMC,Vulcan Materials Company,NYSE/Nasdaq,US,USD,35479532331,Basic Materials,Building Materials
+2382.TW,Quanta,TWSE,Taiwan,TWD,35427325348,Technology,Computer Hardware
+068270.KS,Celltrion,KRX,South Korea,KRW,35399187452,Healthcare,Biotechnology
+ILMN,"Illumina, Inc.",NYSE/Nasdaq,US,USD,35300664185,Healthcare,Diagnostics & Research
+GEHC,GE HealthCare,NYSE/Nasdaq,US,USD,35230578964,Healthcare,Medical Devices
+4661.T,"Oriental Land Co., Ltd.",TSE,Japan,JPY,35196772697,Consumer Cyclical,Leisure
+6954.T,Fanuc Corp.,TSE,Japan,JPY,35124692565,Industrials,Specialty Industrial Machinery
+8591.T,Orix Corp.,TSE,Japan,JPY,35115185325,Financial Services,Financial Conglomerates
+MCHP,Microchip Technology,NYSE/Nasdaq,US,USD,35107867340,Technology,Semiconductors
+DHI,D. R. Horton,NYSE/Nasdaq,US,USD,34910254823,Consumer Cyclical,Residential Construction
+ODFL,Old Dominion,NYSE/Nasdaq,US,USD,34808378844,Industrials,Trucking
+UAL,United Airlines Holdings,NYSE/Nasdaq,US,USD,34705217038,Industrials,Airlines
+000001.SZ,Ping An Bank,Shanghai/Shenzhen,China,CNY,34064766230,Financial Services,Banks - Regional
+003816.SZ,CGN Power,Shanghai/Shenzhen,China,CNY,33966638407,Utilities,Utilities - Independent Power Producers
+HSY,Hershey Company (The),NYSE/Nasdaq,US,USD,33917449344,Consumer Defensive,Confectioners
+RMD,ResMed,NYSE/Nasdaq,US,USD,33873036868,Healthcare,Medical Instruments & Supplies
+RMD.AX,ResMed,ASX,Australia,AUD,33769002702,Healthcare,Medical Instruments & Supplies
+2303.TW,UMC,TWSE,Taiwan,TWD,33700186764,Technology,Semiconductors
+002142.SZ,Bank of Ningbo,Shanghai/Shenzhen,China,CNY,33603452412,Financial Services,Banks - Regional
+IRM,Iron Mountain,NYSE/Nasdaq,US,USD,33375253332,Real Estate,REIT - Specialty
+6301.T,Komatsu Ltd.,TSE,Japan,JPY,33284424898,Industrials,Farm & Heavy Construction Machinery
+HIG,Hartford (The),NYSE/Nasdaq,US,USD,33242158728,Financial Services,Insurance - Diversified
+5108.T,Bridgestone Corp.,TSE,Japan,JPY,33156009101,Consumer Cyclical,Auto Parts
+MTD,Mettler Toledo,NYSE/Nasdaq,US,USD,33148355424,Healthcare,Diagnostics & Research
+4568.T,"Daiichi Sankyo Co., Ltd.",TSE,Japan,JPY,33057428697,Healthcare,Drug Manufacturers - General
+2891.TW,CTBC Financial,TWSE,Taiwan,TWD,32935166945,Financial Services,Banks - Regional
+300760.SZ,Mindray,Shanghai/Shenzhen,China,CNY,32892498916,Healthcare,Medical Devices
+FLEX,Flex Ltd.,NYSE/Nasdaq,US,USD,32811813101,Technology,Electronic Components
+000651.SZ,Gree Electric,Shanghai/Shenzhen,China,CNY,32789246004,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ZTS,Zoetis,NYSE/Nasdaq,US,USD,32639376832,Healthcare,Drug Manufacturers - Specialty & Generic
+ACGL,Arch Capital Group,NYSE/Nasdaq,US,USD,32614384209,Financial Services,Insurance - Diversified
+EXR,Extra Space Storage,NYSE/Nasdaq,US,USD,32537334327,Real Estate,REIT - Industrial
+PCG,PG&E Corporation,NYSE/Nasdaq,US,USD,32419765816,Utilities,Utilities - Regulated Electric
+3037.TW,Unimicron,TWSE,Taiwan,TWD,32352204894,Technology,Electronic Components
+JBL,Jabil,NYSE/Nasdaq,US,USD,32122762768,Technology,Electronic Components
+IR,Ingersoll Rand,NYSE/Nasdaq,US,USD,32057972357,Industrials,Specialty Industrial Machinery
+600309.SS,Wanhua Chemical Group,Shanghai/Shenzhen,China,CNY,31995229721,Basic Materials,Specialty Chemicals
+600690.SS,Qingdao Haier,Shanghai/Shenzhen,China,CNY,31868339153,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+WTW,Willis Towers Watson,NYSE/Nasdaq,US,USD,31825665538,Financial Services,Insurance Brokers
+600887.SS,Inner Mongolia Yili Industrial Group,Shanghai/Shenzhen,China,CNY,31781985398,Consumer Defensive,Packaged Foods
+600025.SS,HuanengLancang River Hydropower,Shanghai/Shenzhen,China,CNY,31426478650,Utilities,Utilities - Renewable
+2408.TW,Nanya Technology,TWSE,Taiwan,TWD,31278164064,Technology,Semiconductors
+2345.TW,Accton,TWSE,Taiwan,TWD,31248990581,Technology,Communication Equipment
+LH,Labcorp,NYSE/Nasdaq,US,USD,30886043604,Healthcare,Diagnostics & Research
+CNC,Centene Corporation,NYSE/Nasdaq,US,USD,30867489045,Healthcare,Healthcare Plans
+DG,Dollar General,NYSE/Nasdaq,US,USD,30838683773,Consumer Defensive,Discount Stores
+603288.SS,Foshan Haitian Flavouring & Food Co,Shanghai/Shenzhen,China,CNY,30775187320,Consumer Defensive,Packaged Foods
+3382.T,"Seven & I Holdings Co., Ltd.",TSE,Japan,JPY,30769560435,Consumer Defensive,Grocery Stores
+HEI.DE,Heidelberg Materials,XETRA,Germany,EUR,30729598200,Basic Materials,Building Materials
+6762.T,Tdk Corp.,TSE,Japan,JPY,30710945657,Technology,Electronic Components
+TDY,Teledyne Technologies,NYSE/Nasdaq,US,USD,30659792908,Technology,Scientific & Technical Instruments
+601995.SS,China International Capital Corporation,Shanghai/Shenzhen,China,CNY,30648611004,Financial Services,Capital Markets
+AWK,American Water Works,NYSE/Nasdaq,US,USD,30634243263,Utilities,Utilities - Regulated Water
+6902.T,Denso Corp.,TSE,Japan,JPY,30554651640,Consumer Cyclical,Auto Parts
+8802.T,"Mitsubishi Estate Co., Ltd.",TSE,Japan,JPY,30503445086,Real Estate,Real Estate - Diversified
+STLD,Steel Dynamics,NYSE/Nasdaq,US,USD,30435963612,Basic Materials,Steel
+000270.KS,Kia,KRX,South Korea,KRW,30210260659,Consumer Cyclical,Auto Manufacturers
+5802.T,"Sumitomo Electric Ind., Ltd.",TSE,Japan,JPY,30183334990,Consumer Cyclical,Auto Parts
+CPAY,Corpay,NYSE/Nasdaq,US,USD,30162076088,Technology,Software - Infrastructure
+TCL.AX,Transurban,ASX,Australia,AUD,30110344638,Industrials,Infrastructure Operations
+EME,Emcor,NYSE/Nasdaq,US,USD,30087867506,Industrials,Engineering & Construction
+012330.KS,Hyundai Mobis,KRX,South Korea,KRW,29922047378,Consumer Cyclical,Auto Parts
+DGX,Quest Diagnostics,NYSE/Nasdaq,US,USD,29904283964,Healthcare,Diagnostics & Research
+FRE.DE,Fresenius,XETRA,Germany,EUR,29824821164,Healthcare,Medical Care Facilities
+4901.T,Fujifilm Holdings Corp.,TSE,Japan,JPY,29698714078,Industrials,Conglomerates
+ECHO,EchoStar,NYSE/Nasdaq,US,USD,29691411203,Communication Services,Telecom Services
+VRSN,Verisign,NYSE/Nasdaq,US,USD,29661100204,Technology,Software - Infrastructure
+6669.TW,Wiwynn,TWSE,Taiwan,TWD,29610541152,Technology,Computer Hardware
+4503.T,Astellas Pharma Inc.,TSE,Japan,JPY,29602580107,Healthcare,Drug Manufacturers - General
+AEE,Ameren,NYSE/Nasdaq,US,USD,29554769378,Utilities,Utilities - Regulated Electric
+DXCM,Dexcom,NYSE/Nasdaq,US,USD,29519066045,Healthcare,Medical Devices
+600406.SS,NARI Technology,Shanghai/Shenzhen,China,CNY,29455322568,Industrials,Electrical Equipment & Parts
+ADS.DE,Adidas,XETRA,Germany,EUR,29434083441,Consumer Cyclical,Footwear & Accessories
+EQT,EQT Corporation,NYSE/Nasdaq,US,USD,29357034847,Energy,Oil & Gas E&P
+ADM,Archer Daniels Midland,NYSE/Nasdaq,US,USD,29273788701,Consumer Defensive,Farm Products
+ARES,Ares Management,NYSE/Nasdaq,US,USD,29202387023,Financial Services,Asset Management
+055550.KS,Shinhan Financial,KRX,South Korea,KRW,29017455012,Financial Services,Banks - Regional
+RJF,Raymond James Financial,NYSE/Nasdaq,US,USD,28975033558,Financial Services,Asset Management
+6723.T,Renesas Electronics Corp.,TSE,Japan,JPY,28937122831,Technology,Semiconductors
+601985.SS,China National Nuclear Power,Shanghai/Shenzhen,China,CNY,28896001460,Utilities,Utilities - Regulated Electric
+7832.T,Bandai Namco Holdings Inc.,TSE,Japan,JPY,28862573688,Consumer Cyclical,Leisure
+601668.SS,China State Construction Engineering,Shanghai/Shenzhen,China,CNY,28779022656,Industrials,Engineering & Construction
+601766.SS,CRRC Corporation,Shanghai/Shenzhen,China,CNY,28762637237,Industrials,Railroads
+CASY,Casey's,NYSE/Nasdaq,US,USD,28614836535,Consumer Cyclical,Specialty Retail
+WOW.AX,Woolworths Group,ASX,Australia,AUD,28591628234,Consumer Defensive,Grocery Stores
+CPRT,Copart,NYSE/Nasdaq,US,USD,28182800634,Industrials,Specialty Business Services
+NTRS,Northern Trust,NYSE/Nasdaq,US,USD,28120349565,Financial Services,Asset Management
+DLTR,Dollar Tree,NYSE/Nasdaq,US,USD,28099875535,Consumer Defensive,Discount Stores
+VLTO,Veralto,NYSE/Nasdaq,US,USD,28070722839,Industrials,Pollution & Treatment Controls
+DTE,DTE Energy,NYSE/Nasdaq,US,USD,28033321737,Utilities,Utilities - Regulated Electric
+ON,ON Semiconductor,NYSE/Nasdaq,US,USD,27950627498,Technology,Semiconductors
+9020.T,East Japan Railway Co.,TSE,Japan,JPY,27924879762,Industrials,Railroads
+EXPE,Expedia Group,NYSE/Nasdaq,US,USD,27859032363,Consumer Cyclical,Travel Services
+601818.SS,China Everbright Bank,Shanghai/Shenzhen,China,CNY,27846019413,Financial Services,Banks - Regional
+KHC,Kraft Heinz,NYSE/Nasdaq,US,USD,27808141671,Consumer Defensive,Packaged Foods
+DRI,Darden Restaurants,NYSE/Nasdaq,US,USD,27761952320,Consumer Cyclical,Restaurants
+ATO,Atmos Energy,NYSE/Nasdaq,US,USD,27742639831,Utilities,Utilities - Regulated Gas
+006400.KS,Samsung SDI,KRX,South Korea,KRW,27732711112,Industrials,Electrical Equipment & Parts
+601898.SS,China Coal Energy,Shanghai/Shenzhen,China,CNY,27644048056,Energy,Thermal Coal
+8309.T,"Sumitomo Mitsui Trust Holdings, Inc.",TSE,Japan,JPY,27534117514,Financial Services,Banks - Regional
+FMG.AX,Fortescue,ASX,Australia,AUD,27168510086,Basic Materials,Other Industrial Metals & Mining
+QBE.AX,QBE Insurance,ASX,Australia,AUD,27124173947,Financial Services,Insurance - Property & Casualty
+CINF,Cincinnati Financial,NYSE/Nasdaq,US,USD,27105319033,Financial Services,Insurance - Property & Casualty
+MTB,M&T Bank,NYSE/Nasdaq,US,USD,27086157802,Financial Services,Banks - Regional
+600809.SS,Shanxi Xinghuacun Fen Wine Factory,Shanghai/Shenzhen,China,CNY,26982550035,Consumer Defensive,Beverages - Wineries & Distilleries
+600188.SS,Yanzhou Coal Mining,Shanghai/Shenzhen,China,CNY,26930884116,Energy,Thermal Coal
+9766.T,Konami Group Corp.,TSE,Japan,JPY,26930222558,Communication Services,Electronic Gaming & Multimedia
+WRB,W. R. Berkley Corporation,NYSE/Nasdaq,US,USD,26905171818,Financial Services,Insurance - Property & Casualty
+012450.KS,Hanwha Aerospace,KRX,South Korea,KRW,26845192690,Industrials,Aerospace & Defense
+688008.SS,Montage Technology,Shanghai/Shenzhen,China,CNY,26831411202,Technology,Semiconductors
+8308.T,"Resona Holdings, Inc.",TSE,Japan,JPY,26723138510,Financial Services,Banks - Regional
+CTSH,Cognizant,NYSE/Nasdaq,US,USD,26692186267,Technology,Information Technology Services
+ULTA,Ulta Beauty,NYSE/Nasdaq,US,USD,26676747545,Consumer Cyclical,Specialty Retail
+HBAN,Huntington Bancshares,NYSE/Nasdaq,US,USD,26663572408,Financial Services,Banks - Regional
+VRSK,Verisk Analytics,NYSE/Nasdaq,US,USD,26543743011,Industrials,Consulting Services
+HPQ,HP Inc.,NYSE/Nasdaq,US,USD,26441536208,Technology,Computer Hardware
+CNP,CenterPoint Energy,NYSE/Nasdaq,US,USD,26362722234,Utilities,Utilities - Regulated Electric
+DOV,Dover Corporation,NYSE/Nasdaq,US,USD,26350152953,Industrials,Specialty Industrial Machinery
+ES,Eversource Energy,NYSE/Nasdaq,US,USD,26295663657,Utilities,Utilities - Regulated Electric
+ALL.AX,Aristocrat Leisure,ASX,Australia,AUD,26254335251,Consumer Cyclical,Gambling
+WST,West Pharmaceutical Services,NYSE/Nasdaq,US,USD,26250367260,Healthcare,Medical Instruments & Supplies
+OTIS,Otis Worldwide,NYSE/Nasdaq,US,USD,26151006067,Industrials,Specialty Industrial Machinery
+FE,FirstEnergy,NYSE/Nasdaq,US,USD,26147977791,Utilities,Utilities - Regulated Electric
+TWLO,Twilio,NYSE/Nasdaq,US,USD,26136125912,Technology,Software - Infrastructure
+CHD,Church & Dwight,NYSE/Nasdaq,US,USD,26060299726,Consumer Defensive,Household & Personal Products
+FISV,Fiserv,NYSE/Nasdaq,US,USD,26054377498,,
+8801.T,"Mitsui Fudosan Co., Ltd.",TSE,Japan,JPY,26051918397,Real Estate,Real Estate - Diversified
+VICI,Vici Properties,NYSE/Nasdaq,US,USD,25853489008,Real Estate,REIT - Diversified
+9022.T,"Central Japan Railway Co., Ltd.",TSE,Japan,JPY,25815491367,Industrials,Railroads
+FOX,Fox Corporation (Class B),NYSE/Nasdaq,US,USD,25793157110,Communication Services,Entertainment
+FFIV,"F5, Inc.",NYSE/Nasdaq,US,USD,25786512553,Technology,Software - Infrastructure
+EXPD,Expeditors International,NYSE/Nasdaq,US,USD,25751122538,Industrials,Integrated Freight & Logistics
+6273.T,Smc Corp.,TSE,Japan,JPY,25690506195,Industrials,Specialty Industrial Machinery
+7269.T,Suzuki Motor Corp.,TSE,Japan,JPY,25672730438,Consumer Cyclical,Auto Manufacturers
+PPG,PPG Industries,NYSE/Nasdaq,US,USD,25606727596,Basic Materials,Specialty Chemicals
+7751.T,Canon Inc.,TSE,Japan,JPY,25580570114,Technology,Computer Hardware
+8604.T,"Nomura Holdings, Inc.",TSE,Japan,JPY,25557908711,Financial Services,Capital Markets
+2802.T,"Ajinomoto Co., Inc.",TSE,Japan,JPY,25470500248,Consumer Defensive,Packaged Foods
+5803.T,Fujikura Ltd.,TSE,Japan,JPY,25317710387,Industrials,Conglomerates
+002352.SZ,S.F. Holding,Shanghai/Shenzhen,China,CNY,25255067172,Industrials,Integrated Freight & Logistics
+2885.TW,Yuanta Financial,TWSE,Taiwan,TWD,25221727353,Financial Services,Financial Conglomerates
+IHG.L,IHG Hotels & Resorts,LSE,UK,USD,25004437485,Consumer Cyclical,Lodging
+034020.KS,Doosan Enerbility,KRX,South Korea,KRW,24872150626,Industrials,Specialty Industrial Machinery
+COIN,Coinbase,NYSE/Nasdaq,US,USD,24800388879,Financial Services,Financial Data & Stock Exchanges
+000338.SZ,Weichai Power,Shanghai/Shenzhen,China,CNY,24754087000,Consumer Cyclical,Auto Manufacturers
+PPL,PPL Corporation,NYSE/Nasdaq,US,USD,24712712473,Utilities,Utilities - Regulated Electric
+EIX,Edison International,NYSE/Nasdaq,US,USD,24510946271,Utilities,Utilities - Regulated Electric
+HAL,Halliburton,NYSE/Nasdaq,US,USD,24317514139,Energy,Oil & Gas Equipment & Services
+Q,Qnity Electronics,NYSE/Nasdaq,US,USD,24184226250,Technology,Semiconductor Equipment & Materials
+601336.SS,New China Life Insurance,Shanghai/Shenzhen,China,CNY,24160423327,Financial Services,Insurance - Life
+STE,Steris,NYSE/Nasdaq,US,USD,24154400688,Healthcare,Medical Devices
+600031.SS,Sany Heavy Industry,Shanghai/Shenzhen,China,CNY,24121956125,Industrials,Farm & Heavy Construction Machinery
+BRO,Brown & Brown,NYSE/Nasdaq,US,USD,24107362233,Financial Services,Insurance Brokers
+2887.TW,Taishin Financial,TWSE,Taiwan,TWD,24098544989,Financial Services,Banks - Regional
+000725.SZ,BOE Technology Group,Shanghai/Shenzhen,China,CNY,23934976586,Technology,Electronic Components
+INCY,Incyte,NYSE/Nasdaq,US,USD,23919742625,Healthcare,Biotechnology
+4543.T,Terumo Corp.,TSE,Japan,JPY,23815879621,Healthcare,Medical Devices
+TPR,"Tapestry, Inc.",NYSE/Nasdaq,US,USD,23804042621,Consumer Cyclical,Luxury Goods
+603986.SS,GigaDevice,Shanghai/Shenzhen,China,CNY,23699492297,Technology,Semiconductors
+600183.SS,Shengyi Technology,Shanghai/Shenzhen,China,CNY,23637602431,Technology,Electronic Components
+OMC,Omnicom Group,NYSE/Nasdaq,US,USD,23544008264,Communication Services,Advertising Agencies
+601009.SS,Bank of Nanjing,Shanghai/Shenzhen,China,CNY,23454471561,Financial Services,Banks - Regional
+6971.T,Kyocera Corp.,TSE,Japan,JPY,23436160731,Industrials,Conglomerates
+600989.SS,Ningxia Baofeng Energy Group,Shanghai/Shenzhen,China,CNY,23416091496,Basic Materials,Chemicals
+GPN,Global Payments,NYSE/Nasdaq,US,USD,23242963677,Industrials,Specialty Business Services
+CDW,CDW Corporation,NYSE/Nasdaq,US,USD,23227015772,Technology,Information Technology Services
+300124.SZ,Shenzhen Inovance Technology,Shanghai/Shenzhen,China,CNY,23197637097,Industrials,Electrical Equipment & Parts
+1605.T,Inpex Corp.,TSE,Japan,JPY,23133899747,Energy,Oil & Gas E&P
+RL,Ralph Lauren Corporation,NYSE/Nasdaq,US,USD,23129454178,Consumer Cyclical,Apparel Manufacturing
+STZ,Constellation Brands,NYSE/Nasdaq,US,USD,23107567757,Consumer Defensive,Beverages - Brewers
+HUBB,Hubbell Incorporated,NYSE/Nasdaq,US,USD,23004373917,Industrials,Electrical Equipment & Parts
+CFG,Citizens Financial Group,NYSE/Nasdaq,US,USD,22934159653,Financial Services,Banks - Regional
+4452.T,Kao Corp.,TSE,Japan,JPY,22913063156,Consumer Defensive,Household & Personal Products
+4689.T,Ly Corp.,TSE,Japan,JPY,22807829085,Consumer Cyclical,Internet Retail
+601688.SS,Huatai Securities,Shanghai/Shenzhen,China,CNY,22738471087,Financial Services,Capital Markets
+066570.KS,LG Electronics,KRX,South Korea,KRW,22671419908,Technology,Consumer Electronics
+VTRS,Viatris,NYSE/Nasdaq,US,USD,22631016088,Healthcare,Drug Manufacturers - Specialty & Generic
+034730.KS,SK,KRX,South Korea,KRW,22605259916,Industrials,Conglomerates
+2395.TW,Advantech,TWSE,Taiwan,TWD,22516741542,Technology,Computer Hardware
+601100.SS,Jiangsu Hengli Hydraulic,Shanghai/Shenzhen,China,CNY,22516657516,Industrials,Specialty Industrial Machinery
+NRG,NRG Energy,NYSE/Nasdaq,US,USD,22503780472,Utilities,Utilities - Independent Power Producers
+600016.SS,China Minsheng Bank,Shanghai/Shenzhen,China,CNY,22396936220,Financial Services,Banks - Regional
+6920.T,Lasertec Corp.,TSE,Japan,JPY,22374050476,Technology,Semiconductor Equipment & Materials
+000776.SZ,GF Securities,Shanghai/Shenzhen,China,CNY,22266342102,Financial Services,Capital Markets
+002050.SZ,ZHEJIANG SANHUA INTELLIGENT CONTROLS,Shanghai/Shenzhen,China,CNY,22231876829,Industrials,Specialty Industrial Machinery
+300033.SZ,Hithink RoyalFlush Information Network,Shanghai/Shenzhen,China,CNY,22197216847,Financial Services,Financial Data & Stock Exchanges
+086790.KS,Hana Financial,KRX,South Korea,KRW,22191175151,Financial Services,Banks - Regional
+5401.T,Nippon Steel Corp.,TSE,Japan,JPY,22130444935,Basic Materials,Steel
+2327.TW,Yageo,TWSE,Taiwan,TWD,22128212389,Technology,Electronic Components
+600660.SS,Fuyao Glass Industry Group,Shanghai/Shenzhen,China,CNY,22099779757,Consumer Cyclical,Auto Parts
+SGH.AX,SGH,ASX,Australia,AUD,21791764660,,
+329180.KS,HD Hyundai Heavy Industries,KRX,South Korea,KRW,21715763299,Industrials,Aerospace & Defense
+XYL,Xylem Inc.,NYSE/Nasdaq,US,USD,21690466131,Industrials,Specialty Industrial Machinery
+BR,Broadridge Financial Solutions,NYSE/Nasdaq,US,USD,21660974635,Technology,Information Technology Services
+002916.SZ,Shennan Circuits,Shanghai/Shenzhen,China,CNY,21623269050,Technology,Electronic Components
+CMS,CMS Energy,NYSE/Nasdaq,US,USD,21615077018,Utilities,Utilities - Regulated Electric
+TSN,Tyson Foods,NYSE/Nasdaq,US,USD,21572440826,Consumer Defensive,Farm Products
+PTC,PTC Inc.,NYSE/Nasdaq,US,USD,21358131222,Technology,Software - Application
+WSM,"Williams-Sonoma, Inc.",NYSE/Nasdaq,US,USD,21324962492,Consumer Cyclical,Specialty Retail
+LVS,Las Vegas Sands,NYSE/Nasdaq,US,USD,21189820758,Consumer Cyclical,Resorts & Casinos
+CHTR,Charter Communications,NYSE/Nasdaq,US,USD,21049276203,Communication Services,Telecom Services
+6505.TW,Formosa Petrochemical,TWSE,Taiwan,TWD,21048978610,Energy,Oil & Gas Refining & Marketing
+PHM,PulteGroup,NYSE/Nasdaq,US,USD,20978526317,Consumer Cyclical,Residential Construction
+300274.SZ,Sungrow Power Supply,Shanghai/Shenzhen,China,CNY,20886405389,Industrials,Electrical Equipment & Parts
+L,Loews Corporation,NYSE/Nasdaq,US,USD,20855487414,Financial Services,Insurance - Property & Casualty
+RDDT,Reddit,NYSE/Nasdaq,US,USD,20823227244,Communication Services,Internet Content & Information
+601600.SS,Aluminum Corporation of China Limited,Shanghai/Shenzhen,China,CNY,20686291870,Basic Materials,Aluminum
+NST.AX,Northern Star Resources,ASX,Australia,AUD,20664507360,Basic Materials,Gold
+601066.SS,China Securities,Shanghai/Shenzhen,China,CNY,20654084690,Financial Services,Capital Markets
+LUV,Southwest Airlines,NYSE/Nasdaq,US,USD,20651428538,Industrials,Airlines
+JBHT,J.B. Hunt,NYSE/Nasdaq,US,USD,20577101206,Industrials,Integrated Freight & Logistics
+2884.TW,E.SUN Financial,TWSE,Taiwan,TWD,20493329333,Financial Services,Banks - Regional
+600018.SS,Shanghai International Port Group,Shanghai/Shenzhen,China,CNY,20484647463,Industrials,Marine Shipping
+RF,Regions Financial Corporation,NYSE/Nasdaq,US,USD,20482685602,Financial Services,Banks - Regional
+NI,NiSource,NYSE/Nasdaq,US,USD,20467460076,Utilities,Utilities - Regulated Gas
+BXB.AX,Brambles,ASX,Australia,AUD,20451507167,Industrials,Specialty Business Services
+300433.SZ,Lens Technology,Shanghai/Shenzhen,China,CNY,20437593315,Technology,Electronic Components
+DD,DuPont,NYSE/Nasdaq,US,USD,20432510307,Basic Materials,Specialty Chemicals
+300408.SZ,Chaozhou Three-Circle,Shanghai/Shenzhen,China,CNY,20416551452,Technology,Electronic Components
+PKG,Packaging Corporation of America,NYSE/Nasdaq,US,USD,20367930506,Consumer Cyclical,Packaging & Containers
+PFG,Principal Financial Group,NYSE/Nasdaq,US,USD,20339293532,Financial Services,Asset Management
+8830.T,"Sumitomo Realty & Development Co., Ltd.",TSE,Japan,JPY,20322522980,Real Estate,Real Estate Services
+COL.AX,Coles Group,ASX,Australia,AUD,20286266115,Consumer Defensive,Grocery Stores
+SIG.AX,Sigma Healthcare,ASX,Australia,AUD,20282309375,Healthcare,Medical Distribution
+000063.SZ,ZTE,Shanghai/Shenzhen,China,CNY,20225382868,Technology,Communication Equipment
+TROW,T. Rowe Price,NYSE/Nasdaq,US,USD,20080369111,Financial Services,Asset Management
+BBY,Best Buy,NYSE/Nasdaq,US,USD,20015849895,Consumer Cyclical,Specialty Retail
+SW,Smurfit Westrock,NYSE/Nasdaq,US,USD,20010704935,Consumer Cyclical,Packaging & Containers
+300999.SZ,Yihai Kerry,Shanghai/Shenzhen,China,CNY,19923343567,Consumer Defensive,Packaged Foods
+2886.TW,Mega Financial,TWSE,Taiwan,TWD,19912834976,Financial Services,Banks - Regional
+600999.SS,China Merchants Securities,Shanghai/Shenzhen,China,CNY,19908978032,Financial Services,Capital Markets
+IFF,International Flavors & Fragrances,NYSE/Nasdaq,US,USD,19856030299,Basic Materials,Specialty Chemicals
+STO.AX,Santos,ASX,Australia,AUD,19730051322,Energy,Oil & Gas E&P
+600019.SS,Baoshan Iron and Steel,Shanghai/Shenzhen,China,CNY,19653937408,Basic Materials,Steel
+SBAC,SBA Communications,NYSE/Nasdaq,US,USD,19653347211,Real Estate,REIT - Specialty
+ZBH,Zimmer Biomet,NYSE/Nasdaq,US,USD,19625627608,Healthcare,Medical Devices
+EFX,Equifax,NYSE/Nasdaq,US,USD,19613248606,Industrials,Consulting Services
+600050.SS,China United Network Communications,Shanghai/Shenzhen,China,CNY,19583686932,Communication Services,Telecom Services
+SYF,Synchrony Financial,NYSE/Nasdaq,US,USD,19475259854,Financial Services,Credit Services
+5020.T,"Eneos Holdings, Inc.",TSE,Japan,JPY,19473515449,Energy,Oil & Gas Refining & Marketing
+601229.SS,Bank of Shanghai,Shanghai/Shenzhen,China,CNY,19452194034,Financial Services,Banks - Regional
+8267.T,"Aeon Co., Ltd.",TSE,Japan,JPY,19315865473,Consumer Cyclical,Department Stores
+601111.SS,Air China,Shanghai/Shenzhen,China,CNY,19223905229,Industrials,Airlines
+FTV,Fortive,NYSE/Nasdaq,US,USD,19186161361,Technology,Scientific & Technical Instruments
+EXE,Expand Energy,NYSE/Nasdaq,US,USD,19169459884,Energy,Oil & Gas E&P
+EVRG,Evergy,NYSE/Nasdaq,US,USD,19116166691,Utilities,Utilities - Regulated Electric
+601169.SS,Bank of Beijing,Shanghai/Shenzhen,China,CNY,19108810062,Financial Services,Banks - Regional
+PME.AX,Pro Medicus,ASX,Australia,AUD,19078095880,Healthcare,Health Information Services
+000568.SZ,Luzhou Lao Jiao,Shanghai/Shenzhen,China,CNY,19027966493,Consumer Defensive,Beverages - Wineries & Distilleries
+SWKS,Skyworks Solutions,NYSE/Nasdaq,US,USD,19027920524,Technology,Semiconductors
+GEN,Gen Digital,NYSE/Nasdaq,US,USD,18984834560,Technology,Software - Infrastructure
+CPU.AX,Computershare,ASX,Australia,AUD,18933326676,Financial Services,Capital Markets
+KEY,KeyCorp,NYSE/Nasdaq,US,USD,18912597502,Financial Services,Banks - Regional
+600926.SS,Bank of Hangzhou,Shanghai/Shenzhen,China,CNY,18854693768,Financial Services,Banks - Regional
+TPL,Texas Pacific Land Corporation,NYSE/Nasdaq,US,USD,18828709723,Energy,Oil & Gas E&P
+9503.T,"The Kansai Electric Power Co., Inc.",TSE,Japan,JPY,18821944134,Utilities,Utilities - Regulated Electric
+AMC.AX,Amcor,ASX,Australia,AUD,18789429452,Consumer Cyclical,Packaging & Containers
+000792.SZ,Qinghai Salt Lake Potash,Shanghai/Shenzhen,China,CNY,18735280577,Basic Materials,Agricultural Inputs
+AMCR,Amcor,NYSE/Nasdaq,US,USD,18727842377,Consumer Cyclical,Packaging & Containers
+000810.KS,Samsung Fire & Marine,KRX,South Korea,KRW,18710229933,Financial Services,Insurance - Property & Casualty
+MTX.DE,MTU Aero Engines,XETRA,Germany,EUR,18602302153,Industrials,Aerospace & Defense
+DOW,Dow Inc.,NYSE/Nasdaq,US,USD,18545855065,Basic Materials,Chemicals
+600886.SS,SDIC Power Holdings,Shanghai/Shenzhen,China,CNY,18467961294,Utilities,Utilities - Renewable
+9735.T,"Secom Co., Ltd.",TSE,Japan,JPY,18460792943,Industrials,Security & Protection Services
+TSCO,Tractor Supply,NYSE/Nasdaq,US,USD,18388622573,Consumer Cyclical,Specialty Retail
+035420.KS,Naver,KRX,South Korea,KRW,18370411982,Communication Services,Internet Content & Information
+600760.SS,AVIC SHENYANG AIRCRAFT COMPANY,Shanghai/Shenzhen,China,CNY,18180484176,Industrials,Aerospace & Defense
+FDXF,FedEx Freight,NYSE/Nasdaq,US,USD,18095063109,Industrials,Integrated Freight & Logistics
+601881.SS,China Galaxy Securities,Shanghai/Shenzhen,China,CNY,18052501613,Financial Services,Financial Conglomerates
+601872.SS,China Merchants Energy Shipping,Shanghai/Shenzhen,China,CNY,18015405471,Energy,Oil & Gas Midstream
+NDSN,Nordson Corporation,NYSE/Nasdaq,US,USD,17992573410,Industrials,Specialty Industrial Machinery
+LNT,Alliant Energy,NYSE/Nasdaq,US,USD,17981543808,Utilities,Utilities - Regulated Electric
+600111.SS,China Northern Rare Earth Group,Shanghai/Shenzhen,China,CNY,17980707110,Basic Materials,Other Industrial Metals & Mining
+2357.TW,Asus,TWSE,Taiwan,TWD,17806282775,Technology,Computer Hardware
+ROL,"Rollins, Inc.",NYSE/Nasdaq,US,USD,17788064431,Consumer Cyclical,Personal Services
+BEI.DE,Beiersdorf,XETRA,Germany,EUR,17761483227,Consumer Defensive,Household & Personal Products
+RVTY,Revvity,NYSE/Nasdaq,US,USD,17644505885,Healthcare,Diagnostics & Research
+603019.SS,Dawning Information Industry,Shanghai/Shenzhen,China,CNY,17640757463,Technology,Computer Hardware
+7013.T,Ihi Corp.,TSE,Japan,JPY,17626030826,Industrials,Specialty Industrial Machinery
+1925.T,"Daiwa House Ind. Co., Ltd.",TSE,Japan,JPY,17610866687,Real Estate,Real Estate - Development
+SNA,Snap-on,NYSE/Nasdaq,US,USD,17567535643,Industrials,Tools & Accessories
+4004.T,Resonac Holdings Corp.,TSE,Japan,JPY,17564266783,Basic Materials,Chemicals
+600011.SS,Huaneng Power International,Shanghai/Shenzhen,China,CNY,17501867834,Utilities,Utilities - Independent Power Producers
+001289.SZ,China Longyuan Power Group Limited,Shanghai/Shenzhen,China,CNY,17492389004,Utilities,Utilities - Renewable
+010120.KS,LS Electric,KRX,South Korea,KRW,17485535767,Industrials,Electrical Equipment & Parts
+ESS,Essex Property Trust,NYSE/Nasdaq,US,USD,17393647303,Real Estate,REIT - Residential
+AKAM,Akamai Technologies,NYSE/Nasdaq,US,USD,17187790521,Technology,Software - Infrastructure
+SMCI,Supermicro,NYSE/Nasdaq,US,USD,17179464832,Technology,Computer Hardware
+2603.TW,Evergreen Marine,TWSE,Taiwan,TWD,17169878847,Industrials,Marine Shipping
+6326.T,Kubota Corp.,TSE,Japan,JPY,17135101346,Industrials,Farm & Heavy Construction Machinery
+IEX,IDEX Corporation,NYSE/Nasdaq,US,USD,16970534650,Industrials,Specialty Industrial Machinery
+LDOS,Leidos,NYSE/Nasdaq,US,USD,16960922575,Technology,Information Technology Services
+9101.T,Nippon Yusen K.K.,TSE,Japan,JPY,16945903027,Industrials,Marine Shipping
+J,Jacobs Solutions,NYSE/Nasdaq,US,USD,16918642129,Industrials,Engineering & Construction
+4507.T,"Shionogi & Co., Ltd.",TSE,Japan,JPY,16909791159,Healthcare,Drug Manufacturers - Specialty & Generic
+600176.SS,CHINA JUSHI,Shanghai/Shenzhen,China,CNY,16895909881,Basic Materials,Building Materials
+600346.SS,Hengli Petrochemical,Shanghai/Shenzhen,China,CNY,16880989548,Basic Materials,Chemicals
+VHM.VN,Vinhomes,HOSE,Vietnam,VND,16842833635,Real Estate,Real Estate - Development
+018260.KS,Samsung SDS,KRX,South Korea,KRW,16819544235,Technology,Information Technology Services
+3008.TW,Largan,TWSE,Taiwan,TWD,16727378492,Technology,Electronic Components
+BG,Bunge Global,NYSE/Nasdaq,US,USD,16722147877,Consumer Defensive,Farm Products
+002493.SZ,Rongsheng Petro Chemical,Shanghai/Shenzhen,China,CNY,16715864605,Basic Materials,Chemicals
+300498.SZ,Wens Foodstuff Group,Shanghai/Shenzhen,China,CNY,16681712302,Consumer Defensive,Farm Products
+EVN.AX,Evolution Mining,ASX,Australia,AUD,16640981063,Basic Materials,Gold
+600547.SS,Shandong Gold-Mining,Shanghai/Shenzhen,China,CNY,16624374928,Basic Materials,Gold
+CHRW,C.H. Robinson,NYSE/Nasdaq,US,USD,16602732379,Industrials,Integrated Freight & Logistics
+CRL,Charles River Laboratories,NYSE/Nasdaq,US,USD,16563151819,Healthcare,Diagnostics & Research
+011200.KS,HMM,KRX,South Korea,KRW,16479045737,Industrials,Marine Shipping
+HST,Host Hotels & Resorts,NYSE/Nasdaq,US,USD,16464300664,Real Estate,REIT - Hotel & Motel
+KIM,Kimco Realty,NYSE/Nasdaq,US,USD,16406224506,Real Estate,REIT - Retail
+3659.T,"Nexon Co., Ltd.",TSE,Japan,JPY,16340896847,Communication Services,Electronic Gaming & Multimedia
+CON.DE,Continental,XETRA,Germany,EUR,16290601326,Consumer Cyclical,Auto Parts
+BALL,Ball Corporation,NYSE/Nasdaq,US,USD,16226574768,Consumer Cyclical,Packaging & Containers
+TYL,Tyler Technologies,NYSE/Nasdaq,US,USD,16213536632,Technology,Software - Application
+601888.SS,China International Travel Service,Shanghai/Shenzhen,China,CNY,16169695986,Consumer Cyclical,Specialty Retail
+316140.KS,Woori Financial,KRX,South Korea,KRW,16132008600,Financial Services,Banks - Regional
+2502.T,"Asahi Group Holdings, Ltd.",TSE,Japan,JPY,16099523517,Consumer Defensive,Beverages - Brewers
+FSLR,First Solar,NYSE/Nasdaq,US,USD,16069506296,Technology,Solar
+GIS,General Mills,NYSE/Nasdaq,US,USD,16009261126,Consumer Defensive,Packaged Foods
+600104.SS,SAIC Motor,Shanghai/Shenzhen,China,CNY,15978282483,Consumer Cyclical,Auto Manufacturers
+601390.SS,China Railway Group Limited,Shanghai/Shenzhen,China,CNY,15951516810,Industrials,Engineering & Construction
+600015.SS,Hua Xia Bank,Shanghai/Shenzhen,China,CNY,15950293809,Financial Services,Banks - Regional
+BEN,Franklin Resources,NYSE/Nasdaq,US,USD,15949000430,Financial Services,Asset Management
+CF,CF Industries,NYSE/Nasdaq,US,USD,15937740607,Basic Materials,Agricultural Inputs
+VNA.DE,Vonovia,XETRA,Germany,EUR,15901795740,Real Estate,Real Estate Services
+2890.TW,Bank SinoPac,TWSE,Taiwan,TWD,15895052610,Financial Services,Banks - Regional
+GPC,Genuine Parts Company,NYSE/Nasdaq,US,USD,15882010946,Consumer Cyclical,Auto Parts
+000166.SZ,Shenwan Hongyuan,Shanghai/Shenzhen,China,CNY,15871465517,Financial Services,Capital Markets
+3231.TW,Wistron,TWSE,Taiwan,TWD,15832093197,Technology,Computer Hardware
+002938.SZ,Avary Holding (Shenzhen) Co,Shanghai/Shenzhen,China,CNY,15778370350,Technology,Electronic Components
+HAS,Hasbro,NYSE/Nasdaq,US,USD,15716359510,Consumer Cyclical,Leisure
+NWS.AX,News Corp Class B,ASX,Australia,AUD,15678845100,Communication Services,Entertainment
+NWS,News Corp (Class B),NYSE/Nasdaq,US,USD,15634623795,Communication Services,Entertainment
+INVH,Invitation Homes,NYSE/Nasdaq,US,USD,15602265333,Real Estate,REIT - Residential
+051910.KS,LG Chem,KRX,South Korea,KRW,15582711124,Basic Materials,Chemicals
+603501.SS,Will Semiconductor,Shanghai/Shenzhen,China,CNY,15580595134,Technology,Semiconductors
+601633.SS,Great Wall Motor,Shanghai/Shenzhen,China,CNY,15535515180,Consumer Cyclical,Auto Manufacturers
+298040.KS,Hyosung Heavy Industries,KRX,South Korea,KRW,15528179186,Industrials,Electrical Equipment & Parts
+FPH.AX,Fisher & Paykel Healthcare,ASX,Australia,AUD,15526636408,Healthcare,Medical Instruments & Supplies
+005490.KS,POSCO,KRX,South Korea,KRW,15507912456,Basic Materials,Steel
+ZBRA,Zebra Technologies,NYSE/Nasdaq,US,USD,15482354300,Technology,Communication Equipment
+IP,International Paper,NYSE/Nasdaq,US,USD,15437913839,Consumer Cyclical,Packaging & Containers
+TKO,TKO Group Holdings,NYSE/Nasdaq,US,USD,15421076729,Communication Services,Entertainment
+267260.KS,HD Hyundai Electric,KRX,South Korea,KRW,15410099619,Industrials,Electrical Equipment & Parts
+138040.KS,Meritz Financial,KRX,South Korea,KRW,15404703306,Financial Services,Capital Markets
+601800.SS,China Communications Construction Company,Shanghai/Shenzhen,China,CNY,15403471361,Industrials,Engineering & Construction
+000100.SZ,TCL Corporation,Shanghai/Shenzhen,China,CNY,15383536533,Technology,Semiconductor Equipment & Materials
+601868.SS,China Energy Engineering Corporation,Shanghai/Shenzhen,China,CNY,15373316232,Industrials,Engineering & Construction
+ALLE,Allegion,NYSE/Nasdaq,US,USD,15291692208,Industrials,Security & Protection Services
+2880.TW,Hua Nan Financial,TWSE,Taiwan,TWD,15266980811,Financial Services,Banks - Regional
+600362.SS,Jiangxi Copper,Shanghai/Shenzhen,China,CNY,15245078032,Basic Materials,Copper
+LEN,Lennar,NYSE/Nasdaq,US,USD,15230372502,Consumer Cyclical,Residential Construction
+LYB,LyondellBasell,NYSE/Nasdaq,US,USD,15189165430,Basic Materials,Specialty Chemicals
+000538.SZ,Yunnan Baiyao Group,Shanghai/Shenzhen,China,CNY,15141391468,Healthcare,Drug Manufacturers - Specialty & Generic
+688111.SS,Beijing Kingsoft Office Software,Shanghai/Shenzhen,China,CNY,15122252748,Technology,Software - Application
+SOLV,Solventum,NYSE/Nasdaq,US,USD,15051382383,Healthcare,Medical Instruments & Supplies
+2892.TW,First Financial,TWSE,Taiwan,TWD,15016244356,Financial Services,Banks - Regional
+1802.T,Obayashi Corp.,TSE,Japan,JPY,14969260212,Industrials,Engineering & Construction
+MAS,Masco,NYSE/Nasdaq,US,USD,14933822645,Industrials,Building Products & Equipment
+6594.T,Nidec Corp.,TSE,Japan,JPY,14933729960,Industrials,Specialty Industrial Machinery
+010130.KS,Korea Zinc,KRX,South Korea,KRW,14924189015,Basic Materials,Other Industrial Metals & Mining
+2883.TW,KGI Financial,TWSE,Taiwan,TWD,14848997289,Financial Services,Insurance - Life
+2301.TW,Lite-On,TWSE,Taiwan,TWD,14805699202,Technology,Computer Hardware
+SWK,Stanley Black & Decker,NYSE/Nasdaq,US,USD,14790813782,Industrials,Tools & Accessories
+6988.T,Nitto Denko Corp.,TSE,Japan,JPY,14788797955,Basic Materials,Specialty Chemicals
+AIZ,Assurant,NYSE/Nasdaq,US,USD,14716130611,Financial Services,Insurance - Property & Casualty
+2503.T,"Kirin Holdings Co., Ltd.",TSE,Japan,JPY,14711324094,Consumer Defensive,Beverages - Brewers
+600584.SS,JCET,Shanghai/Shenzhen,China,CNY,14643357246,Technology,Semiconductors
+8601.T,Daiwa Securities Group Inc.,TSE,Japan,JPY,14583586082,Financial Services,Capital Markets
+000408.SZ,ZANGGE MINING COMPANY,Shanghai/Shenzhen,China,CNY,14549390616,Basic Materials,Chemicals
+VCB.VN,Vietcombank,HOSE,Vietnam,VND,14533003715,Financial Services,Banks - Regional
+9104.T,"Mitsui O.S.K.Lines, Ltd.",TSE,Japan,JPY,14523286685,Industrials,Marine Shipping
+688271.SS,United Imaging,Shanghai/Shenzhen,China,CNY,14464648017,Healthcare,Medical Devices
+EG,Everest Group,NYSE/Nasdaq,US,USD,14432321129,Financial Services,Insurance - Reinsurance
+SUN.AX,Suncorp,ASX,Australia,AUD,14315916687,Financial Services,Insurance - Property & Casualty
+SY1.DE,Symrise,XETRA,Germany,EUR,14228700140,Basic Materials,Specialty Chemicals
+1812.T,Kajima Corp.,TSE,Japan,JPY,14220895637,Industrials,Engineering & Construction
+601919.SS,China Cosco Holdings,Shanghai/Shenzhen,China,CNY,14022309982,Industrials,Marine Shipping
+JHX.AX,James Hardie,ASX,Australia,AUD,14017174725,Basic Materials,Building Materials
+IAG.AX,Insurance Australia Group,ASX,Australia,AUD,13998248641,Financial Services,Insurance - Property & Casualty
+600585.SS,Anhui Conch Cement,Shanghai/Shenzhen,China,CNY,13993248478,Basic Materials,Building Materials
+DOC,Healthpeak Properties,NYSE/Nasdaq,US,USD,13977052169,Real Estate,REIT - Healthcare Facilities
+9531.T,"Tokyo Gas Co., Ltd.",TSE,Japan,JPY,13976163962,Utilities,Utilities - Regulated Gas
+600489.SS,Zhongjin Gold,Shanghai/Shenzhen,China,CNY,13966991756,Basic Materials,Gold
+600029.SS,China Southern Airlines,Shanghai/Shenzhen,China,CNY,13945438365,Industrials,Airlines
+600795.SS,GD Power Development,Shanghai/Shenzhen,China,CNY,13911841331,Utilities,Utilities - Regulated Electric
+009540.KS,HD KSOE,KRX,South Korea,KRW,13865509404,Industrials,Aerospace & Defense
+601006.SS,Daqin Railway,Shanghai/Shenzhen,China,CNY,13850747682,Industrials,Railroads
+000895.SZ,Henan Shuanghui Investment & Development,Shanghai/Shenzhen,China,CNY,13832602263,Consumer Defensive,Packaged Foods
+8795.T,"T&D Holdings, Inc.",TSE,Japan,JPY,13829748270,Financial Services,Insurance - Life
+9532.T,"Osaka Gas Co., Ltd.",TSE,Japan,JPY,13829608909,Utilities,Utilities - Regulated Gas
+NWSA,News Corp (Class A),NYSE/Nasdaq,US,USD,13824242015,Communication Services,Entertainment
+002736.SZ,Guosen Securities,Shanghai/Shenzhen,China,CNY,13823474046,Financial Services,Financial Conglomerates
+8697.T,"Japan Exchange Group, Inc.",TSE,Japan,JPY,13822257366,Financial Services,Financial Data & Stock Exchanges
+REA.AX,REA Group,ASX,Australia,AUD,13742654961,Communication Services,Internet Content & Information
+GNRC,Generac,NYSE/Nasdaq,US,USD,13723786302,Industrials,Specialty Industrial Machinery
+WY,Weyerhaeuser,NYSE/Nasdaq,US,USD,13672128790,Real Estate,REIT - Specialty
+ORG.AX,Origin Energy,ASX,Australia,AUD,13660011966,Utilities,Utilities - Diversified
+600089.SS,TBEA,Shanghai/Shenzhen,China,CNY,13634207400,Industrials,Electrical Equipment & Parts
+300759.SZ,Pharmaron Beijing,Shanghai/Shenzhen,China,CNY,13632139667,Healthcare,Biotechnology
+601689.SS,Ningbo Tuopu Group,Shanghai/Shenzhen,China,CNY,13599235536,Consumer Cyclical,Auto Parts
+MAA,Mid-America Apartment Communities,NYSE/Nasdaq,US,USD,13571205687,Real Estate,REIT - Residential
+FICO,Fair Isaac,NYSE/Nasdaq,US,USD,13537548431,Technology,Software - Application
+APA,APA Corporation,NYSE/Nasdaq,US,USD,13524251472,Energy,Oil & Gas E&P
+300014.SZ,Eve Energy,Shanghai/Shenzhen,China,CNY,13519496361,Industrials,Electrical Equipment & Parts
+S32.AX,South32,ASX,Australia,AUD,13448237497,Basic Materials,Other Industrial Metals & Mining
+SJM,J.M. Smucker Company (The),NYSE/Nasdaq,US,USD,13423464292,Consumer Defensive,Packaged Foods
+002230.SZ,Iflytek,Shanghai/Shenzhen,China,CNY,13362600927,Technology,Software - Application
+ERIE,Erie Indemnity,NYSE/Nasdaq,US,USD,13336007584,Financial Services,Insurance Brokers
+TXT,Textron,NYSE/Nasdaq,US,USD,13325002969,Industrials,Aerospace & Defense
+600893.SS,AVIC Aviation Engine Corporation,Shanghai/Shenzhen,China,CNY,13321808422,Industrials,Aerospace & Defense
+BAX,Baxter International,NYSE/Nasdaq,US,USD,13321715841,Healthcare,Medical Instruments & Supplies
+REG,Regency Centers,NYSE/Nasdaq,US,USD,13316855896,Real Estate,REIT - Retail
+1216.TW,Uni-President,TWSE,Taiwan,TWD,13311983120,Consumer Defensive,Packaged Foods
+600905.SS,China Three Gorges Renewables (Group),Shanghai/Shenzhen,China,CNY,13302331715,Utilities,Utilities - Renewable
+3407.T,Asahi Kasei Corp.,TSE,Japan,JPY,13298510858,Industrials,Conglomerates
+CLX,Clorox,NYSE/Nasdaq,US,USD,13225660999,Consumer Defensive,Household & Personal Products
+3402.T,"Toray Industries, Inc.",TSE,Japan,JPY,13157806033,Consumer Cyclical,Textile Manufacturing
+600674.SS,Sichuan Chuantou Energy,Shanghai/Shenzhen,China,CNY,13144157477,Utilities,Utilities - Independent Power Producers
+002648.SZ,SATELLITE CHEMICAL,Shanghai/Shenzhen,China,CNY,13102605264,Basic Materials,Specialty Chemicals
+AVY,Avery Dennison,NYSE/Nasdaq,US,USD,13099723768,Consumer Cyclical,Packaging & Containers
+7733.T,Olympus Corp.,TSE,Japan,JPY,13076887930,Healthcare,Medical Devices
+015760.KS,KEPCO,KRX,South Korea,KRW,13068791329,Utilities,Utilities - Regulated Electric
+WTC.AX,Wisetech Global,ASX,Australia,AUD,13059699032,Technology,Software - Application
+601698.SS,China Satellite Communications,Shanghai/Shenzhen,China,CNY,13022631432,Communication Services,Telecom Services
+601838.SS,BANK OF CHENGDU,Shanghai/Shenzhen,China,CNY,12990088524,Financial Services,Banks - Regional
+TRMB,Trimble Inc.,NYSE/Nasdaq,US,USD,12927012686,Technology,Scientific & Technical Instruments
+688126.SS,National Silicon Industry Group,Shanghai/Shenzhen,China,CNY,12894574382,Technology,Semiconductor Equipment & Materials
+1928.T,"Sekisui House, Ltd.",TSE,Japan,JPY,12857392257,Consumer Cyclical,Residential Construction
+NVR,"NVR, Inc.",NYSE/Nasdaq,US,USD,12851121990,Consumer Cyclical,Residential Construction
+605499.SS,Eastroc Beverage (Group),Shanghai/Shenzhen,China,CNY,12796010657,Consumer Defensive,Beverages - Non-Alcoholic
+042700.KS,Hanmi Semiconductor,KRX,South Korea,KRW,12787793982,Technology,Semiconductor Equipment & Materials
+MKC,McCormick & Company,NYSE/Nasdaq,US,USD,12694462201,Consumer Defensive,Packaged Foods
+086280.KS,Hyundai Glovis,KRX,South Korea,KRW,12653149654,Industrials,Integrated Freight & Logistics
+BF-B,Brown–Forman,NYSE/Nasdaq,US,USD,12554526570,Consumer Defensive,Beverages - Wineries & Distilleries
+600958.SS,Orient Securities,Shanghai/Shenzhen,China,CNY,12546441742,Financial Services,Capital Markets
+600010.SS,Inner Mongolia Baotou Steel Union,Shanghai/Shenzhen,China,CNY,12478286870,Basic Materials,Steel
+FIS,Fidelity National Information Services,NYSE/Nasdaq,US,USD,12469225478,Technology,Information Technology Services
+002241.SZ,GoerTek,Shanghai/Shenzhen,China,CNY,12408821049,Technology,Consumer Electronics
+1801.T,Taisei Corp.,TSE,Japan,JPY,12367790115,Industrials,Engineering & Construction
+G1A.DE,GEA Group,XETRA,Germany,EUR,12288746080,Industrials,Specialty Industrial Machinery
+300015.SZ,Aier Eye Hospital,Shanghai/Shenzhen,China,CNY,12277590207,Healthcare,Medical Care Facilities
+CSGP,CoStar Group,NYSE/Nasdaq,US,USD,12255194643,Real Estate,Real Estate Services
+033780.KS,KT&G,KRX,South Korea,KRW,12231607466,Consumer Defensive,Tobacco
+IVZ,Invesco,NYSE/Nasdaq,US,USD,12227694921,Financial Services,Asset Management
+601186.SS,China Railway Construction,Shanghai/Shenzhen,China,CNY,12192038724,Industrials,Engineering & Construction
+HII,Huntington Ingalls Industries,NYSE/Nasdaq,US,USD,12156769510,Industrials,Aerospace & Defense
+600436.SS,Zhangzhou Pientzehuang Pharmaceutical,Shanghai/Shenzhen,China,CNY,12152543614,Healthcare,Drug Manufacturers - General
+605117.SS,Ningbo Deye Technology,Shanghai/Shenzhen,China,CNY,12142049069,Industrials,Electrical Equipment & Parts
+DPZ,Domino's,NYSE/Nasdaq,US,USD,12114959464,Consumer Cyclical,Restaurants
+601916.SS,China Zheshang Bank,Shanghai/Shenzhen,China,CNY,12083440468,Financial Services,Banks - Regional
+601012.SS,Longi Green Energy Technology,Shanghai/Shenzhen,China,CNY,12081782914,Technology,Semiconductor Equipment & Materials
+9502.T,"Chubu Electric Power Co., Inc.",TSE,Japan,JPY,12075719964,Utilities,Utilities - Diversified
+002027.SZ,Focus Media Information Technology,Shanghai/Shenzhen,China,CNY,12040371949,Communication Services,Advertising Agencies
+2379.TW,Realtek,TWSE,Taiwan,TWD,12000745316,Technology,Semiconductors
+SOL.AX,Soul Patts,ASX,Australia,AUD,11973930561,Financial Services,Capital Markets
+SCG.AX,Scentre Group,ASX,Australia,AUD,11968273725,Real Estate,REIT - Retail
+002001.SZ,Zhejiang NHU,Shanghai/Shenzhen,China,CNY,11963476504,Healthcare,Drug Manufacturers - Specialty & Generic
+003550.KS,LG,KRX,South Korea,KRW,11955528982,Technology,Consumer Electronics
+002311.SZ,Guangdong Haid Group,Shanghai/Shenzhen,China,CNY,11955249003,Consumer Defensive,Packaged Foods
+PNW,Pinnacle West Capital,NYSE/Nasdaq,US,USD,11949226554,Utilities,Utilities - Regulated Electric
+600115.SS,China Eastern Airlines Corp,Shanghai/Shenzhen,China,CNY,11924893515,Industrials,Airlines
+096770.KS,SK Innovation,KRX,South Korea,KRW,11917366763,Energy,Oil & Gas Refining & Marketing
+042660.KS,Hanwha Ocean,KRX,South Korea,KRW,11904479442,Industrials,Aerospace & Defense
+7270.T,Subaru Corp.,TSE,Japan,JPY,11876337444,Consumer Cyclical,Auto Manufacturers
+LII,Lennox International,NYSE/Nasdaq,US,USD,11829959859,Industrials,Building Products & Equipment
+1301.TW,Formosa Plastics,TWSE,Taiwan,TWD,11773065960,Basic Materials,Specialty Chemicals
+601669.SS,Power Construction Corporation of China,Shanghai/Shenzhen,China,CNY,11766537074,Industrials,Engineering & Construction
+000617.SZ,CNPC Capital Company,Shanghai/Shenzhen,China,CNY,11765159335,Financial Services,Financial Conglomerates
+017670.KS,SK Telecom,KRX,South Korea,KRW,11757974249,Communication Services,Telecom Services
+UDR,"UDR, Inc.",NYSE/Nasdaq,US,USD,11747066607,Real Estate,REIT - Residential
+003670.KS,POSCO Future M,KRX,South Korea,KRW,11724681645,Industrials,Electrical Equipment & Parts
+3045.TW,Taiwan Mobile,TWSE,Taiwan,TWD,11696914643,Consumer Cyclical,Specialty Retail
+GDDY,GoDaddy,NYSE/Nasdaq,US,USD,11602914982,Technology,Software - Infrastructure
+9843.T,"Nitori Holdings Co., Ltd.",TSE,Japan,JPY,11547419652,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+600600.SS,Tsingtao Brewery,Shanghai/Shenzhen,China,CNY,11466799476,Consumer Defensive,Beverages - Brewers
+9107.T,"Kawasaki Kisen Kaisha, Ltd.",TSE,Japan,JPY,11419572939,Industrials,Marine Shipping
+600039.SS,Sichuan Road&Bridge,Shanghai/Shenzhen,China,CNY,11373481866,Industrials,Engineering & Construction
+603195.SS,GONGNIU GROUP,Shanghai/Shenzhen,China,CNY,11358447071,Industrials,Electrical Equipment & Parts
+6504.T,"Fuji Electric Co., Ltd.",TSE,Japan,JPY,11339850862,Industrials,Electrical Equipment & Parts
+4904.TW,Far EasTone,TWSE,Taiwan,TWD,11302402810,Communication Services,Telecom Services
+006800.KS,Mirae Asset Securities,KRX,South Korea,KRW,11159131915,Financial Services,Capital Markets
+688036.SS,Transsion,Shanghai/Shenzhen,China,CNY,11004902490,Technology,Consumer Electronics
+IT,Gartner,NYSE/Nasdaq,US,USD,11001387229,Technology,Information Technology Services
+000425.SZ,XCMG Construction Machinery,Shanghai/Shenzhen,China,CNY,10898860550,Industrials,Farm & Heavy Construction Machinery
+600023.SS,Zhejiang Zheneng Electric Power,Shanghai/Shenzhen,China,CNY,10878809604,Utilities,Utilities - Independent Power Producers
+COO,Cooper Companies (The),NYSE/Nasdaq,US,USD,10864898351,Healthcare,Medical Instruments & Supplies
+024110.KS,Industrial Bank of Korea,KRX,South Korea,KRW,10852300523,Financial Services,Banks - Regional
+002179.SZ,AVIC Jonhon Optronic Technology,Shanghai/Shenzhen,China,CNY,10831534228,Technology,Electronic Components
+FME.DE,Fresenius Medical Care,XETRA,Germany,EUR,10818441811,Healthcare,Medical Care Facilities
+UHS,Universal Health Services,NYSE/Nasdaq,US,USD,10800547388,Healthcare,Medical Care Facilities
+6361.T,Ebara Corp.,TSE,Japan,JPY,10744727478,Industrials,Specialty Industrial Machinery
+002460.SZ,Ganfeng Lithium,Shanghai/Shenzhen,China,CNY,10719404777,Basic Materials,Chemicals
+7186.T,"Concordia Financial Group, Ltd.",TSE,Japan,JPY,10706351328,Financial Services,Banks - Regional
+FDS,FactSet,NYSE/Nasdaq,US,USD,10699739909,Financial Services,Financial Data & Stock Exchanges
+028050.KS,Samsung E&A,KRX,South Korea,KRW,10610800082,Industrials,Engineering & Construction
+JKHY,Jack Henry & Associates,NYSE/Nasdaq,US,USD,10609195632,Technology,Information Technology Services
+1326.TW,Formosa Chemicals & Fibre,TWSE,Taiwan,TWD,10569552204,Basic Materials,Chemicals
+600875.SS,Dongfang Electric Corporation,Shanghai/Shenzhen,China,CNY,10552869976,Industrials,Specialty Industrial Machinery
+000938.SZ,Unisplendour,Shanghai/Shenzhen,China,CNY,10454811672,Technology,Electronics & Computer Distribution
+GL,Globe Life,NYSE/Nasdaq,US,USD,10440859002,Financial Services,Insurance - Life
+000977.SZ,Inspur Electronic Information Industry,Shanghai/Shenzhen,China,CNY,10370071551,Technology,Computer Hardware
+7272.T,"Yamaha Motor Co., Ltd.",TSE,Japan,JPY,10362219226,Consumer Cyclical,Auto Manufacturers
+001979.SZ,China Merchants Shekou Industrial Zone Holdings,Shanghai/Shenzhen,China,CNY,10353826995,Real Estate,Real Estate - Development
+PNR,Pentair,NYSE/Nasdaq,US,USD,10328061768,Industrials,Specialty Industrial Machinery
+7012.T,"Kawasaki Heavy Ind., Ltd.",TSE,Japan,JPY,10277384661,Industrials,Conglomerates
+010140.KS,Samsung Heavy Industries,KRX,South Korea,KRW,10247294142,Industrials,Aerospace & Defense
+ALGN,Align Technology,NYSE/Nasdaq,US,USD,10183969116,Healthcare,Medical Instruments & Supplies
+2801.T,Kikkoman Corp.,TSE,Japan,JPY,10178837999,Consumer Defensive,Packaged Foods
+4911.T,"Shiseido Co., Ltd.",TSE,Japan,JPY,10169981433,Consumer Defensive,Household & Personal Products
+DVA,DaVita,NYSE/Nasdaq,US,USD,10148285770,Healthcare,Medical Care Facilities
+DECK,Deckers Brands,NYSE/Nasdaq,US,USD,10104434609,Consumer Cyclical,Footwear & Accessories
+5713.T,"Sumitomo Metal Mining Co., Ltd.",TSE,Japan,JPY,10099342417,Basic Materials,Other Industrial Metals & Mining
+HRL,Hormel Foods,NYSE/Nasdaq,US,USD,10077459557,Consumer Defensive,Packaged Foods
+LYC.AX,Lynas Rare Earths,ASX,Australia,AUD,10039157994,Basic Materials,Other Industrial Metals & Mining
+272210.KS,Hanwha Systems,KRX,South Korea,KRW,10025057225,Industrials,Aerospace & Defense
+QIA.DE,Qiagen,XETRA,Germany,EUR,10024402590,Healthcare,Diagnostics & Research
+BXP,"BXP, Inc.",NYSE/Nasdaq,US,USD,10022007316,Real Estate,REIT - Office
+035720.KS,Kakao,KRX,South Korea,KRW,9961304197,Communication Services,Internet Content & Information
+600803.SS,ENN Ecological Holdings,Shanghai/Shenzhen,China,CNY,9929371936,Utilities,Utilities - Regulated Gas
+9201.T,"Japan Airlines Co., Ltd.",TSE,Japan,JPY,9856121524,Industrials,Airlines
+300454.SZ,Sangfor Technologies,Shanghai/Shenzhen,China,CNY,9844290996,Technology,Software - Infrastructure
+BSL.AX,BlueScope,ASX,Australia,AUD,9821523477,Basic Materials,Steel
+8331.T,"The Chiba Bank, Ltd.",TSE,Japan,JPY,9812538758,Financial Services,Banks - Regional
+GMD.AX,Genesis Minerals,ASX,Australia,AUD,9811274147,Basic Materials,Gold
+LULU,Lululemon Athletica,NYSE/Nasdaq,US,USD,9783807835,Consumer Cyclical,Apparel Retail
+1803.T,Shimizu Corp.,TSE,Japan,JPY,9754790142,Industrials,Engineering & Construction
+307950.KS,Hyundai AutoEver,KRX,South Korea,KRW,9736555902,Technology,Information Technology Services
+688187.SS,Zhuzhou CRRC Times Electric,Shanghai/Shenzhen,China,CNY,9714684711,Industrials,Railroads
+XRO.AX,Xero,ASX,Australia,AUD,9696044979,Technology,Software - Application
+CPT,Camden Property Trust,NYSE/Nasdaq,US,USD,9695751331,Real Estate,REIT - Residential
+9602.T,"Toho Co., Ltd",TSE,Japan,JPY,9666720012,Communication Services,Entertainment
+000708.SZ,CITIC Pacific Special Steel Group,Shanghai/Shenzhen,China,CNY,9642527188,Basic Materials,Steel
+600048.SS,Poly Real Estate Group,Shanghai/Shenzhen,China,CNY,9640481876,Real Estate,Real Estate - Development
+AAI.AX,Alcoa,ASX,Australia,AUD,9606216784,Basic Materials,Aluminum
+ALB,Albemarle Corporation,NYSE/Nasdaq,US,USD,9591840383,Basic Materials,Specialty Chemicals
+PODD,Insulet Corporation,NYSE/Nasdaq,US,USD,9556554503,Healthcare,Medical Devices
+603799.SS,ZHEJIANG HUAYOU COBALT,Shanghai/Shenzhen,China,CNY,9556452685,Basic Materials,Other Industrial Metals & Mining
+600233.SS,YTO Express Group,Shanghai/Shenzhen,China,CNY,9552649888,Industrials,Integrated Freight & Logistics
+688396.SS,China Resources Microelectronics,Shanghai/Shenzhen,China,CNY,9539995761,Technology,Semiconductors
+QAN.AX,Qantas,ASX,Australia,AUD,9535980846,Industrials,Airlines
+2207.TW,Hotai Motor,TWSE,Taiwan,TWD,9493866582,Consumer Cyclical,Auto & Truck Dealerships
+000625.SZ,Chongqing Changan Automobile,Shanghai/Shenzhen,China,CNY,9476625626,Consumer Cyclical,Auto Manufacturers
+APA.AX,APA Group,ASX,Australia,AUD,9453688102,Utilities,Utilities - Regulated Gas
+HSIC,Henry Schein,NYSE/Nasdaq,US,USD,9416778663,Healthcare,Medical Distribution
+5801.T,"Furukawa Electric Co., Ltd.",TSE,Japan,JPY,9413484077,Industrials,Electrical Equipment & Parts
+MPL.AX,Medibank,ASX,Australia,AUD,9374038175,Financial Services,Insurance - Specialty
+FRT,Federal Realty Investment Trust,NYSE/Nasdaq,US,USD,9363446566,Real Estate,REIT - Retail
+9202.T,Ana Holdings Inc.,TSE,Japan,JPY,9233029282,Industrials,Airlines
+5831.T,"Shizuoka Financial Group, Inc.",TSE,Japan,JPY,9230207241,Financial Services,Banks - Regional
+ASX.AX,ASX,ASX,Australia,AUD,9184229100,Financial Services,Financial Data & Stock Exchanges
+9021.T,West Japan Railway Co.,TSE,Japan,JPY,9146262327,Industrials,Railroads
+601360.SS,360 Security Technology,Shanghai/Shenzhen,China,CNY,9144700016,Technology,Software - Infrastructure
+601788.SS,Everbright Securities,Shanghai/Shenzhen,China,CNY,9111413055,Financial Services,Capital Markets
+000301.SZ,Jiangsu Eastern Shenghong,Shanghai/Shenzhen,China,CNY,9100786197,Basic Materials,Chemicals
+600009.SS,Shanghai International Airport,Shanghai/Shenzhen,China,CNY,9073579094,Industrials,Airports & Air Services
+601808.SS,China Oilfield Services,Shanghai/Shenzhen,China,CNY,9066245164,Energy,Oil & Gas Equipment & Services
+002304.SZ,Jiangsu Yanghe Brewery Joint-Stock,Shanghai/Shenzhen,China,CNY,8998094514,Consumer Defensive,Beverages - Wineries & Distilleries
+4188.T,Mitsubishi Chemical Group Corp.,TSE,Japan,JPY,8981048565,Basic Materials,Specialty Chemicals
+4523.T,"Eisai Co., Ltd.",TSE,Japan,JPY,8967230727,Healthcare,Drug Manufacturers - Specialty & Generic
+NCLH,Norwegian Cruise Line Holdings,NYSE/Nasdaq,US,USD,8960464037,Consumer Cyclical,Travel Services
+7735.T,"Screen Holdings Co., Ltd.",TSE,Japan,JPY,8955152105,Technology,Semiconductor Equipment & Materials
+7202.T,Isuzu Motors Ltd.,TSE,Japan,JPY,8877200303,Consumer Cyclical,Auto Manufacturers
+601607.SS,Shanghai Pharmaceuticals Holding,Shanghai/Shenzhen,China,CNY,8837991899,Healthcare,Medical Distribution
+000768.SZ,AVIC Aircraft,Shanghai/Shenzhen,China,CNY,8837273115,Industrials,Aerospace & Defense
+6479.T,Minebea Mitsumi Inc.,TSE,Japan,JPY,8815862513,Technology,Electronic Components
+180640.KS,Hanjin KAL,KRX,South Korea,KRW,8779529567,Real Estate,Real Estate Services
+003490.KS,Korean Air,KRX,South Korea,KRW,8662784849,Industrials,Airlines
+5333.T,"Ngk Insulators, Ltd.",TSE,Japan,JPY,8607032740,Industrials,Specialty Industrial Machinery
+000150.KS,Doosan,KRX,South Korea,KRW,8597385292,Industrials,Conglomerates
+2801.TW,Chang Hwa Bank,TWSE,Taiwan,TWD,8596956459,Financial Services,Banks - Regional
+CTG.VN,VietinBank,HOSE,Vietnam,VND,8588520082,Financial Services,Banks - Regional
+RHC.AX,Ramsay Health Care,ASX,Australia,AUD,8528910033,Healthcare,Medical Care Facilities
+MGM,MGM Resorts,NYSE/Nasdaq,US,USD,8491034305,Consumer Cyclical,Resorts & Casinos
+BID.VN,BIDV,HOSE,Vietnam,VND,8490268997,Financial Services,Banks - Regional
+002202.SZ,Xinjiang Goldwind Science & Technology,Shanghai/Shenzhen,China,CNY,8476404681,Industrials,Specialty Industrial Machinery
+300628.SZ,Yealink Network Technology,Shanghai/Shenzhen,China,CNY,8464891175,Technology,Communication Equipment
+600196.SS,Fosun Pharmaceutical,Shanghai/Shenzhen,China,CNY,8439307142,Healthcare,Drug Manufacturers - Specialty & Generic
+4151.T,"Kyowa Kirin Co., Ltd.",TSE,Japan,JPY,8436476617,Healthcare,Drug Manufacturers - Specialty & Generic
+002466.SZ,Tianqi Lithium Industries,Shanghai/Shenzhen,China,CNY,8418490016,Basic Materials,Specialty Chemicals
+BNR.DE,Brenntag,XETRA,Germany,EUR,8402400283,Basic Materials,Specialty Chemicals
+601901.SS,Founder Securities,Shanghai/Shenzhen,China,CNY,8397723270,Financial Services,Capital Markets
+WYNN,Wynn Resorts,NYSE/Nasdaq,US,USD,8385644887,Consumer Cyclical,Resorts & Casinos
+AIA.AX,Auckland International Airport Limited,ASX,Australia,AUD,8332930055,Industrials,Airports & Air Services
+000596.SZ,Anhui Gujing Distillery,Shanghai/Shenzhen,China,CNY,8318723021,Consumer Defensive,Beverages - Wineries & Distilleries
+3034.TW,Novatek,TWSE,Taiwan,TWD,8292441395,Technology,Semiconductors
+5019.T,"Idemitsu Kosan Co., Ltd.",TSE,Japan,JPY,8256839083,Energy,Oil & Gas Refining & Marketing
+MEZ.AX,Meridian Energy,ASX,Australia,AUD,8254597030,Utilities,Utilities - Renewable
+010950.KS,S-Oil,KRX,South Korea,KRW,8249291501,Energy,Oil & Gas Refining & Marketing
+030200.KS,KT,KRX,South Korea,KRW,8218162269,Communication Services,Telecom Services
+4755.T,"Rakuten Group, Inc.",TSE,Japan,JPY,8183509619,Consumer Cyclical,Internet Retail
+AOS,A. O. Smith,NYSE/Nasdaq,US,USD,8175260344,Industrials,Specialty Industrial Machinery
+9147.T,"Nippon Express Holdings, Inc.",TSE,Japan,JPY,8126210814,Industrials,Integrated Freight & Logistics
+2002.TW,China Steel,TWSE,Taiwan,TWD,8117083989,Basic Materials,Steel
+CDA.AX,Codan,ASX,Australia,AUD,8079678332,Technology,Scientific & Technical Instruments
+600438.SS,Tongwei Company,Shanghai/Shenzhen,China,CNY,8057135161,Technology,Solar
+TLC.AX,The Lottery Corporation,ASX,Australia,AUD,7994537538,Consumer Cyclical,Gambling
+278470.KS,APR,KRX,South Korea,KRW,7986409448,Consumer Defensive,Household & Personal Products
+2269.T,"Meiji Holdings Co., Ltd.",TSE,Japan,JPY,7968539077,Consumer Defensive,Packaged Foods
+TCB.VN,Techcombank,HOSE,Vietnam,VND,7937840817,Financial Services,Banks - Regional
+002821.SZ,Asymchem Laboratories (Tianjin),Shanghai/Shenzhen,China,CNY,7933062669,Healthcare,Biotechnology
+000157.SZ,Zoomlion Heavy Industry Science & Technology,Shanghai/Shenzhen,China,CNY,7932542699,Industrials,Farm & Heavy Construction Machinery
+3481.TW,InnoLux,TWSE,Taiwan,TWD,7847246165,Technology,Electronic Components
+301269.SZ,Empyrean Technology,Shanghai/Shenzhen,China,CNY,7831916557,Technology,Software - Application
+267250.KS,HD Hyundai,KRX,South Korea,KRW,7831676504,Energy,Oil & Gas Refining & Marketing
+601618.SS,Metallurgical Corporation of China,Shanghai/Shenzhen,China,CNY,7807459314,Industrials,Engineering & Construction
+600372.SS,China Avionics Systems,Shanghai/Shenzhen,China,CNY,7707478938,Industrials,Aerospace & Defense
+PAH3.DE,Porsche SE,XETRA,Germany,EUR,7669353701,Consumer Cyclical,Auto Manufacturers
+323410.KS,KakaoBank,KRX,South Korea,KRW,7665232928,Financial Services,Banks - Regional
+600741.SS,HUAYU Automotive Systems Company,Shanghai/Shenzhen,China,CNY,7659524262,Consumer Cyclical,Auto Parts
+005830.KS,DB Insurance,KRX,South Korea,KRW,7630111001,Financial Services,Insurance - Property & Casualty
+IFT.AX,Infratil,ASX,Australia,AUD,7575550043,Industrials,Conglomerates
+8354.T,"Fukuoka Financial Group, Inc.",TSE,Japan,JPY,7539833255,Financial Services,Banks - Regional
+5876.TW,Shanghai Commercial & Savings Bank,TWSE,Taiwan,TWD,7532639258,Financial Services,Banks - Regional
+VCX.AX,Vicinity Centres,ASX,Australia,AUD,7525646338,Real Estate,REIT - Retail
+600426.SS,Shandong Hualu-Hengsheng Chemical,Shanghai/Shenzhen,China,CNY,7517629089,Basic Materials,Chemicals
+002709.SZ,Guangzhou Tinci Materials Technology,Shanghai/Shenzhen,China,CNY,7509578707,Basic Materials,Specialty Chemicals
+300450.SZ,WUXI LEAD INTELLIGENT EQUIPMENT,Shanghai/Shenzhen,China,CNY,7490811856,Industrials,Specialty Industrial Machinery
+300661.SZ,SG Micro,Shanghai/Shenzhen,China,CNY,7437960224,Technology,Semiconductors
+600845.SS,Baosight Software,Shanghai/Shenzhen,China,CNY,7424898934,Technology,Software - Application
+601877.SS,Zhejiang Chint Electrics,Shanghai/Shenzhen,China,CNY,7377856612,Industrials,Electrical Equipment & Parts
+APTV,Aptiv,NYSE/Nasdaq,US,USD,7338090182,Consumer Cyclical,Auto Parts
+SHL.AX,Sonic Healthcare,ASX,Australia,AUD,7312311672,Healthcare,Diagnostics & Research
+002236.SZ,Zhejiang Dahua Technology,Shanghai/Shenzhen,China,CNY,7294173140,Technology,Information Technology Services
+047810.KS,Korea Aerospace,KRX,South Korea,KRW,7279606803,Industrials,Aerospace & Defense
+5101.T,"The Yokohama Rubber Co., Ltd.",TSE,Japan,JPY,7261618515,Consumer Cyclical,Auto Parts
+VPB.VN,VPBank,HOSE,Vietnam,VND,7256671146,Financial Services,Banks - Regional
+002920.SZ,Huizhou Desay SV Automotive,Shanghai/Shenzhen,China,CNY,7243492010,Consumer Cyclical,Auto Parts
+5411.T,"Jfe Holdings, Inc.",TSE,Japan,JPY,7224252686,Basic Materials,Steel
+SGP.AX,Stockland,ASX,Australia,AUD,7204754699,Real Estate,REIT - Diversified
+064400.KS,LG CNS,KRX,South Korea,KRW,7155696080,Technology,Information Technology Services
+000720.KS,Hyundai E&C,KRX,South Korea,KRW,7096981480,Industrials,Engineering & Construction
+6506.T,Yaskawa Electric Corp.,TSE,Japan,JPY,7084128812,Industrials,Electrical Equipment & Parts
+6841.T,Yokogawa Electric Corp.,TSE,Japan,JPY,7051383615,Industrials,Specialty Industrial Machinery
+600219.SS,Shandong Nanshan Aluminium,Shanghai/Shenzhen,China,CNY,7049770633,Basic Materials,Aluminum
+3099.T,Isetan Mitsukoshi Holdings Ltd.,TSE,Japan,JPY,7044542367,Consumer Cyclical,Department Stores
+005940.KS,NH Investment & Securities,KRX,South Korea,KRW,7043991540,Financial Services,Capital Markets
+300979.SZ,Huali Industrial Group Company,Shanghai/Shenzhen,China,CNY,7040185899,Consumer Cyclical,Footwear & Accessories
+7912.T,"Dai Nippon Printing Co., Ltd.",TSE,Japan,JPY,6995823065,Industrials,Conglomerates
+090430.KS,Amorepacific,KRX,South Korea,KRW,6921657646,Consumer Defensive,Household & Personal Products
+300413.SZ,Mango Excellent Media,Shanghai/Shenzhen,China,CNY,6905242243,Communication Services,Entertainment
+300223.SZ,Ingenic Semiconductor,Shanghai/Shenzhen,China,CNY,6902164152,Technology,Semiconductors
+7911.T,Toppan Holdings Inc.,TSE,Japan,JPY,6895014690,Industrials,Conglomerates
+CAR.AX,CAR Group,ASX,Australia,AUD,6884672190,Communication Services,Internet Content & Information
+COH.AX,Cochlear,ASX,Australia,AUD,6881641623,Healthcare,Medical Devices
+ORI.AX,Orica,ASX,Australia,AUD,6876574774,Basic Materials,Specialty Chemicals
+4938.TW,Pegatron,TWSE,Taiwan,TWD,6875479072,Technology,Computer Hardware
+079550.KS,LIG Nex1,KRX,South Korea,KRW,6854998193,Industrials,Aerospace & Defense
+600570.SS,Hundsun Technologies,Shanghai/Shenzhen,China,CNY,6845327000,Technology,Software - Application
+REH.AX,Reece Group,ASX,Australia,AUD,6839228761,Industrials,Industrial Distribution
+TNE.AX,TechnologyOne,ASX,Australia,AUD,6827959680,Technology,Software - Application
+MOS,Mosaic Company (The),NYSE/Nasdaq,US,USD,6806317205,Basic Materials,Agricultural Inputs
+601021.SS,Spring Airlines,Shanghai/Shenzhen,China,CNY,6780384328,Industrials,Airlines
+ZAL.DE,Zalando,XETRA,Germany,EUR,6763944941,Consumer Cyclical,Internet Retail
+002049.SZ,Unigroup Guoxin Microelectronics,Shanghai/Shenzhen,China,CNY,6750799997,Technology,Semiconductors
+000999.SZ,China Resources Sanjiu Medical & Pharmaceutical,Shanghai/Shenzhen,China,CNY,6708894639,Healthcare,Drug Manufacturers - Specialty & Generic
+MBB.VN,MB Bank,HOSE,Vietnam,VND,6707345383,Financial Services,Banks - Regional
+443060.KS,HD Hyundai Marine Solution,KRX,South Korea,KRW,6692799192,Industrials,Aerospace & Defense
+ARE,Alexandria Real Estate Equities,NYSE/Nasdaq,US,USD,6691251662,Real Estate,REIT - Healthcare Facilities
+601377.SS,Industrial Securities,Shanghai/Shenzhen,China,CNY,6684579522,Financial Services,Capital Markets
+2413.T,"M3, Inc.",TSE,Japan,JPY,6647389657,Healthcare,Health Information Services
+601117.SS,China National Chemical Engineering,Shanghai/Shenzhen,China,CNY,6619949815,Industrials,Engineering & Construction
+NXT.AX,NextDC,ASX,Australia,AUD,6593242417,Technology,Information Technology Services
+G24.DE,Scout24,XETRA,Germany,EUR,6585575334,Communication Services,Internet Content & Information
+601238.SS,Guangzhou Automobile Group,Shanghai/Shenzhen,China,CNY,6585031420,Consumer Cyclical,Auto Manufacturers
+0126Z0.KS,Samsung Epis,KRX,South Korea,KRW,6573967751,Healthcare,Biotechnology
+5201.T,Agc Inc.,TSE,Japan,JPY,6542211191,Industrials,Conglomerates
+6305.T,"Hitachi Const. Mach. Co., Ltd.",TSE,Japan,JPY,6517138946,Industrials,Farm & Heavy Construction Machinery
+4704.T,Trend Micro Inc.,TSE,Japan,JPY,6499733896,Technology,Software - Infrastructure
+GAS.VN,PV Gas,HOSE,Vietnam,VND,6448120676,Energy,Oil & Gas Integrated
+6976.T,"Taiyo Yuden Co., Ltd.",TSE,Japan,JPY,6447313892,Technology,Electronic Components
+2768.T,Sojitz Corp.,TSE,Japan,JPY,6401438746,Industrials,Conglomerates
+CHC.AX,Charter Hall,ASX,Australia,AUD,6375526349,Real Estate,REIT - Diversified
+071050.KS,Korea Investment,KRX,South Korea,KRW,6370985817,Financial Services,Capital Markets
+2912.TW,President Chain Store,TWSE,Taiwan,TWD,6356621469,Consumer Defensive,Grocery Stores
+000963.SZ,Huadong Medicine,Shanghai/Shenzhen,China,CNY,6311265797,Healthcare,Drug Manufacturers - Specialty & Generic
+047050.KS,POSCO International,KRX,South Korea,KRW,6307031191,Industrials,Conglomerates
+003230.KS,Samyang Foods,KRX,South Korea,KRW,6292290589,Consumer Defensive,Packaged Foods
+HPG.VN,Hoa Phat Group,HOSE,Vietnam,VND,6272657457,Basic Materials,Steel
+259960.KS,Krafton,KRX,South Korea,KRW,6259637608,Communication Services,Electronic Gaming & Multimedia
+6645.T,Omron Corp.,TSE,Japan,JPY,6236736749,Technology,Electronic Components
+300316.SZ,Zhejiang Jingsheng Mechanical & Electrical,Shanghai/Shenzhen,China,CNY,6191141369,Technology,Semiconductor Equipment & Materials
+1590.TW,AirTac,TWSE,Taiwan,TWD,6174894987,Industrials,Specialty Industrial Machinery
+MTLN.L,Metlen Energy & Metals,LSE,UK,EUR,6169939572,Utilities,Utilities - Diversified
+002812.SZ,Yunnan Energy New Material,Shanghai/Shenzhen,China,CNY,6125961629,Basic Materials,Specialty Chemicals
+GPT.AX,GPT Group,ASX,Australia,AUD,6097954191,Real Estate,REIT - Diversified
+600918.SS,Zhongtai Securities,Shanghai/Shenzhen,China,CNY,6076327731,Financial Services,Capital Markets
+011070.KS,LG Innotek,KRX,South Korea,KRW,6032971052,Technology,Electronic Components
+002074.SZ,GUOXUAN HIGH-TECH,Shanghai/Shenzhen,China,CNY,5992157851,Industrials,Electrical Equipment & Parts
+603369.SS,Jiangsu King's Luck Brewery Joint-Stock,Shanghai/Shenzhen,China,CNY,5942898344,Consumer Defensive,Beverages - Wineries & Distilleries
+688223.SS,Jinko Solar,Shanghai/Shenzhen,China,CNY,5894863821,Technology,Solar
+QUB.AX,Qube Holdings,ASX,Australia,AUD,5865407838,Industrials,Integrated Freight & Logistics
+603659.SS,Shanghai Putailai New Energy Technology,Shanghai/Shenzhen,China,CNY,5864048605,Basic Materials,Specialty Chemicals
+161390.KS,Hankook,KRX,South Korea,KRW,5863172673,Consumer Cyclical,Auto Parts
+LNW.AX,Light & Wonder,ASX,Australia,AUD,5808359800,Consumer Cyclical,Gambling
+6724.T,Seiko Epson Corp.,TSE,Japan,JPY,5782895428,Technology,Computer Hardware
+PLS.AX,PLS Group,ASX,Australia,AUD,5753798382,Basic Materials,Other Industrial Metals & Mining
+600460.SS,Hangzhou Silan Microelectronics,Shanghai/Shenzhen,China,CNY,5752812864,Technology,Semiconductors
+601699.SS,Shanxi Lu'an Environmental Energy Development,Shanghai/Shenzhen,China,CNY,5741813801,Energy,Thermal Coal
+MIN.AX,Mineral Resources,ASX,Australia,AUD,5722528906,Basic Materials,Other Industrial Metals & Mining
+064350.KS,Hyundai Rotem,KRX,South Korea,KRW,5718386384,Industrials,Railroads
+600061.SS,SDIC Essence,Shanghai/Shenzhen,China,CNY,5693093619,Financial Services,Capital Markets
+SFR.AX,Sandfire Resources,ASX,Australia,AUD,5686286403,Basic Materials,Copper
+601878.SS,ZHESHANG SECURITIES,Shanghai/Shenzhen,China,CNY,5661075155,Financial Services,Capital Markets
+ALQ.AX,ALS,ASX,Australia,AUD,5630221132,Industrials,Consulting Services
+AFI.AX,Australian Foundation Investment Company,ASX,Australia,AUD,5606268756,Financial Services,Asset Management
+688303.SS,XinJiang Daqo New Energy,Shanghai/Shenzhen,China,CNY,5600560604,Basic Materials,Specialty Chemicals
+7752.T,"Ricoh Co., Ltd.",TSE,Japan,JPY,5583840231,Industrials,Business Equipment & Supplies
+1101.TW,Taiwan Cement,TWSE,Taiwan,TWD,5577132172,Basic Materials,Building Materials
+TPG.AX,TPG Telecom,ASX,Australia,AUD,5536292395,Communication Services,Telecom Services
+4324.T,Dentsu Group Inc.,TSE,Japan,JPY,5524947627,Communication Services,Advertising Agencies
+4021.T,Nissan Chemical Corp.,TSE,Japan,JPY,5463390917,Basic Materials,Chemicals
+YAL.AX,Yancoal Australia,ASX,Australia,AUD,5427636103,Energy,Thermal Coal
+5332.T,Toto Ltd.,TSE,Japan,JPY,5423573222,Industrials,Building Products & Equipment
+352820.KS,Hybe,KRX,South Korea,KRW,5410143965,Communication Services,Entertainment
+300751.SZ,Suzhou Maxwell Technologies,Shanghai/Shenzhen,China,CNY,5406578308,Technology,Semiconductor Equipment & Materials
+016360.KS,Samsung Securities,KRX,South Korea,KRW,5403558490,Financial Services,Capital Markets
+300347.SZ,Hangzhou Tigermed Consulting,Shanghai/Shenzhen,China,CNY,5393501523,Healthcare,Diagnostics & Research
+9005.T,Tokyu Corp.,TSE,Japan,JPY,5376686120,Consumer Cyclical,Department Stores
+PRU.AX,Perseus Mining,ASX,Australia,AUD,5375954255,Basic Materials,Gold
+000983.SZ,Shanxi Coking Coal Energy Group,Shanghai/Shenzhen,China,CNY,5359509769,Energy,Thermal Coal
+MCY.AX,Mercury NZ,ASX,Australia,AUD,5310241074,Utilities,Utilities - Renewable
+000500.KS,Gaon Cable,KRX,South Korea,KRW,5298827592,Technology,Communication Equipment
+3289.T,Tokyu Fudosan Holdings Corp.,TSE,Japan,JPY,5280350995,Real Estate,Real Estate - Diversified
+7201.T,"Nissan Motor Co., Ltd.",TSE,Japan,JPY,5274634231,Consumer Cyclical,Auto Manufacturers
+000002.SZ,China Vanke,Shanghai/Shenzhen,China,CNY,5266871512,Real Estate,Real Estate - Development
+NXG.AX,Nexgen Energy,ASX,Australia,AUD,5259290397,Energy,Uranium
+ALD.AX,Ampol,ASX,Australia,AUD,5234488507,Energy,Oil & Gas Refining & Marketing
+CEN.AX,Contact Energy,ASX,Australia,AUD,5226256840,Utilities,Utilities - Renewable
+002601.SZ,LB Group,Shanghai/Shenzhen,China,CNY,5152459095,Basic Materials,Specialty Chemicals
+2501.T,Sapporo Holdings Ltd.,TSE,Japan,JPY,5142316109,Consumer Defensive,Beverages - Brewers
+3436.T,Sumco Corp.,TSE,Japan,JPY,5136278898,Technology,Semiconductor Equipment & Materials
+JBH.AX,JB Hi-Fi,ASX,Australia,AUD,5081081110,Consumer Cyclical,Specialty Retail
+CGF.AX,Challenger,ASX,Australia,AUD,5064089198,Financial Services,Insurance - Life
+5871.TW,Chailease,TWSE,Taiwan,TWD,5056714178,Financial Services,Credit Services
+021240.KS,Coway,KRX,South Korea,KRW,5032269695,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+600085.SS,Beijing Tongrentang,Shanghai/Shenzhen,China,CNY,5031717449,Healthcare,Drug Manufacturers - Specialty & Generic
+326030.KS,SK Biopharm,KRX,South Korea,KRW,5026479034,Healthcare,Biotechnology
+078930.KS,GS,KRX,South Korea,KRW,5004723381,Industrials,Conglomerates
