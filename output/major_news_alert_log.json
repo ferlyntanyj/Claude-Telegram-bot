@@ -25455,5 +25455,41 @@
       "look_out": "Watch whether the gain holds at the close and into the next session; a one-day pop without a named catalyst risks a fade if volume does not confirm. The prior alert on 2026-10-30 (+6.3%) provides a near-term reference level.",
       "memory": "Our tracking shows this ticker triggered a similar alert only once in the last 180 days (2026-10-30, +6.3%), indicating such single-day surges are infrequent for this name and do not yet form a recognizable pattern."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T23:16:45.950381+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Australia · ASX",
+    "primary": {
+      "ticker": "PME.AX",
+      "company": "Pro Medicus",
+      "pct": 13.002495239969036,
+      "last": 281.6700134277344,
+      "prev": 249.25999450683594,
+      "currency": "AUD"
+    },
+    "peers": [
+      {
+        "ticker": "2413.T",
+        "company": "M3, Inc.",
+        "pct": -7.657142857142862
+      },
+      {
+        "ticker": "VEEV",
+        "company": "Veeva Systems",
+        "pct": -0.5951226698802992
+      }
+    ],
+    "analysis": {
+      "business_model": "Pro Medicus provides digital clinical trial management and oncology treatment planning software, serving healthcare institutions and research sites.",
+      "sentiment": "Bullish - small-cap surging without identifiable sector-wide catalyst",
+      "why_moved": "No specific catalyst is stated; the source explicitly notes 'price move only.' The +13.0% intraday gain (281.67 AUD vs. prior close 249.26) appears idiosyncratic, as peers M3 (-7.7%) and Veeva (-0.6%) moved in the opposite direction.",
+      "read_across": "The sharp divergence from M3 (-7.7%) and Veeva (-0.6%) indicates this is company-specific rather than a healthcare IT or clinical software sector rotation, offering limited read-across for peers.",
+      "look_out": "With no stated catalyst, the critical near-term question is volume and follow-through; an unexplained 13% jump in a smaller-cap name risks mean reversion if no fundamental driver emerges.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
