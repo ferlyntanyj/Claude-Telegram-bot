@@ -24189,5 +24189,46 @@
       "look_out": "Without a stated catalyst, the key question is whether follow-through selling or a delayed corporate disclosure triggers further downside in subsequent sessions.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T01:31:48.726328+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 9.815078236130859,
+      "last": 772.0,
+      "prev": 703.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "6723.T",
+        "company": "Renesas Electronics Corp.",
+        "pct": -7.163000564015798
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "pct": -6.215326943527943
+      },
+      {
+        "ticker": "IFX.DE",
+        "company": "Infineon Technologies",
+        "pct": 4.253546610654135
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek designs semiconductor chips for networking interfaces, consumer audio, and USB connectivity peripherals, with revenue driven by high-volume analog and mixed-signal ICs sold to consumer electronics OEMs.",
+      "sentiment": "Bullish - sharp intraday spike with no identified fundamental catalyst",
+      "why_moved": "No specific news story or corporate event is identified; this is a price-data-only move of +9.8% (703 to 772 TWD). The divergence among peers (Renesas -7.2%, Micron -6.2%, Infineon +4.3%) suggests a name-specific flow rather than a coordinated sector bid.",
+      "read_across": "The mixed peer tape — with memory and power names (Renesas, Micron) down while Infineon modestly up — argues against a broad semiconductor-sector catalyst and points to idiosyncratic or positioning-driven money in Realtek specifically.",
+      "look_out": "With no identified driver, watch for follow-through risk in the session close and next day; a large unexplained intraday gap in a single name often sees partial reversal if volume does not sustain.",
+      "memory": "This ticker has triggered this alert once in our own tracking over the last 180 days, most recently on 2026-12-18 (+7.2%), and 12 other Semiconductors-group names have also triggered similar alerts in the same window, suggesting episodic single-name spikes are a recurring feature of the group rather than a one-off."
+    }
   }
 ]
