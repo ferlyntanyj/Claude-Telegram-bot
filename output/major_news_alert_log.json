@@ -24117,5 +24117,46 @@
       "look_out": "Watch whether the peer set extends the move into the next session or fades, as the absence of a named catalyst raises follow-through risk if broader market conditions shift.",
       "memory": "Our own tracking shows this ticker has triggered a similar alert 4 times in the last 180 days (most recently 2026-09-30 at +5.2%), and 5 other names in the Telecom Services group have done the same — indicating this is a recurring sector-wide pattern rather than a one-off shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T01:01:29.311694+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7013.T",
+      "company": "Ihi Corp.",
+      "pct": 6.204606764888987,
+      "last": 2559.0,
+      "prev": 2409.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "7011.T",
+        "company": "Mitsubishi Heavy Ind., Ltd.",
+        "pct": 5.724225173940534
+      },
+      {
+        "ticker": "1590.TW",
+        "company": "AirTac",
+        "pct": 4.338842975206614
+      },
+      {
+        "ticker": "6954.T",
+        "company": "Fanuc Corp.",
+        "pct": 2.9773238705210314
+      }
+    ],
+    "analysis": {
+      "business_model": "Ihi Corp. designs and manufactures hydraulic and pneumatic actuators, cylinders, and control systems used in construction machinery, agriculture, and industrial equipment.",
+      "sentiment": "Bullish - sector-wide rally across Specialty Industrial Machinery peers",
+      "why_moved": "No specific catalyst is stated in the available data. The move appears sector-driven, with Ihi Corp. leading a broad advance in Specialty Industrial Machinery names, consistent with group-level flows rather than an idiosyncratic event.",
+      "read_across": "Mitsubishi Heavy (+5.7%), AirTac (+4.3%), and Fanuc (+3.0%) are all rallying in tandem, suggesting a sector-wide bid for Japanese and Asian industrial machinery and robotics names rather than a single-company story.",
+      "look_out": "With no stated catalyst, watch whether the group move persists or fades, and whether a driver (e.g., policy stimulus, sector earnings revision) emerges to confirm the flow.",
+      "memory": "Four other names in the Specialty Industrial Machinery group have triggered this same alert in the last 180 days, indicating this is a recurring pattern of intraday momentum in this cohort rather than a one-off event."
+    }
   }
 ]
