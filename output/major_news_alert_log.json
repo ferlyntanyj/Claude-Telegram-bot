@@ -24158,5 +24158,36 @@
       "look_out": "With no stated catalyst, watch whether the group move persists or fades, and whether a driver (e.g., policy stimulus, sector earnings revision) emerges to confirm the flow.",
       "memory": "Four other names in the Specialty Industrial Machinery group have triggered this same alert in the last 180 days, indicating this is a recurring pattern of intraday momentum in this cohort rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T01:16:30.640120+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "2413.T",
+      "company": "M3, Inc.",
+      "pct": -6.314285714285717,
+      "last": 1639.5,
+      "prev": 1750.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "VEEV",
+        "company": "Veeva Systems",
+        "pct": 1.925244929939618
+      }
+    ],
+    "analysis": {
+      "business_model": "M3, Inc. develops and sells CRM and marketing cloud software primarily for life sciences and pharmaceutical companies, helping them manage customer relationships and commercial workflows.",
+      "sentiment": "Bearish - unexplained 6.3% intraday decline with no identified catalyst",
+      "why_moved": "No specific catalyst is identified in the provided text; this is a price-move-only event. The -6.3% decline from 1750.00 to 1639.50 JPY occurs without an accompanying news story in the source material.",
+      "read_across": "Peer Veeva Systems (VEEV) is up +1.9%, suggesting the decline is idiosyncratic to M3 rather than a sector-wide de-rating of life sciences software.",
+      "look_out": "Without a stated catalyst, the key question is whether follow-through selling or a delayed corporate disclosure triggers further downside in subsequent sessions.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
