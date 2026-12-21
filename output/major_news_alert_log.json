@@ -24271,5 +24271,87 @@
       "look_out": "With no fundamental catalyst identified, watch whether the move holds on the next session or whether peer names in the Computer Hardware group follow or diverge further, which would signal a sector-level shift versus an isolated name-specific flow.",
       "memory": "This ticker has triggered this alert once in our tracking over the last 180 days, most recently on 2026-12-18 (+9.9%), and 11 other names in the Computer Hardware group have also triggered the same alert in that window — indicating this is a recurrent pattern of sharp intraday moves across the group rather than a novel event."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T02:02:14.000583+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "6701.T",
+      "company": "Nec Corp.",
+      "pct": 6.272035628131389,
+      "last": 5727.0,
+      "prev": 5389.0,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "6702.T",
+        "company": "Fujitsu Ltd.",
+        "pct": 5.647240845796797
+      },
+      {
+        "ticker": "ACN",
+        "company": "Accenture",
+        "pct": 3.818113062937045
+      },
+      {
+        "ticker": "CDW",
+        "company": "CDW Corporation",
+        "pct": 3.2168624257276512
+      }
+    ],
+    "analysis": {
+      "business_model": "NEC Corp is a Japanese technology company whose core businesses span telecommunications equipment, optical networking, and IT infrastructure, with revenue driven primarily by network hardware, enterprise computing systems, and managed IT services.",
+      "sentiment": "Bullish - sector-wide IT services strength with broad peer participation",
+      "why_moved": "No specific catalyst is identified in the available data; the headline explicitly notes it is a price move only with no news story attached, and the simultaneous advance across multiple IT services peers points to a sector-level flow rather than a single-company event.",
+      "read_across": "The coordinated move across domestic (Fujitsu +5.6%) and international (Accenture +3.8%, CDW +3.2%) IT services names suggests a group-wide sentiment shift or sector rotation rather than a name-specific driver.",
+      "look_out": "Watch for follow-through in the broader IT services group and whether any emerging catalyst (earnings, macro data) emerges to confirm or reverse the move; the absence of a stated driver means the move is vulnerable to mean reversion if no subsequent catalyst appears.",
+      "memory": "Our tracking shows 4 other names in the Information Technology Services group triggered the same alert within the last 180 days, indicating this is a recurring intraday pattern in the group rather than a one-off anomaly."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:02:14.000598+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "3692.HK",
+      "company": "Hansoh Pharmaceutical Group",
+      "pct": -7.040707729147266,
+      "last": 33.79999923706055,
+      "prev": 36.36000061035156,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "ZTS",
+        "company": "Zoetis",
+        "pct": 2.07116257435751
+      },
+      {
+        "ticker": "MRK.DE",
+        "company": "Merck",
+        "pct": 1.0869524791259577
+      },
+      {
+        "ticker": "4523.T",
+        "company": "Eisai Co., Ltd.",
+        "pct": -0.8025988916491533
+      }
+    ],
+    "analysis": {
+      "business_model": "Hansoh Pharmaceutical Group is a Chinese biopharmaceutical company that develops and commercializes innovative drugs, with a portfolio spanning oncology and other therapeutic areas, generating revenue primarily through patented small-molecule and biologic products sold in China.",
+      "sentiment": "Bearish - 7% intraday drop with no identifiable news catalyst",
+      "why_moved": "No specific news story or corporate event is identified in the source material; the headline explicitly notes 'no specific news story found — price move only,' indicating the 7% decline is a price action move without a named catalyst such as earnings, guidance, or regulatory action.",
+      "read_across": "Peers are mixed and far from the magnitude of Hansoh's move (Zoetis +2.1%, Merck +1.1%, Eisai -0.8%), suggesting this is an idiosyncratic name-level event rather than a sector-wide de-risking in pharmaceuticals.",
+      "look_out": "Watch for any company disclosure, broker note, or regulatory filing that may emerge to explain the gap; absent one, the move may reflect positioning unwind or index/ETF flows specific to the stock.",
+      "memory": "No clear historical parallel comes to mind."
+    }
   }
 ]
