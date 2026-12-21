@@ -25173,5 +25173,46 @@
       "look_out": "Without a named catalyst, follow-through risk is elevated; absence of a confirming news event on the next session would suggest a low-conviction, flow-driven move rather than a fundamental re-rating.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T05:16:27.539428+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7201.T",
+      "company": "Nissan Motor Co., Ltd.",
+      "pct": 6.258207024839302,
+      "last": 242.8000030517578,
+      "prev": 228.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "2015.HK",
+        "company": "Li Auto",
+        "pct": 5.443099490498526
+      },
+      {
+        "ticker": "7203.T",
+        "company": "Toyota Motor Corp.",
+        "pct": 3.711526855763436
+      },
+      {
+        "ticker": "7267.T",
+        "company": "Honda Motor Co., Ltd.",
+        "pct": 3.4772854739203662
+      }
+    ],
+    "analysis": {
+      "business_model": "Nissan Motor Co., Ltd. is a Japanese automobile manufacturer that designs, produces, and sells passenger vehicles and commercial vehicles globally.",
+      "sentiment": "Bullish - no stated catalyst but broad auto-sector rally with peers all higher",
+      "why_moved": "No specific news story or catalyst is identified in the available data; the move appears to be a price-driven rally. Nissan gained 6.3% intraday to 242.80 JPY from a prior close of 228.50 with no headline event attached.",
+      "read_across": "The move is sector-wide rather than idiosyncratic: Toyota (+3.7%), Honda (+3.5%), and Li Auto (+5.4%) are all advancing simultaneously, suggesting a broad positive flow into auto names rather than a single-company event.",
+      "look_out": "With no identifiable catalyst, the key risk is mean-reversion if the move is purely momentum-driven. Watch whether Toyota and Honda follow through into the next session to confirm sector breadth.",
+      "memory": "Our tracking shows this ticker triggered the same alert once in the last 180 days, on 2026-12-21 at +6.1%, indicating a pattern of sharp single-day auto-sector rallies without a persistent follow-through narrative."
+    }
   }
 ]
