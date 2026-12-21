@@ -25214,5 +25214,46 @@
       "look_out": "With no identifiable catalyst, the key risk is mean-reversion if the move is purely momentum-driven. Watch whether Toyota and Honda follow through into the next session to confirm sector breadth.",
       "memory": "Our tracking shows this ticker triggered the same alert once in the last 180 days, on 2026-12-21 at +6.1%, indicating a pattern of sharp single-day auto-sector rallies without a persistent follow-through narrative."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T08:16:53.576164+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "MTX.DE",
+      "company": "MTU Aero Engines",
+      "pct": -8.841275899999212,
+      "last": 302.1000061035156,
+      "prev": 331.3999938964844,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "AXON",
+        "company": "Axon Enterprise",
+        "pct": 6.319194696870434
+      },
+      {
+        "ticker": "HII",
+        "company": "Huntington Ingalls Industries",
+        "pct": 3.812627809104585
+      },
+      {
+        "ticker": "LMT",
+        "company": "Lockheed Martin",
+        "pct": 3.1768553942966182
+      }
+    ],
+    "analysis": {
+      "business_model": "MTU Aero Engines designs and manufactures aircraft gas-turbine engines and provides aftermarket support services, with revenue split between commercial and military aero-engine programs.",
+      "sentiment": "Bearish - no catalyst identified, sharp idiosyncratic selloff",
+      "why_moved": "No specific news catalyst was identified; the move is attributed to price data alone. The 8.8% intraday decline stands in sharp contrast to strong intraday gains across US defense peers, suggesting an idiosyncratic or Europe-specific driver rather than sector-wide news.",
+      "read_across": "US defense peers are rallying broadly (AXON +6.3%, HII +3.8%, LMT +3.2%), implying capital is rotating into US defense exposure specifically. MTU's divergence may signal Europe-specific valuation or policy headwinds distinct from the US defense trade.",
+      "look_out": "With no catalyst on the record, watch for any follow-through disclosure or analyst commentary that explains the gap down. Also monitor whether the US defense rally broadens to include European primes or remains a rotation away from them.",
+      "memory": "Four other names in the Aerospace & Defense group have triggered the same alert over the last 180 days, indicating this is a recurring pattern of sharp single-day moves within the cohort rather than a one-off event."
+    }
   }
 ]
