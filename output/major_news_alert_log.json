@@ -24927,5 +24927,46 @@
       "look_out": "With no identifiable catalyst, the key question is whether this is a one-day gap-and-fill or the start of a sustained re-rating; intraday follow-through on volume and whether the breadth (5+ group members alerting) persists into the next session will be telling.",
       "memory": "Five other names in the Specialty Industrial Machinery group have triggered this same alert in our own tracking over the last 180 days, indicating this is a recurring pattern of sector-wide spikes rather than a one-off idiosyncratic shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T04:17:05.100988+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2308.TW",
+      "company": "Delta Electronics",
+      "pct": 6.190476190476191,
+      "last": 1115.0,
+      "prev": 1050.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 4.8387096774193505
+      },
+      {
+        "ticker": "3481.TW",
+        "company": "InnoLux",
+        "pct": 4.494380852889157
+      },
+      {
+        "ticker": "6479.T",
+        "company": "Minebea Mitsumi Inc.",
+        "pct": 3.8257798705120694
+      }
+    ],
+    "analysis": {
+      "business_model": "Delta Electronics designs and manufactures power management solutions — power supply units, data center power infrastructure, and alternative energy systems (solar inverters, EV charging) — serving industrial, data center, and automotive customers globally.",
+      "sentiment": "Bullish - sector-wide strength in electronic components, no negative catalyst",
+      "why_moved": "No specific news story or corporate catalyst was identified; the move appears to be sector flow rather than an idiosyncratic event. All tracked peers (Largan, InnoLux, Minebea Mitsumi) also rose 3.8–4.8%, indicating a broad Electronic Components rally rather than a single-name driver.",
+      "read_across": "The synchronized gains across Largan +4.8%, InnoLux +4.5%, and Minebea Mitsumi +3.8% point to a group-wide bid in precision electronic components, likely driven by portfolio rotation or positioning rather than any single supply-chain event.",
+      "look_out": "With no identifiable catalyst, the key question is whether the move follows through or mean-reverts on next session; a high volume of prior similar spikes in this group (see memory) raises the risk of a one-day pop that fades.",
+      "memory": "This ticker has triggered the same alert 4x in the last 180 days (most recently 2026-12-21 at +6.7%), and 10 other names in the Electronic Components group have also triggered, suggesting repeated intraday spikes that may not always follow through into sustained moves."
+    }
   }
 ]
