@@ -25414,5 +25414,46 @@
       "look_out": "Watch whether the next trading session shows follow-through selling or a mean-reversion bounce, and whether any company-specific disclosure (guidance, product news, analyst action) emerges to explain the gap.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T20:17:17.704645+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CSGP",
+      "company": "CoStar Group",
+      "pct": 6.861458356554229,
+      "last": 32.54999923706055,
+      "prev": 30.459999084472656,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "VNA.DE",
+        "company": "Vonovia",
+        "pct": -1.938198472706587
+      },
+      {
+        "ticker": "180640.KS",
+        "company": "Hanjin KAL",
+        "pct": 1.6451233842538215
+      },
+      {
+        "ticker": "VIC.VN",
+        "company": "Vingroup",
+        "pct": -0.3281378178835115
+      }
+    ],
+    "analysis": {
+      "business_model": "CoStar Group operates the dominant digital platform for commercial real estate, generating revenue from data, analytics subscriptions, and online leasing transaction fees for office, industrial, and retail properties.",
+      "sentiment": "Bullish - no negative catalyst, clean price advance",
+      "why_moved": "No specific news story or catalyst was identified; this is a +6.9% intraday price move (32.55 vs. prior close 30.46) without a stated corporate event, earnings release, or analyst action in the available data.",
+      "read_across": "Peer reaction is mixed and weak: Vonovia down 1.9%, Vingroup flat, and Hanjin KAL up a modest 1.6%, suggesting the move is idiosyncratic to CoStar rather than a broad property-sector bid.",
+      "look_out": "Watch whether the gain holds at the close and into the next session; a one-day pop without a named catalyst risks a fade if volume does not confirm. The prior alert on 2026-10-30 (+6.3%) provides a near-term reference level.",
+      "memory": "Our tracking shows this ticker triggered a similar alert only once in the last 180 days (2026-10-30, +6.3%), indicating such single-day surges are infrequent for this name and do not yet form a recognizable pattern."
+    }
   }
 ]
