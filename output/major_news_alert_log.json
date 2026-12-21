@@ -24804,5 +24804,46 @@
       "look_out": "Without a named catalyst, the key risk is mean-reversion if the move lacks fundamental follow-through; watch whether the +6.4% gain holds at the close and whether volume confirms conviction.",
       "memory": "Per our own tracking, this ticker has triggered the same alert twice in the last 180 days, most recently 2026-09-22 (+5.3%), and four other Biotechnology names have also triggered in the same window — suggesting this name experiences repeated episodic spikes rather than a single structural re-rating."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T03:46:57.616129+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7013.T",
+      "company": "Ihi Corp.",
+      "pct": 9.006017846026149,
+      "last": 2626.5,
+      "prev": 2409.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "7011.T",
+        "company": "Mitsubishi Heavy Ind., Ltd.",
+        "pct": 7.526881720430101
+      },
+      {
+        "ticker": "6954.T",
+        "company": "Fanuc Corp.",
+        "pct": 5.79885753851479
+      },
+      {
+        "ticker": "5333.T",
+        "company": "Ngk Insulators, Ltd.",
+        "pct": 2.8133529288263626
+      }
+    ],
+    "analysis": {
+      "business_model": "Ihi Corp. designs and manufactures precision power press machines (stamping/transfer presses) and related automation equipment, with revenue concentrated in serving automotive body-in-white factories.",
+      "sentiment": "Bullish - broad sector-wide rally across Japanese industrial machinery peers",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) is stated in the available data; the move appears driven by sector-wide flows, with Mitsubishi Heavy +7.5%, Fanuc +5.8%, and NGK Insulators +2.8% rallying simultaneously.",
+      "read_across": "The simultaneous multi-name rally across Mitsubishi Heavy, Fanuc, and NGK Insulators alongside Ihi points to a broad bid in Japanese Specialty Industrial Machinery rather than an idiosyncratic Ihi-specific event, suggesting a sector-level driver (possibly defense/industrial policy or weakness in the yen).",
+      "look_out": "With no named catalyst, watch for follow-through vs. fade on subsequent sessions; a one-day sector pop without a clear driver risks reversal if broader risk appetite cools.",
+      "memory": "This ticker triggered the same alert once in the last 180 days (2026-12-21, +6.2%), and 4 other names in the Specialty Industrial Machinery group also triggered it in the same window, indicating episodic sector-wide moves rather than a new sustained regime change for this small-cap name."
+    }
   }
 ]
