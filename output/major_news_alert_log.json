@@ -24763,5 +24763,46 @@
       "look_out": "With no named fundamental catalyst, the key follow-through risk is whether this gain holds into the close or fades as a one-day flow event; the repeat nature of similar spikes (3x in 180 days) raises the odds of no sustained trend.",
       "memory": "This ticker has triggered the same alert 3 times in the last 180 days, most recently on 2026-12-21 with a +7.9% intraday move of similar magnitude, indicating a recurring pattern of sharp single-day spikes without a consistent follow-through narrative."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T03:16:26.112983+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "2269.HK",
+      "company": "WuXi Biologics",
+      "pct": 6.365161269607333,
+      "last": 50.79999923706055,
+      "prev": 47.7599983215332,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "INCY",
+        "company": "Incyte",
+        "pct": -0.8533306277645814
+      },
+      {
+        "ticker": "VRTX",
+        "company": "Vertex Pharmaceuticals",
+        "pct": -0.6416113882700247
+      },
+      {
+        "ticker": "REGN",
+        "company": "Regeneron Pharmaceuticals",
+        "pct": 0.6036859578594456
+      }
+    ],
+    "analysis": {
+      "business_model": "WuXi Biologics is a contract research, development, and manufacturing organization (CRDMO) that provides end-to-end services for biologic drug development and production, generating revenue from pharmaceutical clients rather than selling its own drugs.",
+      "sentiment": "Bullish - sharp 6.4% intraday gain with no named catalyst identified",
+      "why_moved": "No specific news story or catalyst was identified; the move appears to be a price-only event. The +6.4% intraday pop (from 47.76 to 50.80 HKD) occurred without a corresponding broad biotech rally, as peers were largely flat to slightly negative.",
+      "read_across": "Peers showed no parallel momentum — Incyte -0.9%, Vertex -0.6%, Regeneron +0.6% — indicating the move is idiosyncratic to WuXi Biologics rather than a sector-wide flow event.",
+      "look_out": "Without a named catalyst, the key risk is mean-reversion if the move lacks fundamental follow-through; watch whether the +6.4% gain holds at the close and whether volume confirms conviction.",
+      "memory": "Per our own tracking, this ticker has triggered the same alert twice in the last 180 days, most recently 2026-09-22 (+5.3%), and four other Biotechnology names have also triggered in the same window — suggesting this name experiences repeated episodic spikes rather than a single structural re-rating."
+    }
   }
 ]
