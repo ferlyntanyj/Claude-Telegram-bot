@@ -123,9 +123,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:3008.TW": {
-      "last_alert_utc": "2026-12-18T04:03:26.161877+00:00",
-      "last_move_pct": -6.191588785046731,
-      "last_move_asof": "2026-12-18"
+      "last_alert_utc": "2026-12-21T02:45:00.463801+00:00",
+      "last_move_pct": 6.823821339950364,
+      "last_move_asof": "2026-12-21"
     },
     "single:6920.T": {
       "last_alert_utc": "2026-10-28T04:49:37.320493+00:00",
@@ -393,9 +393,9 @@
       "last_move_pct": 8.226696587981564
     },
     "single:2308.TW": {
-      "last_alert_utc": "2026-10-05T03:05:21.240871+00:00",
-      "last_move_pct": 6.10079575596818,
-      "last_move_asof": "2026-10-05"
+      "last_alert_utc": "2026-12-21T02:44:59.776400+00:00",
+      "last_move_pct": 6.666666666666665,
+      "last_move_asof": "2026-12-21"
     },
     "single:2269.HK": {
       "last_alert_utc": "2026-09-22T01:34:58.909465+00:00",
@@ -553,8 +553,9 @@
       "last_move_pct": 7.443557844017135
     },
     "sector:internet content information": {
-      "last_alert_utc": "2026-09-21T14:24:45.443761+00:00",
-      "last_move_pct": 2.308073011999756
+      "last_alert_utc": "2026-12-21T02:45:01.169271+00:00",
+      "last_move_pct": 2.5312502012450278,
+      "last_move_asof": "2026-12-21"
     },
     "single:GLW": {
       "last_alert_utc": "2026-09-21T14:32:23.604301+00:00",
@@ -1633,7 +1634,7 @@
       "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T02:30:41.449864+00:00",
+  "last_run_utc": "2026-12-21T02:42:39.972700+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1697,9 +1698,6 @@
     },
     "single:ADI": {
       "last_attempt_utc": "2026-12-17T20:18:46.472780+00:00"
-    },
-    "sector:internet content information": {
-      "last_attempt_utc": "2026-10-30T18:48:23.166905+00:00"
     },
     "single:CRL": {
       "last_attempt_utc": "2026-12-16T19:47:49.530387+00:00"
@@ -1793,9 +1791,6 @@
     },
     "single:2501.T": {
       "last_attempt_utc": "2026-11-13T05:02:55.461340+00:00"
-    },
-    "single:2308.TW": {
-      "last_attempt_utc": "2026-12-18T01:16:28.918943+00:00"
     },
     "single:2327.TW": {
       "last_attempt_utc": "2026-12-16T01:31:32.941403+00:00"
@@ -2092,7 +2087,7 @@
       "last_attempt_utc": "2026-12-18T01:17:58.425082+00:00"
     },
     "single:2454.TW": {
-      "last_attempt_utc": "2026-12-16T04:01:37.001883+00:00"
+      "last_attempt_utc": "2026-12-21T02:43:36.385034+00:00"
     },
     "single:034020.KS": {
       "last_attempt_utc": "2026-12-07T00:18:33.714688+00:00"

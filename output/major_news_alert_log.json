@@ -24599,5 +24599,128 @@
       "look_out": "Watch for follow-through in the broader Computer Hardware group over subsequent sessions; without a named catalyst, the move carries elevated fade risk if sector-wide flows reverse.",
       "memory": "This ticker triggered the same alert 2x in the last 180 days, most recently 2026-12-21 (+7.3%), and 11 other Computer Hardware names also triggered in the same window, suggesting a recurring pattern of sector-wide momentum spikes rather than isolated shocks."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T02:45:01.179907+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2308.TW",
+      "company": "Delta Electronics",
+      "pct": 6.666666666666665,
+      "last": 1120.0,
+      "prev": 1050.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 6.823821339950364
+      },
+      {
+        "ticker": "3481.TW",
+        "company": "InnoLux",
+        "pct": 5.4574602773976855
+      },
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": 3.0456852791878264
+      }
+    ],
+    "analysis": {
+      "business_model": "Delta Electronics designs and manufactures power management solutions (server power supplies, industrial drives, and energy storage systems) and provides electronics manufacturing services (EMS) for global customers.",
+      "sentiment": "Bullish - broad sector-wide rally across multiple electronic components peers",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade, regulatory action) is identified in the available data; this is a price-move-only alert. The simultaneous gains across Largan (+6.8%), InnoLux (+5.5%), and Nan Ya Plastics (+3.0%) point to a sector-wide flow in electronic components rather than a company-specific trigger.",
+      "read_across": "The breadth of the move across at least four electronic component names suggests a sector-level bid (possibly thematic or flow-driven) rather than idiosyncratic news, supporting the notion that the entire electronic components group is receiving buying pressure.",
+      "look_out": "With no identifiable fundamental catalyst, watch whether the sector-wide move holds into the next session or fades, and monitor if a clarifying news catalyst (macro data, policy, or a large order) emerges to validate the move.",
+      "memory": "This ticker has triggered the same alert 3x in our tracking over the last 180 days, most recently 2026-10-05 (+6.1%), and 10 other electronic components names have also triggered in the same window — indicating this is a recurring pattern of sector-wide intraday rallies in this group rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:45:01.179921+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3008.TW",
+      "company": "Largan",
+      "pct": 6.823821339950364,
+      "last": 4305.0,
+      "prev": 4030.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 6.666666666666665
+      },
+      {
+        "ticker": "3481.TW",
+        "company": "InnoLux",
+        "pct": 5.4574602773976855
+      },
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": 3.0456852791878264
+      }
+    ],
+    "analysis": {
+      "business_model": "Largan is a precision optics manufacturer specializing in camera lenses and optical modules, primarily serving the smartphone and consumer electronics supply chain.",
+      "sentiment": "Bullish - broad Electronic Components sector strength with no single catalyst",
+      "why_moved": "No specific catalyst is identified; the move is a price action signal only. The broad participation of peers (Delta Electronics +6.7%, InnoLux +5.5%, Nan Ya Plastics +3.0%) suggests a sector-wide flow or macro driver rather than a company-specific event.",
+      "read_across": "The simultaneous strength across multiple Electronic Components names points to a sector-level rotation or demand signal from electronics supply chains, benefiting the entire group.",
+      "look_out": "Watch whether the broader Electronic Components group sustains gains beyond this session or reverts, as the absence of a single identifiable catalyst makes a one-day spike more likely.",
+      "memory": "Largan has triggered this alert 5 times in the last 180 days, most recently on 2026-12-18 with a -6.2% move, and 10 other names in the Electronic Components group have also triggered it in the same window, indicating elevated volatility and repeated two-way moves across the sector."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:45:01.179924+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "1024.HK",
+      "company": "Kuaishou",
+      "pct": 7.879926497295542,
+      "last": 23.0,
+      "prev": 21.31999969482422,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "9888.HK",
+        "company": "Baidu",
+        "pct": 2.657804740604064
+      },
+      {
+        "ticker": "0700.HK",
+        "company": "Tencent Holdings Limited",
+        "pct": 2.4046956618859916
+      },
+      {
+        "ticker": "6098.T",
+        "company": "Recruit Holdings Co., Ltd.",
+        "pct": -0.21084337349397408
+      }
+    ],
+    "analysis": {
+      "business_model": "Kuaishou is a Chinese short-video and live-streaming platform that monetizes through online marketing, live-streaming virtual gifts, and e-commerce transactions on its app.",
+      "sentiment": "Bullish - China internet content sector moving in broad sympathy",
+      "why_moved": "No specific catalyst identified; this is a price-move-only alert with no headline news, earnings, or corporate event cited. The move appears sector-driven, as Baidu and Tencent also posted meaningful gains on the same session.",
+      "read_across": "Baidu (+2.7%) and Tencent (+2.4%) confirming a broad China internet content & information sector rotation, while Recruit Holdings (-0.2%) trades flat, suggesting the flow is China-specific rather than a global content-platform theme.",
+      "look_out": "With no identifiable catalyst, sustainability depends on whether sector-wide capital inflows into China internet names persist; watch if the move holds on the close and whether volume supports follow-through beyond a single-session pop.",
+      "memory": "This ticker has triggered this same alert 2x in our tracking over the last 180 days, most recently on 2026-12-21 (+6.5%), and 4 other names in the Internet Content & Information group have also triggered it in the same window, indicating this is a recurring pattern of sharp single-day pops in the group rather than a one-off event."
+    }
   }
 ]
