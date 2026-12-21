@@ -24722,5 +24722,46 @@
       "look_out": "With no identifiable catalyst, sustainability depends on whether sector-wide capital inflows into China internet names persist; watch if the move holds on the close and whether volume supports follow-through beyond a single-session pop.",
       "memory": "This ticker has triggered this same alert 2x in our tracking over the last 180 days, most recently on 2026-12-21 (+6.5%), and 4 other names in the Internet Content & Information group have also triggered it in the same window, indicating this is a recurring pattern of sharp single-day pops in the group rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T02:46:48.208315+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "1024.HK",
+      "company": "Kuaishou",
+      "pct": 8.255160666391115,
+      "last": 23.079999923706055,
+      "prev": 21.31999969482422,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "9888.HK",
+        "company": "Baidu",
+        "pct": 2.9069767073447217
+      },
+      {
+        "ticker": "9999.HK",
+        "company": "NetEase",
+        "pct": 2.469883194888922
+      },
+      {
+        "ticker": "0700.HK",
+        "company": "Tencent Holdings Limited",
+        "pct": 2.346041055718473
+      }
+    ],
+    "analysis": {
+      "business_model": "Kuaishou is a Chinese short-video and live-streaming platform whose core revenue comes from online marketing (advertising) and live-commerce/e-commerce transactions on its app.",
+      "sentiment": "Bullish - broad China tech sector rally lifting the entire peer group",
+      "why_moved": "No specific catalyst is identified; the source flags this as a price-move-only alert. The move coincides with a synchronized gain across major China internet names (Baidu +2.9%, NetEase +2.5%, Tencent +2.3%), pointing to a sector-wide flow rather than a company-specific event.",
+      "read_across": "The simultaneous bid in Baidu, NetEase, and Tencent confirms a broad rotation into the China large-cap internet complex, suggesting the driver is macro or fund-flow related rather than idiosyncratic to any single name.",
+      "look_out": "With no named fundamental catalyst, the key follow-through risk is whether this gain holds into the close or fades as a one-day flow event; the repeat nature of similar spikes (3x in 180 days) raises the odds of no sustained trend.",
+      "memory": "This ticker has triggered the same alert 3 times in the last 180 days, most recently on 2026-12-21 with a +7.9% intraday move of similar magnitude, indicating a recurring pattern of sharp single-day spikes without a consistent follow-through narrative."
+    }
   }
 ]

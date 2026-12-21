@@ -1632,9 +1632,14 @@
       "last_alert_utc": "2026-12-21T02:32:32.393087+00:00",
       "last_move_pct": 6.185278477469924,
       "last_move_asof": "2026-12-21"
+    },
+    "sector:greater china communication services": {
+      "last_alert_utc": "2026-12-21T02:46:48.197602+00:00",
+      "last_move_pct": 2.4079621253036976,
+      "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T02:42:39.972700+00:00",
+  "last_run_utc": "2026-12-21T02:45:35.140529+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
