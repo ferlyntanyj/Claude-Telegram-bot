@@ -24476,5 +24476,128 @@
       "look_out": "Watch whether the broader Taiwan tech bid follows through into the next session, and whether any macro or policy catalyst (e.g., tariff, subsidy, or AI-infrastructure demand signal) emerges to confirm or reverse the move.",
       "memory": "Realtek has triggered this alert 2x in the last 180 days per our tracking, most recently on 2026-12-21 with a +9.8% move, indicating this name is prone to sharp single-day spikes that may not always be followed by sustained trend."
     }
+  },
+  {
+    "alert_utc": "2026-12-21T02:32:33.457410+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7012.T",
+      "company": "Kawasaki Heavy Ind., Ltd.",
+      "pct": 6.185278477469924,
+      "last": 1897.0,
+      "prev": 1786.5,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "8031.T",
+        "company": "Mitsui & Co., Ltd.",
+        "pct": 3.8932633420822427
+      },
+      {
+        "ticker": "6501.T",
+        "company": "Hitachi, Ltd.",
+        "pct": 3.744067498681658
+      },
+      {
+        "ticker": "HON",
+        "company": "Honeywell Technologies",
+        "pct": 2.889963987160016
+      }
+    ],
+    "analysis": {
+      "business_model": "Kawasaki Heavy Industries is a Japanese industrial conglomerate whose core revenue drivers include shipbuilding, railway rolling stock, jet engine production, and heavy machinery.",
+      "sentiment": "Bullish - broad intraday rally across peers confirms sector-wide upside",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) is identified in the provided text; the move is described as price-only. The +6.2% intraday pop from 1786.50 to 1897.00 JPY coincides with meaningful gains in Mitsui (+3.9%), Hitachi (+3.7%), and Honeywell (+2.9%), pointing to a sector or sentiment-driven flow rather than an idiosyncratic corporate event.",
+      "read_across": "The simultaneous strength in trading houses (Mitsui), industrial conglomerates (Hitachi), and Western aerospace/industrial peers (Honeywell) suggests a broad risk-on or sector rotation into Japanese industrials and related global supply chains rather than a single-name event.",
+      "look_out": "With no named catalyst, the key question is whether follow-through volume or a subsequent news release appears; absence of one would raise the risk of a full or partial round-trip on the next session.",
+      "memory": "No clear historical parallel comes to mind."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:32:33.457426+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 9.95732574679944,
+      "last": 773.0,
+      "prev": 703.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "6723.T",
+        "company": "Renesas Electronics Corp.",
+        "pct": -8.159428463996987
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": 5.371900826446274
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": 4.372623574144496
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek is a fabless semiconductor company whose core revenue comes from network interface chips (Ethernet and Wi-Fi controllers), audio codecs, and power management ICs, primarily for PC and consumer electronics manufacturers.",
+      "sentiment": "Bullish - no identifiable catalyst, price-driven surge",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) is stated in the available data; this is a price-only move of +10.0% intraday. Peers are mixed (Reneses -8.2%, MediaTek +5.4%, ASE +4.4%), suggesting the move may be idiosyncratic or driven by sector rotation rather than a uniform group catalyst.",
+      "read_across": "The mixed peer moves — Renesas sharply lower while MediaTek and ASE are modestly higher — argue against a broad semiconductor sector catalyst and point toward a Realtek-specific or sub-segment (connectivity/PC-related) flow. Watch whether MediaTek's +5.4% follows through, as it could signal a PC/SoC connectivity theme.",
+      "look_out": "With no stated catalyst, the key follow-through risk is whether the +10% holds at close; the fact that peers are diverging makes a sustainable sector-wide move less likely unless a catalyst surfaces. Monitor for any same-day analyst notes or volume data that could explain the spike.",
+      "memory": "Our own tracking shows this same ticker triggered this +10% alert 3 times in the last 180 days, most recently on 2026-12-21, and 12 other names in the Semiconductors group have also triggered similar alerts in the same window — indicating elevated volatility and repeated sharp moves across the group rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-21T02:32:33.457431+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2395.TW",
+      "company": "Advantech",
+      "pct": 8.376288659793808,
+      "last": 841.0,
+      "prev": 776.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2357.TW",
+        "company": "Asus",
+        "pct": 4.557291666666674
+      },
+      {
+        "ticker": "4938.TW",
+        "company": "Pegatron",
+        "pct": 3.510897795945467
+      },
+      {
+        "ticker": "6669.TW",
+        "company": "Wiwynn",
+        "pct": 3.4375000000000044
+      }
+    ],
+    "analysis": {
+      "business_model": "Advantech is a provider of industrial IoT, embedded computing, and AI edge computing hardware, serving industries such as manufacturing, logistics, and smart infrastructure.",
+      "sentiment": "Bullish - broad computer hardware sector rally with no single named catalyst",
+      "why_moved": "No specific catalyst is identified; the move appears to be a sector-wide flow-driven rally across the computer hardware group rather than an Advantech-specific event.",
+      "read_across": "Peers Asus (+4.6%), Pegatron (+3.5%), and Wiwynn (+3.4%) all advanced meaningfully simultaneously, indicating a group-level rotation or liquidity event rather than idiosyncratic news.",
+      "look_out": "Watch for follow-through in the broader Computer Hardware group over subsequent sessions; without a named catalyst, the move carries elevated fade risk if sector-wide flows reverse.",
+      "memory": "This ticker triggered the same alert 2x in the last 180 days, most recently 2026-12-21 (+7.3%), and 11 other Computer Hardware names also triggered in the same window, suggesting a recurring pattern of sector-wide momentum spikes rather than isolated shocks."
+    }
   }
 ]

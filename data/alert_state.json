@@ -236,9 +236,9 @@
       "last_move_pct": -5.953488372093019
     },
     "sector:semiconductors": {
-      "last_alert_utc": "2026-10-30T14:04:10.654052+00:00",
-      "last_move_pct": -3.2795542977497982,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-21T02:32:32.921374+00:00",
+      "last_move_pct": 2.768166089965396,
+      "last_move_asof": "2026-12-21"
     },
     "sector:semiconductor equipment materials": {
       "last_alert_utc": "2026-10-30T14:32:49.275826+00:00",
@@ -599,9 +599,9 @@
       "last_move_pct": 5.022536225237184
     },
     "sector:computer hardware": {
-      "last_alert_utc": "2026-10-30T14:04:11.893611+00:00",
-      "last_move_pct": -5.9320405556852025,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-21T02:32:33.443366+00:00",
+      "last_move_pct": 2.370933193908009,
+      "last_move_asof": "2026-12-21"
     },
     "single:CRWD": {
       "last_alert_utc": "2026-12-18T14:50:10.114180+00:00",
@@ -1626,9 +1626,14 @@
       "last_alert_utc": "2026-12-21T02:17:41.838393+00:00",
       "last_move_pct": 2.4538696562176665,
       "last_move_asof": "2026-12-21"
+    },
+    "single:7012.T": {
+      "last_alert_utc": "2026-12-21T02:32:32.393087+00:00",
+      "last_move_pct": 6.185278477469924,
+      "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-21T02:15:35.074842+00:00",
+  "last_run_utc": "2026-12-21T02:30:41.449864+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3511,9 +3516,6 @@
     "single:9502.T": {
       "last_attempt_utc": "2026-11-06T05:15:34.544059+00:00"
     },
-    "single:7012.T": {
-      "last_attempt_utc": "2026-11-27T05:53:03.339911+00:00"
-    },
     "single:7186.T": {
       "last_attempt_utc": "2026-11-06T05:17:54.783303+00:00"
     },
@@ -4449,9 +4451,6 @@
     },
     "premarket:FDS": {
       "last_attempt_utc": "2026-12-17T12:31:51.245380+00:00"
-    },
-    "sector:computer hardware": {
-      "last_attempt_utc": "2026-12-18T04:03:24.877842+00:00"
     },
     "sector:travel services": {
       "last_attempt_utc": "2026-12-18T19:47:45.347063+00:00"
