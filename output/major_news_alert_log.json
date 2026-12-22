@@ -26434,5 +26434,87 @@
       "look_out": "Without a clear catalyst, the key risk is that this moves as a non-fundamental flow reversal — watch whether auto names can sustain gains over the next few sessions or fade once easy flow is exhausted. Any upcoming earnings or guidance from major OEMs will be the first hard test of whether fundamentals are catching up to the price move.",
       "memory": "Our own tracking shows 4 other names in the Auto Manufacturers group have also triggered this alert within the last 180 days, indicating sector-wide rallies in this complex are a recurring pattern over the past six months rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T08:32:27.792780+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "DTG.DE",
+      "company": "Daimler Truck",
+      "pct": 7.107168910876238,
+      "last": 47.16999816894531,
+      "prev": 44.040000915527344,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "000425.SZ",
+        "company": "XCMG Construction Machinery",
+        "pct": 2.5641078544558438
+      },
+      {
+        "ticker": "CAT",
+        "company": "Caterpillar Inc.",
+        "pct": 1.8087614215823722
+      },
+      {
+        "ticker": "6305.T",
+        "company": "Hitachi Const. Mach. Co., Ltd.",
+        "pct": 1.413705085411343
+      }
+    ],
+    "analysis": {
+      "business_model": "Daimler Truck designs, manufactures, and sells commercial vehicles including heavy trucks, buses, and related powertrain components, primarily for freight and passenger transport.",
+      "sentiment": "Bullish - strong single-day gain with broad peer sympathy across heavy equipment",
+      "why_moved": "No specific catalyst is identified; the source is price data only with no accompanying news story. The move appears to be a sector-wide bid in commercial vehicles and heavy machinery, with peers also advancing modestly.",
+      "read_across": "Peers participated broadly but with smaller magnitudes — XCMG +2.6%, Caterpillar +1.8%, Hitachi Construction Machinery +1.4% — suggesting a sector rotation or flow-driven bid rather than a company-specific fundamental event.",
+      "look_out": "Without an identifiable catalyst, follow-through risk is elevated; watch whether peer gains persist into the next session or revert, which would confirm or refute a durable sector bid.",
+      "memory": "Our tracking shows this same alert triggered once in the prior 180 days on 2026-12-21 (+6.6%), meaning a near-identical-sized intraday spike occurred roughly a week earlier in the same environment, suggesting potential event clustering or repetitive flow patterns rather than a one-off."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T08:32:27.792791+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "PAH3.DE",
+      "company": "Porsche SE",
+      "pct": 6.733707702961023,
+      "last": 24.40999984741211,
+      "prev": 22.8700008392334,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "VOW3.DE",
+        "company": "Volkswagen Group",
+        "pct": 5.5538550623396965
+      },
+      {
+        "ticker": "MBG.DE",
+        "company": "Mercedes-Benz Group",
+        "pct": 5.45232125326951
+      },
+      {
+        "ticker": "BMW.DE",
+        "company": "BMW",
+        "pct": 4.817218398908896
+      }
+    ],
+    "analysis": {
+      "business_model": "Porsche SE is a holding company whose primary revenue drivers are its equity stakes in Porsche AG and Volkswagen Group, along with direct vehicle sales and asset management.",
+      "sentiment": "Bullish - broad German auto sector rally with no idiosyncratic trigger",
+      "why_moved": "No specific catalyst was identified; this is a price move only. Porsche SE led a broad rally across German auto manufacturers, with VW, Mercedes-Benz, and BMW all up 5%+ intraday, suggesting sector-wide buying flows rather than a company-specific event.",
+      "read_across": "The move is clearly sector-wide rather than idiosyncratic: Volkswagen (+5.6%), Mercedes-Benz (+5.5%), and BMW (+4.8%) all posted similar gains, indicating a systematic or flow-driven bid across the entire German auto manufacturing group.",
+      "look_out": "Watch whether the move follows through on the next session or fades as an intraday flow artifact, and whether a specific macro or policy catalyst (e.g., tariff, EV subsidy, or sector-wide upgrade cycle) emerges to explain the coordinated rise.",
+      "memory": "In our own tracking, this ticker has triggered this alert only 1x over the last 180 days (2026-12-22, +6.1%), making this a relatively rare event. However, 4 other names in the Auto Manufacturers group have also triggered in the same window, consistent with episodic sector-wide moves rather than isolated single-name shocks."
+    }
   }
 ]
