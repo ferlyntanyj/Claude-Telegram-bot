@@ -964,9 +964,9 @@
       "last_move_asof": "2026-09-30"
     },
     "single:006400.KS": {
-      "last_alert_utc": "2026-10-06T04:22:40.738558+00:00",
-      "last_move_pct": 7.372400756143671,
-      "last_move_asof": "2026-10-06"
+      "last_alert_utc": "2026-12-22T02:02:13.271601+00:00",
+      "last_move_pct": -6.063829787234043,
+      "last_move_asof": "2026-12-22"
     },
     "premarket:HSIC": {
       "last_alert_utc": "2026-10-06T08:55:00.359600+00:00",
@@ -1704,7 +1704,7 @@
       "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-22T01:53:03.866566+00:00",
+  "last_run_utc": "2026-12-22T02:00:45.823073+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2113,9 +2113,6 @@
     },
     "single:688256.SS": {
       "last_attempt_utc": "2026-12-01T06:01:47.447426+00:00"
-    },
-    "single:006400.KS": {
-      "last_attempt_utc": "2026-12-14T05:17:11.956426+00:00"
     },
     "single:002916.SZ": {
       "last_attempt_utc": "2026-12-07T05:32:52.093645+00:00"

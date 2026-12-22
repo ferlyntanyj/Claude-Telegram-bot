@@ -25860,5 +25860,46 @@
       "look_out": "With no identifiable catalyst, watch for follow-through or reversal on the next session to determine whether this is a one-day spike or the start of a sustained move. The frequency of similar alerts across the group (19 names in 180 days) suggests elevated volatility rather than a single structural shift.",
       "memory": "This ticker has triggered the same alert 4 times in the last 180 days, most recently on 2026-12-21 (+10.0%), indicating a pattern of repeated sharp moves rather than a single isolated event. 19 other names in the Semiconductors group have also triggered this alert in the same window, pointing to a sector-wide volatility regime."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T02:02:13.284189+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "006400.KS",
+      "company": "Samsung SDI",
+      "pct": -6.063829787234043,
+      "last": 441500.0,
+      "prev": 470000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "6503.T",
+        "company": "Mitsubishi Electric Corp.",
+        "pct": 3.847648659152747
+      },
+      {
+        "ticker": "267260.KS",
+        "company": "HD Hyundai Electric",
+        "pct": -2.4518388791593737
+      },
+      {
+        "ticker": "6504.T",
+        "company": "Fuji Electric Co., Ltd.",
+        "pct": 2.192108409724991
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung SDI designs and manufactures lithium-ion batteries and polycarbonate resins, with EV traction batteries and energy-storage systems as its primary revenue driver.",
+      "sentiment": "Bearish - 6.1% drop with no identifiable news catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade/downgrade, or regulatory action) is stated in the available information. The move appears to be a stock-specific or Korea-specific price action, as Japanese electrical-equipment peers moved in the opposite direction on the same day.",
+      "read_across": "The divergence is notable: Japanese peers Mitsubishi Electric (+3.8%) and Fuji Electric (+2.2%) rallied while Korean peers Samsung SDI (-6.1%) and HD Hyundai Electric (-2.5%) sold off, suggesting a Korea-specific or stock-specific factor rather than a broad sector headwind.",
+      "look_out": "Watch whether HD Hyundai Electric's -2.5% slip broadens across other Korean electrical-equipment names, or whether the Japanese bid represents a relative-rotation into Tokyo-listed alternatives. Follow-through on the next session will clarify if this was a one-day outlier or the start of a Korea-specific de-rating.",
+      "memory": "This ticker triggered the same alert once in the last 180 days (2026-10-06, +7.4%), and six other names in the Electrical Equipment & Parts group have also hit the threshold over that window, indicating this is a moderate-frequency event within the group rather than an unprecedented shock."
+    }
   }
 ]
