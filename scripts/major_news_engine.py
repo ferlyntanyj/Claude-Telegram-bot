@@ -32,7 +32,7 @@ Every alert therefore carries: headline, key (cooldown), metric_pct (the
 number should_alert()/cooldown compares against), market_name, primary
 ({ticker, company, pct, last, prev, currency}), peers (up to
 MAX_DISPLAY_PEERS {ticker, company, pct} dicts), and -- once write_analysis()
-runs -- analysis ({sentiment, why_moved, read_across, look_out, memory}).
+runs -- analysis ({sentiment, why_moved, read_across, memory}).
 write_analysis() is the ONLY LLM (Groq) call left anywhere in the pipeline,
 once per qualifying alert -- infer_peers() and its sector-keyword prefilter
 are gone, which also removes the root cause behind a prior bug where
@@ -776,17 +776,69 @@ def _historical_move_fact(ticker, industry, watchlist, cfg):
 
 
 # ---------------------------------------------------------------------------
-# Structured analysis write-up (Groq) -- six named sections rather than one
+# Structured analysis write-up (Groq) -- five named sections rather than one
 # blob, so the Telegram render can lay them out under fixed headers.
+# (Was six until "look_out" was dropped 2026-12-23 per user request to save
+# tokens -- it was the least load-bearing field, a generic forward-looking
+# line, while why_moved/read_across/memory are what readers actually use.)
 # ---------------------------------------------------------------------------
 _ANALYSIS_UNAVAILABLE = "(unavailable — LLM call failed; see logs.)"
 _NO_MEMORY = "No clear historical parallel comes to mind."
-_ANALYSIS_FIELDS = ("business_model", "sentiment", "why_moved", "read_across", "look_out", "memory")
+_ANALYSIS_FIELDS = ("business_model", "sentiment", "why_moved", "read_across", "memory")
+
+
+def _gather_industry_peer_context(alert, cfg):
+    """A few extra, free (non-Groq) Google News fetches beyond the one
+    headline that triggered the alert: the primary mover's own industry
+    (to catch a macro/policy story -- a government bill, tariff, rate
+    decision -- that explains the move but would never turn up searching
+    just the company's own name) and each displayed peer's own name (to
+    catch a competitor's product launch, earnings beat/miss, or
+    stronger/weaker guidance that reads across to the primary mover).
+    Added 2026-12-23 per user feedback: a real alert's why_moved missed
+    that the actual driver was a US bill hitting the whole industry, and
+    the user asked specifically that peers' own news be checked too, not
+    just the primary company's. Runs for every alert type now (previously
+    sector-only); cost is a handful of free HTTP fetches, not Groq tokens,
+    so it doesn't touch LLM_ANALYSIS_MAX_TOKENS's budget, only the
+    prompt's own input size. Returns "" if nothing new turns up."""
+    primary = alert["primary"]
+    seen_titles = {_norm(alert["headline"]["title"])}
+    lines = []
+
+    industry = alert.get("industry")
+    industry_query = f"{industry} stocks" if industry else None
+    if industry_query:
+        locale = _locale_for_ticker(primary["ticker"], cfg)
+        for r in gather_related_headlines(industry_query, cfg, max_results=3, locale=locale):
+            key = _norm(r["title"])
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+            lines.append(f'- "{r["title"]}" ({r["source"]}) [industry-wide]')
+
+    for p in alert["peers"]:
+        peer_locale = _locale_for_ticker(p["ticker"], cfg)
+        for r in gather_related_headlines(p["company"], cfg, max_results=1, locale=peer_locale):
+            key = _norm(r["title"])
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+            lines.append(f'- "{r["title"]}" ({r["source"]}) [peer: {p["company"]}]')
+
+    if not lines:
+        return ""
+    return (
+        "\nOther recent coverage (industry-wide and peers) -- check this for an "
+        "industry-wide driver (policy, tariff, macro data) or a peer's own news "
+        "(competitor product launch, earnings, guidance) that explains or reads "
+        f"across to this move:\n{chr(10).join(lines)}\n"
+    )
 
 
 def write_analysis(alert, cfg):
-    """Returns {business_model, sentiment, why_moved, read_across, look_out,
-    memory}, all strings. On any failure returns the same shape with a clear
+    """Returns {business_model, sentiment, why_moved, read_across, memory},
+    all strings. On any failure returns the same shape with a clear
     unavailable marker in each field rather than raising -- a bad LLM call
     must not drop the alert itself, only degrade its commentary.
 
@@ -796,13 +848,14 @@ def write_analysis(alert, cfg):
     not just the companies that happened to make trusted-source news), so a
     reader often has no idea what the primary mover even does.
 
-    Sector-wide alerts get extra grounding: gather_related_headlines() pulls
-    a handful of other recent headlines about the same story (not just the
-    one that triggered the alert) so the write-up -- especially "memory",
-    which is otherwise just the model's own recall -- has more than one
-    data point to reason from. Single-stock alerts skip this (one extra
-    Google News round-trip per alert isn't worth it when the story is
-    already anchored to one specific, named company)."""
+    Sector-wide alerts get extra same-story grounding: gather_related_
+    headlines() on the triggering headline's own text pulls a handful of
+    other recent headlines about that SAME story (not just the one that
+    triggered the alert) so the write-up -- especially "memory", which is
+    otherwise just the model's own recall -- has more than one data point to
+    reason from. _gather_industry_peer_context() runs for every alert type
+    (see its own docstring) and looks wider: the mover's industry and its
+    peers' own names, not just this one story."""
     headline = alert["headline"]
     primary = alert["primary"]
     peer_desc = "; ".join(
@@ -820,6 +873,7 @@ def write_analysis(alert, cfg):
         if related:
             lines = "\n".join(f'- "{r["title"]}" ({r["source"]})' for r in related)
             context_block = f"\nOther recent coverage of this story:\n{lines}\n"
+    context_block += _gather_industry_peer_context(alert, cfg)
 
     facts_block = ""
     if alert.get("earnings_fact"):
@@ -848,7 +902,7 @@ def write_analysis(alert, cfg):
         f'intraday (last {primary["last"]:.2f} {primary.get("currency") or ""}, '
         f'prior close {primary["prev"]:.2f}).\n'
         f"Peers: {peer_desc}\n\n"
-        "Return ONLY a JSON object with exactly these six string keys. Be specific, no "
+        "Return ONLY a JSON object with exactly these five string keys. Be specific, no "
         "preamble or filler. Ground every claim strictly in the text above -- never invent "
         "events, dates, or figures not present in it.\n"
         "{\n"
@@ -859,13 +913,14 @@ def write_analysis(alert, cfg):
         '12 words, e.g. Bearish - investors reassessing AI capex growth assumptions",\n'
         '  "why_moved": "1-2 sentences on why the price moved. Name a specific catalyst '
         '(earnings, guidance, M&A, up/downgrade, regulatory action) ONLY if explicitly stated '
-        'above (headline, coverage, or known corporate event) -- never say \'reported '
-        'earnings\'/\'beat expectations\' unless literally stated there. If none is given, '
-        'say so plainly and describe price action/sector flows instead",\n'
+        'above -- in the headline, coverage, a known corporate event, OR the industry/peer '
+        'coverage below (an industry-wide driver like a government bill/tariff/macro print, or '
+        'a peer\'s own news -- a competitor product launch, earnings beat/miss, stronger/weaker '
+        'guidance -- that plausibly reads across to this move). Say which of those it is. Never '
+        'say \'reported earnings\'/\'beat expectations\' unless literally stated there. If none '
+        'is given, say so plainly and describe price action/sector flows instead",\n'
         '  "read_across": "1-2 sentences on the read-across for domestic/international peers, '
         'supply chain, or the wider industry",\n'
-        '  "look_out": "1-2 sentences on what to watch next -- an upcoming event, data point, '
-        'or follow-through risk",\n'
         '  "memory": "1-2 sentences: has something like this -- this kind of shock, or this '
         'company/sector under similar pressure -- happened before, and how did it play out. '
         'Lead with the historical tracking data above if given (it\'s real, not a guess) '
@@ -1060,6 +1115,7 @@ def _build_sector_alert(group_label, moves, watchlist, cfg, state, alerts, headl
             "currency": top_move.get("currency"),
         },
         "peers": peers,
+        "industry": industry,
         "median_pct": result["median_pct"],
         "breadth_share_pct": result["breadth_share_pct"],
         "earnings_fact": _recent_earnings_fact(top_ticker, now, cfg),
@@ -1112,6 +1168,7 @@ def run_cycle(cfg):
                 "last": move["last"], "prev": move["prev"], "currency": move.get("currency"),
             },
             "peers": peers,
+            "industry": info["industry"],
             "earnings_fact": _recent_earnings_fact(ticker, now, cfg),
             "memory_fact": _historical_move_fact(ticker, info["industry"], watchlist, cfg),
         })
@@ -1141,6 +1198,7 @@ def run_cycle(cfg):
                     "last": move["last"], "prev": move["prev"], "currency": move.get("currency"),
                 },
                 "peers": peers,
+                "industry": info["industry"],
                 "earnings_fact": _recent_earnings_fact(ticker, now, cfg),
                 "memory_fact": _historical_move_fact(ticker, info["industry"], watchlist, cfg),
             })

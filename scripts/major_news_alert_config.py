@@ -22,8 +22,8 @@ primary mover, a one-line business-model blurb (added 2026-09-18 -- price-
 first detection surfaces far more, and far less familiar, names than
 headline-matching ever did), a "Sentiment" line, an "Analysis" section with
 why-it-moved + industry read-across, up to MAX_DISPLAY_PEERS peer movements,
-a "Look out" forward-looking line, and a "Memory" line recalling a
-historical parallel if the model has one -- see major_news_alert.render_telegram):
+and a "Memory" line recalling a historical parallel if the model has one
+("Look out" dropped 2026-12-23 to save tokens -- see major_news_alert.render_telegram):
   1. Single-stock: any watchlist ticker whose own move clears
      SINGLE_STOCK_MOVE_PCT. Peers shown alongside it come from other
      watchlist names in the same industry (major_news_engine.same_group_peers),
@@ -202,9 +202,10 @@ FAILED_ANALYSIS_RETRY_HOURS = 2.0
 # DeepSeek model is offered on Groq's free tier) gives each pipeline its own
 # separate quota instead.
 LLM_MODEL = "qwen/qwen3.8-27b"
-# The analysis call returns 6 JSON-structured sections (business_model/
-# sentiment/why_moved/read_across/look_out/memory) instead of one blob --
-# more headroom than the old single-paragraph LLM_SIGNIFICANCE_MAX_TOKENS=300.
+# The analysis call returns 5 JSON-structured sections (business_model/
+# sentiment/why_moved/read_across/memory -- "look_out" dropped 2026-12-23)
+# instead of one blob -- more headroom than the old single-paragraph
+# LLM_SIGNIFICANCE_MAX_TOKENS=300.
 # Sector-wide alerts' prompt also grows with related-coverage context
 # (gather_related_headlines), so this has a bit of margin beyond that.
 # Trimmed from 800 -> 500 on 2026-09-22, then 500 -> 350 on 2026-10-30 to

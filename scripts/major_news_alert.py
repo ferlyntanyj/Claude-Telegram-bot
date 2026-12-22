@@ -125,7 +125,6 @@ def render_telegram(alert):
     sentiment = _fmt_sentiment(_markdown_to_telegram_html(analysis.get("sentiment") or "(not available)"))
     why_moved = _markdown_to_telegram_html(analysis.get("why_moved") or "(not available)")
     read_across = _markdown_to_telegram_html(analysis.get("read_across") or "(not available)")
-    look_out = _markdown_to_telegram_html(analysis.get("look_out") or "(not available)")
     memory = _markdown_to_telegram_html(analysis.get("memory") or "(not available)")
 
     return (
@@ -139,8 +138,6 @@ def render_telegram(alert):
         f'<i>Read across the industry:</i> {read_across}\n\n'
         f'<b>Peers movement:</b>\n'
         f'{peers_block}\n\n'
-        f'<b>Look out:</b>\n'
-        f'{look_out}\n\n'
         f'<b>Memory:</b>\n'
         f'{memory}\n'
         f'<i>(recalled from general knowledge -- not verified against a source)</i>\n\n'
