@@ -26270,5 +26270,87 @@
       "look_out": "Watch whether the Communication Equipment group weakness extends to a third consecutive session or stabilizes, and whether any specific catalyst (earnings, guidance revision, or macro data) emerges to explain the flow.",
       "memory": "In our own tracking, this ticker triggered the same alert once in the last 180 days (2026-12-22, -6.9%), and 6 other names in the Communication Equipment group also triggered the alert over the same window, indicating this is a recurring pattern of sharp single-day drops across the group rather than an isolated event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T06:04:45.232550+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "600183.SS",
+      "company": "Shengyi Technology",
+      "pct": -6.36015559521671,
+      "last": 61.099998474121094,
+      "prev": 65.25,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.984639016897079
+      },
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -8.08512950508291
+      },
+      {
+        "ticker": "300408.SZ",
+        "company": "Chaozhou Three-Circle",
+        "pct": -7.0595048282406925
+      }
+    ],
+    "analysis": {
+      "business_model": "Shengyi Technology manufactures copper-clad laminates (CCL) and prepreg materials, which are the base substrate material used in printed circuit boards (PCBs) for electronics and telecom equipment.",
+      "sentiment": "Bearish - broad PCB supply-chain sell-off with no single named catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, regulatory action, or downgrade) is identified in the available data; the headline explicitly notes no news story, indicating a price-move-only alert. The move is best described as a sector-wide decline across electronic components/PCB material names, with Shengyi down 6.4% and multiple peers falling 7–10% simultaneously.",
+      "read_across": "The breadth of the sell-off — Unimicron -10.0%, Shennan Circuits -8.1%, Chaozhou Three-Circle -7.1% — points to a group-wide de-rating in the PCB and CCL supply chain rather than an idiosyncratic issue at Shengyi. This pattern suggests shared demand-side or sentiment pressure across the electronics components complex rather than a firm-specific event.",
+      "look_out": "With no single named catalyst, the key question is whether the next session confirms a sustained sector rotation out of electronic components or whether the move reverses as a one-day flow event. Watch for any follow-through in PCB/material names over the next few sessions to distinguish a sector de-rating from a liquidity-driven flush.",
+      "memory": "Our own tracking shows 15 other names in the Electronic Components group have triggered this same alert within the last 180 days, indicating this is a recurring pattern of broad-based sector selloffs in this group rather than an isolated event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T06:04:45.232567+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "042700.KS",
+      "company": "Hanmi Semiconductor",
+      "pct": -6.173526140155728,
+      "last": 168700.0,
+      "prev": 179800.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "6857.T",
+        "company": "Advantest Corp.",
+        "pct": -4.003336113427858
+      },
+      {
+        "ticker": "KLAC",
+        "company": "KLA Corporation",
+        "pct": -3.7822364618941617
+      },
+      {
+        "ticker": "7735.T",
+        "company": "Screen Holdings Co., Ltd.",
+        "pct": -3.466771323914186
+      }
+    ],
+    "analysis": {
+      "business_model": "Hanmi Semiconductor designs and sells thermocompression (TC) bonding and related equipment used in advanced semiconductor packaging, particularly for high-bandwidth memory (HBM) and other stacked-die applications.",
+      "sentiment": "Bearish - multi-name sector-wide selloff with no single catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade/downgrade, or regulatory action) is stated in the available data. The move appears sector-driven: Hanmi fell 6.2% intraday while multiple peer equipment names declined simultaneously, consistent with broad de-risking across the group rather than a company-specific event.",
+      "read_across": "Advantest (-4.0%), KLA (-3.8%), and Screen Holdings (-3.5%) all fell in tandem, indicating the pressure is hitting the Semiconductor Equipment & Materials cohort broadly rather than isolating to one region or sub-segment, which could reflect a shared macro or sentiment driver such as revised capex expectations across logic and memory customers.",
+      "look_out": "With no named catalyst, watch for follow-through in the next session to distinguish a one-day liquidity or positioning flush from the start of a sustained sector correction; any subsequent guidance or earnings calls from major memory or logic customers that reset volume assumptions would be the most likely near-term driver.",
+      "memory": "Our own tracking shows 9 other names in the Semiconductor Equipment & Materials group triggered the same alert within the last 180 days, indicating this kind of multi-name intraday selloff in the equipment space has recurred frequently over the past half-year and does not necessarily precede a sustained trend."
+    }
   }
 ]
