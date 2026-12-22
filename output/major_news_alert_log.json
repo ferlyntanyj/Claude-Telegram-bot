@@ -27500,5 +27500,128 @@
       "look_out": "Watch whether this intraday move holds at the close and whether the broader Semi Equipment & Materials group continues to underperform on the following session, which would confirm a sustained sector rotation rather than a one-day flush.",
       "memory": "Teradyne has triggered this same alert 5 times in the last 180 days, most recently on 2026-12-22 with a -7.7% move. 10 other names in the Semiconductor Equipment & Materials group have also triggered this alert over the same period, indicating a recurring pattern of sharp intraday drawdowns across this peer set within roughly a six-month window."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T15:18:58.543664+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "WDC",
+      "company": "Western Digital",
+      "pct": -6.595719094717667,
+      "last": 342.2799987792969,
+      "prev": 366.45001220703125,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "SNDK",
+        "company": "Sandisk",
+        "pct": -6.706582618453105
+      },
+      {
+        "ticker": "STX",
+        "company": "Seagate Technology",
+        "pct": -6.578601673457718
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies",
+        "pct": -5.122582544953969
+      }
+    ],
+    "analysis": {
+      "business_model": "Western Digital manufactures hard disk drives and flash-based storage products, serving enterprise data centers and consumer markets as its primary revenue driver.",
+      "sentiment": "Bearish - broad Computer Hardware sector sell-off with no identified catalyst",
+      "why_moved": "No specific news catalyst is identified in the available data; the move is a broad intraday price action shared across the storage and hardware complex. Peers Sandisk (-6.7%), Seagate (-6.6%), and Dell (-5.1%) all declined in tandem, pointing to a sector-wide flow or positioning shift rather than a company-specific event.",
+      "read_across": "The near-uniform magnitude of the decline across SNDK, STX, and DELL suggests the move is sector-level (Computer Hardware) rather than a single-stock or single-supply-chain issue, implying any positioning or sentiment reset applies across the group.",
+      "look_out": "With no catalyst identified, the key follow-through risk is whether the next session confirms or reverses the move; the absence of a news trigger makes it harder to distinguish a one-day flow event from the start of a sustained re-rating.",
+      "memory": "WDC has triggered this same alert 3 times in the last 180 days per our tracking, most recently on 2026-10-30 (-6.4%), and 11 other Computer Hardware names have also triggered it in the same window — indicating this is a recurring pattern of sharp intraday volatility across the group rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T15:18:58.543684+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "VRT",
+      "company": "Vertiv",
+      "pct": -6.454941714601981,
+      "last": 182.48770141601562,
+      "prev": 195.0800018310547,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "6506.T",
+        "company": "Yaskawa Electric Corp.",
+        "pct": 7.846492300171115
+      },
+      {
+        "ticker": "BE",
+        "company": "Bloom Energy",
+        "pct": -4.598520494149572
+      },
+      {
+        "ticker": "003670.KS",
+        "company": "POSCO Future M",
+        "pct": -4.091653027823239
+      }
+    ],
+    "analysis": {
+      "business_model": "Vertiv designs and sells critical power and thermal management infrastructure for data centers, including UPS systems, precision cooling, and rack-level solutions that keep servers and computing hardware running.",
+      "sentiment": "Bearish - no named catalyst, broad sector weakness in electrical equipment group",
+      "why_moved": "No specific catalyst or corporate event is identified in the available information; the -6.5% move appears to be part of a broader price adjustment across the Electrical Equipment & Parts group, with six other names in the group triggering similar alerts within the same window.",
+      "read_across": "Six other names in the Electrical Equipment & Parts group have also triggered this alert over the past 180 days, suggesting a group-wide de-rating rather than an idiosyncratic event. Notably, Yaskawa Electric (+7.8%) is moving in the opposite direction, indicating the selloff is not uniform across the international peer set.",
+      "look_out": "Watch whether the broader Electrical Equipment & Parts group continues to trade as a cohort or if VRT specifically underperforms further, which would suggest a company-specific issue is emerging beneath the surface. The Yaskawa divergence warrants monitoring to determine if this is a regional or style rotation rather than a fundamental sector signal.",
+      "memory": "VRT has triggered this same alert twice in our own tracking over the last 180 days, most recently on 2026-12-22 at -6.0%, indicating a pattern of sharp single-day drawdowns recurring within roughly the same magnitude rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T15:18:58.543688+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CIEN",
+      "company": "Ciena",
+      "pct": -6.566394029382783,
+      "last": 274.28369140625,
+      "prev": 293.55999755859375,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "300308.SZ",
+        "company": "Zhongji Innolight",
+        "pct": -9.908432880057994
+      },
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "LITE",
+        "company": "Lumentum",
+        "pct": -9.19742645351712
+      }
+    ],
+    "analysis": {
+      "business_model": "Ciena designs and sells optical networking equipment and line systems that enable service providers and data center operators to transport high-bandwidth traffic over fiber-optic networks.",
+      "sentiment": "Bearish - sector-wide de-rating across optical networking names",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade/downgrade, or regulatory action) is identified in the available data; the move appears to be a broad sector-wide price correction, with Ciena down -6.6% and multiple optical/communication equipment peers falling in the same range.",
+      "read_across": "The magnitude of moves across Zhongji Innolight (-9.9%), Accton (-9.8%), and Lumentum (-9.2%) alongside Ciena suggests a group-level de-rating in the Communication Equipment sector rather than a single-name issue, implying the entire optical supply chain is under simultaneous pressure.",
+      "look_out": "Watch whether the correction extends into the next session or reverses, and whether any single peer announces a catalyst that retroactively explains the group move; absence of a named trigger increases the risk of follow-through downside if sentiment does not stabilize.",
+      "memory": "Our own tracking shows this alert has fired 4 times for Ciena over the past 180 days, most recently on 2026-12-22 (-6.1%), and 6 other Communication Equipment names have also triggered in the same window — indicating this is a recurring pattern of sharp one-day sectors corrections in this group rather than an isolated event."
+    }
   }
 ]
