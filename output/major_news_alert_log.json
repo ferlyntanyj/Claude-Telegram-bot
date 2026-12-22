@@ -26967,5 +26967,415 @@
       "look_out": "With six other names in the Communication Equipment group having triggered the same alert in the past 180 days, watch whether this episode proves part of a sustained sector re-rating or fades within a day or two without follow-through in volume or additional names.",
       "memory": "CIEN itself has triggered this alert three times in the last 180 days, most recently on 2026-10-30 with a -7.6% intraday move, indicating a pattern of recurring sharp down-legs in this name. The broader group has seen six other names hit the same threshold over the same window, suggesting the Communication Equipment cohort is experiencing elevated volatility rather than an isolated event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989578+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "pct": -7.000832956905145,
+      "last": 469.5899963378906,
+      "prev": 504.94000244140625,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 9.961190168175937
+      },
+      {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "pct": -7.561458722836689
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": -7.01547835019094
+      }
+    ],
+    "analysis": {
+      "business_model": "AMD designs and sells semiconductor products — primarily CPUs (Ryzen, EPYC) and GPUs (Radeon, Instinct) — for data center, gaming, and consumer markets.",
+      "sentiment": "Bearish - no catalyst identified, broad semiconductor sector selloff",
+      "why_moved": "No specific news story or corporate event is identified; the move appears to be a sector-wide selloff with 19 other semiconductor names also triggering alerts. AMD's -7.0% decline tracked closely with Marvell (-7.6%) and MPWR (-7.0%) while Realtek moved opposite at +10.0%.",
+      "read_across": "The broad nature — 19 of the semiconductor group also alerting — suggests a sector-wide repricing rather than an idiosyncratic event. Marvell and MPWR moved in near-lockstep with AMD, reinforcing a group-level flow.",
+      "look_out": "Watch whether the remaining semiconductor names continue to trigger alerts in subsequent sessions, which would confirm a sustained sector rotation versus a one-day flush.",
+      "memory": "This ticker has triggered this alert 4 times in the last 180 days, most recently on 2026-10-30 with a -9.4% move, and 19 other Semiconductors group names have also triggered it in the same window — indicating a recurring pattern of sharp sector-wide drawdowns rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989595+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "pct": -6.377659999508256,
+      "last": 297.4849853515625,
+      "prev": 317.75,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -7.656257221552543
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -6.990006942417537
+      },
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      }
+    ],
+    "analysis": {
+      "business_model": "Applied Materials designs and sells semiconductor manufacturing equipment, including deposition, etch, and thin-film systems used in wafer fabrication, and is one of the largest players in the Semiconductor Equipment & Materials group.",
+      "sentiment": "Bearish - no named catalyst, broad sector-wide selling across all key peers",
+      "why_moved": "No specific catalyst is stated in the available data. The move appears to be a sector-wide price action with all major Semiconductor Equipment & Materials names down in the same session (TER -7.7%, LRCX -7.0%, Hanmi -6.5%).",
+      "read_across": "The breadth of the decline across domestic and international peers (Teradyne, Lam Research, Hanmi Semiconductor) suggests the move is group-wide rather than company-specific, implying a shared driver in semiconductor equipment demand or capex sentiment.",
+      "look_out": "Whether this follows through into a sustained down-trend or reverts quickly, given the same alert has now fired 8 times for AMAT in 180 days and 10 other names in the group.",
+      "memory": "AMAT has triggered this same -6%+ alert 8 times in the last 180 days, most recently on 2026-12-22 (-6.0%), and 10 other names in the Semiconductor Equipment & Materials group have also triggered the alert in the same window, indicating this level of intraday volatility has become recurrent rather than episodic for the group."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989599+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "pct": -6.990006942417537,
+      "last": 177.77000427246094,
+      "prev": 191.1300048828125,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -7.656257221552543
+      },
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -6.377659999508256
+      }
+    ],
+    "analysis": {
+      "business_model": "Lam Research designs and sells semiconductor manufacturing equipment—primarily etch and deposition tools—used by chipmakers to fabricate advanced integrated circuits.",
+      "sentiment": "Bearish - broad semi equipment sector selling off in unison",
+      "why_moved": "No specific catalyst identified; headline confirms price move only with no news story attached. The move is a broad sector-wide event with multiple SEMI equipment names declining 6-8% simultaneously.",
+      "read_across": "Teradyne (-7.7%), Applied Materials (-6.4%), and Hanmi Semiconductor (-6.5%) all moved in tandem, indicating a sector-level de-rating of semiconductor equipment stocks rather than a single-name issue.",
+      "look_out": "With no identifiable catalyst, watch whether the selloff persists into the next session or reverses as a one-day liquidity/flows event; lack of a fundamental trigger makes follow-through uncertain.",
+      "memory": "LRCX has triggered this alert 6 times in our tracking over the last 180 days, most recently 2026-12-22 (-6.3%), and 10 other names in the Semiconductor Equipment & Materials group have also triggered it in the same window—indicating this is a recurring sector-wide drawdown pattern, not a one-off shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989602+00:00",
+    "type": "single_stock",
+    "headline": "KLA Corp. stock underperforms Monday when compared to competitors",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWRRUzBKMVhUNmVXQ3VjLVJZSk9HRHpUaUQwZ3VOMlZwU3NNT0dhZ01iRUpIelNvLW82UzNhVmxLTjNIRzF0S3B4MEFvSWRySUNIa3BjNXVTT21NS0diUVFKRXJ0NW1DWWRXSmI0RjA1TElVckNMOHR5QzQ3TUFYVmRtTS1QMTlGZWRCTnJuOUhYLUFsWTVUVTZTYlVwNEhPaTlSd1YxREgyVkpmY25qRnE0d1BjR3BkcGJRY1R2eDlHZw?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "KLAC",
+      "company": "KLA Corporation",
+      "pct": -6.2397906772986955,
+      "last": 137.86500549316406,
+      "prev": 147.0399932861328,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -7.656257221552543
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -6.990006942417537
+      },
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      }
+    ],
+    "analysis": {
+      "business_model": "KLA Corporation is a semiconductor equipment and materials company whose core business involves manufacturing process control, inspection, and metrology tools used in the production of advanced semiconductors.",
+      "sentiment": "Bearish - sector-wide semiconductor equipment weakness with all peers down together",
+      "why_moved": "No specific corporate catalyst (earnings, guidance, downgrade, etc.) is stated in the provided text. The move appears to be a sector-level flow, with KLAC down 6.2% intraday alongside broad declines across semiconductor equipment peers.",
+      "read_across": "Teradyne (-7.7%), Lam Research (-7.0%), and Hanmi Semiconductor (-6.5%) are all declining in the same session, indicating a broad de-rating across the semiconductor equipment and materials group rather than an isolated idiosyncratic event.",
+      "look_out": "Watch whether the next session shows follow-through selling or a bounce, and whether 10 other names in the group that have triggered similar alerts in the last 180 days continue to move in tandem, which would confirm a systemic sector rotation.",
+      "memory": "This ticker has triggered a similar underperformance alert once in the last 180 days, most recently on 2026-12-22 at -6.5%, and 10 other names in the Semiconductor Equipment & Materials group have also triggered this same alert over that period, suggesting recurring sector-level pressure episodes."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989604+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "pct": -7.561458722836689,
+      "last": 161.6750030517578,
+      "prev": 174.89999389648438,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 9.961190168175937
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": -7.01547835019094
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "pct": -7.000832956905145
+      }
+    ],
+    "analysis": {
+      "business_model": "Marvell designs custom semiconductor chips (ASICs) and connectivity solutions primarily for data center networking, cloud infrastructure, and consumer electronics. Its core revenue driver is high-volume chip design for hyperscalers and enterprise customers.",
+      "sentiment": "Bearish - broad semiconductor selloff with no identified catalyst",
+      "why_moved": "No specific catalyst is stated in the available data; this is a price-move-only alert. The -7.6% intraday decline coincides with 19 other semiconductor names triggering the same alert, pointing to a sector-wide flow or sentiment shift rather than a company-specific event.",
+      "read_across": "AMD (-7.0%) and Monolithic Power Systems (-7.0%) are moving in near-identical fashion, confirming a broad semis de-risking. Realtek's +10.0% gain shows some divergence but does not offset the dominant sector-wide selloff.",
+      "look_out": "Watch whether the sell-off in the 19 other flagged semiconductor names is self-reinforcing or begins to stabilize, and whether a specific macro or sector catalyst emerges to explain the breadth of the move.",
+      "memory": "Our tracking shows MRVL has triggered this same alert 6 times in the last 180 days (most recently 2026-12-22 at -6.4%), and 19 other Semiconductors names have done the same — indicating this is a recurring pattern of sharp intraday moves in the group rather than a unique shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989606+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "pct": -7.283609061677487,
+      "last": 85.16000366210938,
+      "prev": 91.8499984741211,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "STX",
+        "company": "Seagate Technology",
+        "pct": -5.824942013707169
+      },
+      {
+        "ticker": "WDC",
+        "company": "Western Digital",
+        "pct": -4.678678935768099
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies",
+        "pct": -4.523728258327253
+      }
+    ],
+    "analysis": {
+      "business_model": "Sandisk designs and manufactures NAND flash memory and storage products, including SSDs, memory cards, and USB drives, serving both consumer and enterprise markets.",
+      "sentiment": "Bearish - storage hardware sector broadly under pressure",
+      "why_moved": "No specific catalyst identified in available data; the move appears to be sector-wide price action across computer hardware names rather than a company-specific event.",
+      "read_across": "Seagate (-5.8%), Western Digital (-4.7%), and Dell (-4.5%) are all down sharply alongside Sandisk, indicating a broad selloff in storage and computer hardware rather than an isolated SNDK-specific issue.",
+      "look_out": "With no identified catalyst, watch for follow-through or stabilization across the broader storage hardware group and whether a specific driver surfaces later in the session.",
+      "memory": "SNDK has triggered this alert 5x in the last 180 days, most recently 2026-12-22 (-6.2%), and 11 other Computer Hardware group names have also triggered it in the same window, suggesting recurring volatility in this sector."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989608+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CDNS",
+      "company": "Cadence Design Systems",
+      "pct": -6.125740447153838,
+      "last": 302.6600036621094,
+      "prev": 322.4100036621094,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "600845.SS",
+        "company": "Baosight Software",
+        "pct": 4.018374052087692
+      },
+      {
+        "ticker": "301269.SZ",
+        "company": "Empyrean Technology",
+        "pct": 3.0777304377664683
+      },
+      {
+        "ticker": "PAYX",
+        "company": "Paychex",
+        "pct": 2.7126381354571905
+      }
+    ],
+    "analysis": {
+      "business_model": "Cadence Design Systems provides Electronic Design Automation (EDA) software that semiconductor and electronics companies use to design, simulate, and verify chips and complex electronic systems. Revenue is primarily driven by license and maintenance fees from these design tools.",
+      "sentiment": "Bearish - significant intraday decline with no identified catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, downgrade, regulatory action) is identified in the available data — this is a price-only signal. The -6.1% intraday move (322.41 to 302.66) stands alone without a confirmed news driver.",
+      "read_across": "Listed peers (Baosight, Empyrean, Paychex) are all moving up modestly, suggesting this is not a sector-wide EDA or software-selling pressure event. The move appears idiosyncratic to CDNS rather than group-driven.",
+      "look_out": "With no catalyst confirmed, watch for follow-through into the close and next session to determine whether this is a one-day reset or the start of a larger re-rating. Any post-close commentary or analyst note would clarify intent.",
+      "memory": "Our own tracking shows 6 other names in the Software – Application group have triggered this same alert over the last 180 days, indicating that sharp single-day moves in this group are recurrent and not necessarily indicative of a structural break. The pattern suggests these are often mean-reverting price events rather than trend shifts."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989610+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "MPWR",
+      "company": "Monolithic Power Systems",
+      "pct": -7.01547835019094,
+      "last": 1425.0250244140625,
+      "prev": 1532.5400390625,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 9.961190168175937
+      },
+      {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "pct": -7.561458722836689
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "pct": -7.000832956905145
+      }
+    ],
+    "analysis": {
+      "business_model": "Monolithic Power Systems designs and sells integrated power management semiconductor chips (voltage regulators, motor drivers, and related ICs) embedded in consumer electronics, automotive, computing, and industrial systems.",
+      "sentiment": "Bearish - broad semiconductor sector sell-off with no idiosyncratic news",
+      "why_moved": "No specific catalyst (earnings, guidance, upgrade/downgrade, or regulatory action) is identified in the available information. The move appears to be part of a broad sector-wide decline, with AMD also down 7.0% and Marvell down 7.6% in the same session.",
+      "read_across": "The decline is not isolated to MPWR; peers AMD (-7.0%) and Marvell (-7.6%) are falling in tandem, suggesting a sector-level rather than company-specific driver. Realtek's +10% move is an outlier within this group.",
+      "look_out": "Watch whether the sector-wide weakness in power and compute names persists into subsequent sessions or stabilizes, as the absence of a single identifiable catalyst raises the risk of continued de-rating if broader risk appetite weakens.",
+      "memory": "Our own tracking shows 20 other names in the Semiconductors group have triggered this same alert within the last 180 days, indicating this is a recurring pattern of broad-based sector drawdowns rather than an isolated event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989612+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "pct": -7.677342930048914,
+      "last": 635.9000244140625,
+      "prev": 688.780029296875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "300308.SZ",
+        "company": "Zhongji Innolight",
+        "pct": -9.908432880057994
+      },
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "CIEN",
+        "company": "Ciena",
+        "pct": -4.932555902286362
+      }
+    ],
+    "analysis": {
+      "business_model": "Lumentum designs and manufactures optical components and systems — including lasers, transceivers, and photonic integrated circuits — primarily for data center interconnect and telecommunications networks.",
+      "sentiment": "Bearish - broad optical equipment sector selloff without identified catalyst",
+      "why_moved": "No specific news story, earnings release, or corporate event is cited; the headline confirms this is a price-move-only alert. The entire Communication Equipment peer group is down in tandem (Zhongji Innolight -9.9%, Accton -9.8%, Ciena -4.9%), pointing to a sector-wide de-risking flow rather than a company-specific catalyst.",
+      "read_across": "The near-synchronous decline across U.S.-listed (CIEN), Chinese (300308.SZ), and Taiwanese (2345.TW) optical equipment names suggests the selloff is driven by a shared factor — likely positioning or macro sentiment around the group as a whole — rather than an idiosyncratic event at any single company.",
+      "look_out": "The high frequency of similar alerts (10× in 180 days for LITE alone, plus 6 other names in the group) means this kind of intraday move is a recurring feature of the sector; watch whether the next session shows continued breadth or a V-shaped recovery that would confirm it was a flow event.",
+      "memory": "Lumentum has triggered this alert 10 times in the last 180 days, most recently on 2026-12-22 (-6.5%), and six other Communication Equipment names have hit it over the same window — indicating this is a pattern of repeated high-volatility episodes within the group rather than a one-off outlier."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T14:57:01.989615+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "TER",
+      "company": "Teradyne",
+      "pct": -7.656257221552543,
+      "last": 225.60499572753906,
+      "prev": 244.30999755859375,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -6.990006942417537
+      },
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -6.377659999508256
+      }
+    ],
+    "analysis": {
+      "business_model": "Teradyne designs and sells semiconductor test equipment that validates chip performance and yield, a critical step in the manufacturing process before chips ship to customers. It also provides robotics and test solutions for consumer electronics and industrial applications.",
+      "sentiment": "Bearish - broad semiconductor equipment sector sell-off with no single named catalyst",
+      "why_moved": "No specific corporate catalyst (earnings, guidance, M&A, or regulatory action) is identified in the available data; this is a price-move-only alert. The move is sector-wide, with Lam Research -7.0%, Applied Materials -6.4%, and Hanmi Semiconductor -6.5% all declining in the same session, pointing to a group-level flow or sentiment shift rather than a company-specific event.",
+      "read_across": "The simultaneous decline across the full breadth of major semiconductor equipment names (TER, LRCX, AMAT, Hanmi) suggests investors are de-risking the entire group, likely on shared demand or multiple-compression concerns. Any name in the Semiconductor Equipment & Materials subsector should be treated as exposed to the same trade.",
+      "look_out": "With no identifiable single catalyst, the key follow-through risk is whether the move extends into a multi-day trend or reverses within a day; watch for whether additional names in the group trigger the same alert or whether a clarifying commentary (macro data, a major customer signal) emerges to confirm or negate a fundamental driver.",
+      "memory": "TER has triggered this alert 4 times in our tracking over the last 180 days, most recently on 2026-12-22 at -6.6%, and 10 other names in the Semiconductor Equipment & Materials group have also triggered within the same window — indicating this is a recurring pattern of sharp intra-day sector resets rather than a one-off event."
+    }
   }
 ]

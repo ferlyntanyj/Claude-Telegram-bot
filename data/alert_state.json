@@ -11,9 +11,9 @@
       "last_move_asof": "2026-12-21"
     },
     "single:AMAT": {
-      "last_alert_utc": "2026-10-30T15:03:24.017118+00:00",
-      "last_move_pct": -6.5763911078815855,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:56:57.127120+00:00",
+      "last_move_pct": -6.377659999508256,
+      "last_move_asof": "2026-12-22"
     },
     "single:JBHT": {
       "last_alert_utc": "2026-09-16T17:02:49.798727+00:00",
@@ -41,18 +41,18 @@
       "last_move_pct": 6.418338108882526
     },
     "single:AMD": {
-      "last_alert_utc": "2026-10-30T13:55:11.910140+00:00",
-      "last_move_pct": -9.388791758820503,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:56:56.533488+00:00",
+      "last_move_pct": -7.000832956905145,
+      "last_move_asof": "2026-12-22"
     },
     "single:ORCL": {
       "last_alert_utc": "2026-09-18T07:33:20.795333+00:00",
       "last_move_pct": 5.189991957053697
     },
     "single:SNDK": {
-      "last_alert_utc": "2026-10-30T13:55:16.536834+00:00",
-      "last_move_pct": -9.061314620260886,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:56:59.499662+00:00",
+      "last_move_pct": -7.283609061677487,
+      "last_move_asof": "2026-12-22"
     },
     "single:TMUS": {
       "last_alert_utc": "2026-10-30T14:47:41.012361+00:00",
@@ -331,9 +331,9 @@
       "last_move_pct": -5.082535524960175
     },
     "single:LRCX": {
-      "last_alert_utc": "2026-10-30T15:17:50.939841+00:00",
-      "last_move_pct": -6.419278222506719,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:56:57.726623+00:00",
+      "last_move_pct": -6.990006942417537,
+      "last_move_asof": "2026-12-22"
     },
     "single:GM": {
       "last_alert_utc": "2026-10-20T19:37:05.578167+00:00",
@@ -544,9 +544,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:LITE": {
-      "last_alert_utc": "2026-10-30T13:55:22.388898+00:00",
-      "last_move_pct": -8.533710617181677,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:57:01.410567+00:00",
+      "last_move_pct": -7.677342930048914,
+      "last_move_asof": "2026-12-22"
     },
     "single:PSKY": {
       "last_alert_utc": "2026-09-21T14:04:04.275329+00:00",
@@ -595,9 +595,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:MRVL": {
-      "last_alert_utc": "2026-10-30T13:55:15.258416+00:00",
-      "last_move_pct": -7.071541037086115,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:56:58.885683+00:00",
+      "last_move_pct": -7.561458722836689,
+      "last_move_asof": "2026-12-22"
     },
     "single:UAL": {
       "last_alert_utc": "2026-09-21T18:32:53.419991+00:00",
@@ -1490,9 +1490,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:TER": {
-      "last_alert_utc": "2026-10-30T14:18:38.842466+00:00",
-      "last_move_pct": -7.122845532517452,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T14:57:01.979599+00:00",
+      "last_move_pct": -7.656257221552543,
+      "last_move_asof": "2026-12-22"
     },
     "single:RMD": {
       "last_alert_utc": "2026-10-30T14:18:40.008352+00:00",
@@ -1728,9 +1728,24 @@
       "last_alert_utc": "2026-12-22T13:05:54.955276+00:00",
       "last_move_pct": -6.488026,
       "last_move_asof": null
+    },
+    "single:KLAC": {
+      "last_alert_utc": "2026-12-22T14:56:58.307719+00:00",
+      "last_move_pct": -6.2397906772986955,
+      "last_move_asof": "2026-12-22"
+    },
+    "single:CDNS": {
+      "last_alert_utc": "2026-12-22T14:57:00.095251+00:00",
+      "last_move_pct": -6.125740447153838,
+      "last_move_asof": "2026-12-22"
+    },
+    "single:MPWR": {
+      "last_alert_utc": "2026-12-22T14:57:00.820117+00:00",
+      "last_move_pct": -7.01547835019094,
+      "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T14:30:47.866620+00:00",
+  "last_run_utc": "2026-12-22T14:45:34.207537+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1773,9 +1788,6 @@
     },
     "single:PLTR": {
       "last_attempt_utc": "2026-12-17T19:17:31.801938+00:00"
-    },
-    "single:KLAC": {
-      "last_attempt_utc": "2026-12-17T20:18:16.355078+00:00"
     },
     "single:FCX": {
       "last_attempt_utc": "2026-11-24T15:48:23.104911+00:00"
@@ -1990,9 +2002,6 @@
     "premarket:IDXX": {
       "last_attempt_utc": "2026-11-02T12:48:27.021463+00:00"
     },
-    "single:LITE": {
-      "last_attempt_utc": "2026-12-17T19:50:05.018725+00:00"
-    },
     "single:CVNA": {
       "last_attempt_utc": "2026-12-11T17:47:44.562590+00:00"
     },
@@ -2002,17 +2011,11 @@
     "single:UAL": {
       "last_attempt_utc": "2026-12-11T18:48:04.878771+00:00"
     },
-    "single:MRVL": {
-      "last_attempt_utc": "2026-12-17T19:48:34.146302+00:00"
-    },
     "single:ITH.L": {
       "last_attempt_utc": "2026-12-11T15:17:27.017263+00:00"
     },
     "single:HWM": {
       "last_attempt_utc": "2026-12-11T18:03:10.597723+00:00"
-    },
-    "single:MPWR": {
-      "last_attempt_utc": "2026-12-17T19:21:02.843029+00:00"
     },
     "single:FSLR": {
       "last_attempt_utc": "2026-11-23T20:19:26.158486+00:00"
@@ -2068,9 +2071,6 @@
     "single:SMCI": {
       "last_attempt_utc": "2026-12-17T19:23:33.605565+00:00"
     },
-    "single:AMD": {
-      "last_attempt_utc": "2026-12-17T19:17:01.664361+00:00"
-    },
     "single:FANG": {
       "last_attempt_utc": "2026-11-02T19:33:36.470554+00:00"
     },
@@ -2085,9 +2085,6 @@
     },
     "single:FTNT": {
       "last_attempt_utc": "2026-12-18T17:32:53.939538+00:00"
-    },
-    "single:SNDK": {
-      "last_attempt_utc": "2026-12-18T19:17:36.411502+00:00"
     },
     "single:QAN.AX": {
       "last_attempt_utc": "2026-11-10T23:17:03.784284+00:00"
@@ -2210,7 +2207,7 @@
       "last_attempt_utc": "2026-12-17T19:22:03.144502+00:00"
     },
     "single:COHR": {
-      "last_attempt_utc": "2026-12-17T19:22:33.286457+00:00"
+      "last_attempt_utc": "2026-12-22T14:55:13.922801+00:00"
     },
     "single:FLEX": {
       "last_attempt_utc": "2026-12-17T18:47:45.894227+00:00"
@@ -2667,9 +2664,6 @@
     },
     "single:KEYS": {
       "last_attempt_utc": "2026-11-24T15:33:40.346552+00:00"
-    },
-    "single:TER": {
-      "last_attempt_utc": "2026-12-17T19:51:36.327631+00:00"
     },
     "single:DXCM": {
       "last_attempt_utc": "2026-12-03T19:18:46.061760+00:00"
@@ -3241,9 +3235,6 @@
     "single:TSLA": {
       "last_attempt_utc": "2026-12-07T19:35:23.574801+00:00"
     },
-    "single:LRCX": {
-      "last_attempt_utc": "2026-12-17T19:48:03.943052+00:00"
-    },
     "single:QCOM": {
       "last_attempt_utc": "2026-12-17T18:17:30.766780+00:00"
     },
@@ -3282,9 +3273,6 @@
     },
     "single:CSCO": {
       "last_attempt_utc": "2026-12-08T20:47:32.719600+00:00"
-    },
-    "single:AMAT": {
-      "last_attempt_utc": "2026-12-17T20:17:44.607209+00:00"
     },
     "single:MS": {
       "last_attempt_utc": "2026-11-05T18:21:15.846252+00:00"
@@ -3960,9 +3948,6 @@
     },
     "single:HLMA.L": {
       "last_attempt_utc": "2026-11-24T08:32:22.144723+00:00"
-    },
-    "single:CDNS": {
-      "last_attempt_utc": "2026-11-23T19:19:19.747289+00:00"
     },
     "single:ALQ.AX": {
       "last_attempt_utc": "2026-11-23T23:17:36.573864+00:00"
