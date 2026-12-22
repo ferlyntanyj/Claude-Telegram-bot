@@ -1275,8 +1275,8 @@
       "last_move_asof": null
     },
     "premarket:SNDK": {
-      "last_alert_utc": "2026-10-30T10:44:12.052898+00:00",
-      "last_move_pct": -8.03354,
+      "last_alert_utc": "2026-12-22T13:05:55.678042+00:00",
+      "last_move_pct": -6.2384276,
       "last_move_asof": null
     },
     "premarket:STX": {
@@ -1305,8 +1305,8 @@
       "last_move_asof": null
     },
     "premarket:VRT": {
-      "last_alert_utc": "2026-10-30T10:44:16.010344+00:00",
-      "last_move_pct": -6.485057,
+      "last_alert_utc": "2026-12-22T13:05:56.272449+00:00",
+      "last_move_pct": -6.0304575,
       "last_move_asof": null
     },
     "premarket:LITE": {
@@ -1360,8 +1360,8 @@
       "last_move_asof": "2026-10-30"
     },
     "premarket:TER": {
-      "last_alert_utc": "2026-10-30T11:03:27.406502+00:00",
-      "last_move_pct": -6.116877,
+      "last_alert_utc": "2026-12-22T13:05:56.865549+00:00",
+      "last_move_pct": -6.5695233,
       "last_move_asof": null
     },
     "premarket:SMCI": {
@@ -1723,9 +1723,14 @@
       "last_alert_utc": "2026-12-22T08:17:48.924509+00:00",
       "last_move_pct": 6.121554731771495,
       "last_move_asof": "2026-12-22"
+    },
+    "premarket:KLAC": {
+      "last_alert_utc": "2026-12-22T13:05:54.955276+00:00",
+      "last_move_pct": -6.488026,
+      "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-22T12:45:30.056458+00:00",
+  "last_run_utc": "2026-12-22T13:00:48.733925+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2455,9 +2460,6 @@
     },
     "premarket:GEV": {
       "last_attempt_utc": "2026-12-07T13:47:50.324772+00:00"
-    },
-    "premarket:VRT": {
-      "last_attempt_utc": "2026-12-04T09:18:10.660124+00:00"
     },
     "premarket:VST": {
       "last_attempt_utc": "2026-12-21T11:33:08.428556+00:00"
@@ -3218,9 +3220,6 @@
     "premarket:BDX": {
       "last_attempt_utc": "2026-11-05T12:19:07.640111+00:00"
     },
-    "premarket:SNDK": {
-      "last_attempt_utc": "2026-12-18T13:47:23.332047+00:00"
-    },
     "premarket:PH": {
       "last_attempt_utc": "2026-11-05T12:48:49.442024+00:00"
     },
@@ -3632,14 +3631,8 @@
     "premarket:DELL": {
       "last_attempt_utc": "2026-12-11T13:47:22.326792+00:00"
     },
-    "premarket:KLAC": {
-      "last_attempt_utc": "2026-12-16T13:32:01.555068+00:00"
-    },
     "premarket:HPE": {
       "last_attempt_utc": "2026-11-24T13:33:14.195930+00:00"
-    },
-    "premarket:TER": {
-      "last_attempt_utc": "2026-12-16T13:46:51.006271+00:00"
     },
     "premarket:STX": {
       "last_attempt_utc": "2026-12-16T14:02:42.335099+00:00"
