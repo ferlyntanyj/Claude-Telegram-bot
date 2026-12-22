@@ -1559,9 +1559,9 @@
       "last_move_asof": "2026-12-18"
     },
     "single:2379.TW": {
-      "last_alert_utc": "2026-12-21T01:31:48.714461+00:00",
-      "last_move_pct": 9.815078236130859,
-      "last_move_asof": "2026-12-21"
+      "last_alert_utc": "2026-12-22T01:31:45.891235+00:00",
+      "last_move_pct": 9.443725743855103,
+      "last_move_asof": "2026-12-22"
     },
     "single:2395.TW": {
       "last_alert_utc": "2026-12-21T01:47:34.756929+00:00",
@@ -1704,7 +1704,7 @@
       "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-22T01:15:39.229104+00:00",
+  "last_run_utc": "2026-12-22T01:30:33.047339+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"

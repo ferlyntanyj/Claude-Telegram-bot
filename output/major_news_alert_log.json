@@ -25819,5 +25819,46 @@
       "look_out": "Watch for any follow-on export RFPs or contract announcements tied to the multi-purpose UAV program, and whether the +6.5% holds above the prior close of 99,600 KRW on volume.",
       "memory": "This same alert has fired twice on KAI in the last 180 days, most recently 2026-10-26 at -5.2%, and 10 other Aerospace & Defense names triggered the same alert in the window, indicating a volatile, event-driven tape rather than a sustained trend."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T01:31:45.899793+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 9.443725743855103,
+      "last": 846.0,
+      "prev": 773.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "pct": -6.215326943527943
+      },
+      {
+        "ticker": "002049.SZ",
+        "company": "Unigroup Guoxin Microelectronics",
+        "pct": 4.639378369416924
+      },
+      {
+        "ticker": "IFX.DE",
+        "company": "Infineon Technologies",
+        "pct": 4.253546610654135
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek designs and sells semiconductor chips for networking (Wi-Fi, Ethernet), audio, and connectivity, with revenue driven primarily by consumer and industrial connectivity components.",
+      "sentiment": "Bullish - strong intraday spike with mixed peer signals",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) is identified in the available data. The move appears to be a standalone price action within a broader semiconductor group where 19 other names have triggered similar alerts over the past 180 days.",
+      "read_across": "Peer signals are mixed: Micron is down 6.2% while Unigroup Guoxin Microelectronics and Infineon are both up 4%+, suggesting the move is not a uniform sector-wide flow but more idiosyncratic or sub-segment specific within semiconductors.",
+      "look_out": "With no identifiable catalyst, watch for follow-through or reversal on the next session to determine whether this is a one-day spike or the start of a sustained move. The frequency of similar alerts across the group (19 names in 180 days) suggests elevated volatility rather than a single structural shift.",
+      "memory": "This ticker has triggered the same alert 4 times in the last 180 days, most recently on 2026-12-21 (+10.0%), indicating a pattern of repeated sharp moves rather than a single isolated event. 19 other names in the Semiconductors group have also triggered this alert in the same window, pointing to a sector-wide volatility regime."
+    }
   }
 ]
