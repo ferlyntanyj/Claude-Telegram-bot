@@ -26598,5 +26598,46 @@
       "look_out": "With five prior triggers in 180 days including a -7.1% drop on 2026-10-30, watch whether the pace of repeated alerts is accelerating and whether the 19-name group-wide frequency signals a structural re-rating or episodic noise.",
       "memory": "MRVL has triggered this same alert five times in the last 180 days, most recently on 2026-10-30 at -7.1%, and 19 other Semiconductors-group peers have done the same, indicating this is a recurring pattern of sharp intraday moves rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T11:18:01.970609+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "pct": -6.5478144,
+      "last": 643.68,
+      "prev": 688.78,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "300308.SZ",
+        "company": "Zhongji Innolight",
+        "pct": -9.908432880057994
+      },
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "000500.KS",
+        "company": "Gaon Cable",
+        "pct": -4.210526315789476
+      }
+    ],
+    "analysis": {
+      "business_model": "Lumentum designs and manufactures semiconductor lasers and photonic components (transceivers, optical engines) used primarily in data-center and telecommunications networks.",
+      "sentiment": "Bearish - sector-wide de-risking across optical and communication equipment names",
+      "why_moved": "No specific corporate catalyst (earnings, guidance, M&A, regulatory action) is identified in the available information. The move appears driven by broad sector selling rather than a LITE-specific event, with multiple Communication Equipment peers declining simultaneously.",
+      "read_across": "Asian optical/component peers are hit harder still — Zhongji Innolight -9.9% and Accton -9.8% — indicating the pressure is concentrated in supply-chain names rather than isolated to one market. Gaon Cable at -4.2% is lighter, suggesting cable/infrastructure is less exposed than the photonic/transceiver end.",
+      "look_out": "Watch whether the -6.5% LITE move is matched or exceeded by follow-through in the next session, and whether the nine prior triggers in 180 days cluster around a single macro theme or are scattered episodically, which would distinguish a trend from noise.",
+      "memory": "This ticker has triggered the same alert 9 times in the last 180 days, most recently 2026-10-30 (-8.4%), and 6 other Communication Equipment names have also triggered in the same window — pointing to a recurring episodic de-risking pattern in this group rather than a one-off shock."
+    }
   }
 ]
