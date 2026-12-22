@@ -25983,5 +25983,46 @@
       "look_out": "With no discrete catalyst, watch whether the broader Electronic Components group stabilizes or continues to compress; a confirmatory follow-through day across the same peer set would suggest a sustained sector de-rating rather than a one-day flush.",
       "memory": "Our own tracking shows this same alert fired for Shennan Circuits on 2026-10-26 (-5.8%), just two weeks earlier, making this a repeat event within a short window; the fact that 14 other group names have also triggered over 180 days points to a persistent sector-level pressure episode rather than an isolated shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T03:48:59.587847+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3037.TW",
+      "company": "Unimicron",
+      "pct": -6.912442396313367,
+      "last": 606.0,
+      "prev": 651.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -6.793200541390954
+      },
+      {
+        "ticker": "300408.SZ",
+        "company": "Chaozhou Three-Circle",
+        "pct": -5.017495528747329
+      },
+      {
+        "ticker": "009150.KS",
+        "company": "Samsung Electro-Mechanics",
+        "pct": -4.0000000000000036
+      }
+    ],
+    "analysis": {
+      "business_model": "Unimicron is a precision manufacturing group whose core revenue comes from high-precision connectors, printed circuit boards (PCBs), and related electronic components, with a significant exposure to AI data center hardware through its Unimicron Electronic Technology (TUC) subsidiary.",
+      "sentiment": "Bearish - broad electronic components sector selloff with no identifiable single catalyst",
+      "why_moved": "No specific news story or corporate event is identified; this is a price-action move. Simultaneous declines across multiple Electronic Components peers (Shennan Circuits -6.8%, Chaozhou Three-Circle -5.0%, Samsung Electro-Mechanics -4.0%) point to a sector-wide flow or sentiment shift rather than a company-specific trigger.",
+      "read_across": "The concurrent sell-off spans Chinese PCB/component names and a Korean peer, suggesting a cross-market de-risking event in the electronic components complex rather than a regionally confined shock. Watch whether the move extends further up or down the hardware supply chain (copper, substrates, packaging).",
+      "look_out": "Watch for follow-through or mean-reversion in the Electronic Components group over the next few sessions and whether any macro data point (PMI, AI-hardware guidance from hyperscalers) provides a confirmable narrative for the flow.",
+      "memory": "Unimicron has triggered this same alert 3 times in the last 180 days, most recently 2026-10-21 (+8.5%), and 14 other names in the Electronic Components group have also triggered it in the same window — indicating episodic, two-way volatility in the group rather than a one-directional regime shift."
+    }
   }
 ]
