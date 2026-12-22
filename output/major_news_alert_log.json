@@ -25942,5 +25942,46 @@
       "look_out": "Watch for follow-through in the next session to confirm whether the +12.3% move holds or mean-reverts; also monitor whether the peer group's smaller gains persist, which would distinguish a sector-wide bid from a single-stock event.",
       "memory": "This ticker has triggered the same alert twice in the last 180 days, most recently on 2026-10-13 with a -8.7% move, indicating a volatile pattern of sharp intraday swings in both directions. Five other names in the Biotechnology group have also triggered this alert in the same period, consistent with elevated volatility across the Korean biotech sector."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T03:33:06.291722+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002916.SZ",
+      "company": "Shennan Circuits",
+      "pct": -6.483135869673918,
+      "last": 199.05999755859375,
+      "prev": 212.86000061035156,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -5.683563748079878
+      },
+      {
+        "ticker": "009150.KS",
+        "company": "Samsung Electro-Mechanics",
+        "pct": -4.200000000000004
+      },
+      {
+        "ticker": "300408.SZ",
+        "company": "Chaozhou Three-Circle",
+        "pct": -3.938152048407928
+      }
+    ],
+    "analysis": {
+      "business_model": "Shennan Circuits is a leading Chinese printed circuit board (PCB) manufacturer, producing rigid, flexible, and high-density interconnect boards for electronics and industrial applications.",
+      "sentiment": "Bearish - no single catalyst identified, broad sector-wide selling",
+      "why_moved": "No specific news story or corporate event was identified for this move; the -6.5% decline is part of a broad selloff across the Electronic Components group with at least four major peers falling 4–6% on the same session.",
+      "read_across": "The move is clearly sector-level: Unimicron (-5.7%), Samsung Electro-Mechanics (-4.2%), and Chaozhou Three-Circle (-3.9%) all fell in tandem, and 14 other names in the Electronic Components group triggered the same alert over 180 days, suggesting a group-wide risk-off or multiple compression rather than an idiosyncratic issue.",
+      "look_out": "With no discrete catalyst, watch whether the broader Electronic Components group stabilizes or continues to compress; a confirmatory follow-through day across the same peer set would suggest a sustained sector de-rating rather than a one-day flush.",
+      "memory": "Our own tracking shows this same alert fired for Shennan Circuits on 2026-10-26 (-5.8%), just two weeks earlier, making this a repeat event within a short window; the fact that 14 other group names have also triggered over 180 days points to a persistent sector-level pressure episode rather than an isolated shock."
+    }
   }
 ]
