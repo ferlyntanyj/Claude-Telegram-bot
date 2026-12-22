@@ -26639,5 +26639,46 @@
       "look_out": "Watch whether the -6.5% LITE move is matched or exceeded by follow-through in the next session, and whether the nine prior triggers in 180 days cluster around a single macro theme or are scattered episodically, which would distinguish a trend from noise.",
       "memory": "This ticker has triggered the same alert 9 times in the last 180 days, most recently 2026-10-30 (-8.4%), and 6 other Communication Equipment names have also triggered in the same window — pointing to a recurring episodic de-risking pattern in this group rather than a one-off shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T12:03:14.331974+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "pct": -6.278449,
+      "last": 179.13,
+      "prev": 191.13,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      },
+      {
+        "ticker": "002371.SZ",
+        "company": "NAURA Technology Group",
+        "pct": -4.534773297753592
+      },
+      {
+        "ticker": "688012.SS",
+        "company": "Advanced Micro-Fabrication Equipment",
+        "pct": -4.107599393610595
+      }
+    ],
+    "analysis": {
+      "business_model": "Lam Research designs and manufactures semiconductor manufacturing equipment, primarily plasma etch and deposition systems used by chipmakers to fabricate advanced logic and memory devices.",
+      "sentiment": "Bearish - sector-wide decline with no identifiable single catalyst",
+      "why_moved": "No specific news story or corporate event is identified behind the move; this is a price-data-only alert. The -6.3% intraday drop (from 191.13 to 179.13) occurred alongside broad weakness across the Semiconductor Equipment & Materials group, suggesting a sector-level flow or sentiment shift rather than an idiosyncratic event.",
+      "read_across": "Peers declined in tandem: Hanmi Semiconductor -6.5%, NAURA Technology Group -4.5%, and Advanced Micro-Fabrication Equipment -4.1%, indicating a synchronized sell-off across domestic and international semiconductor equipment names rather than a single-named issue.",
+      "look_out": "With no catalyst identified, watch whether the move reverses on the next session or extends, and whether a downstream chipmaker guidance revision or macro data point emerges to explain the sector-wide pressure.",
+      "memory": "LRCX has triggered this alert 5 times in the last 180 days, most recently on 2026-10-30 (-6.4%), and 9 other names in the Semiconductor Equipment & Materials group have triggered the same alert in the same window, suggesting this is a recurring pattern of sharp single-day drawdowns clustered across the group rather than a one-off anomaly."
+    }
   }
 ]
