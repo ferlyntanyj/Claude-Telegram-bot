@@ -1013,12 +1013,27 @@ def should_alert(state, key, cfg, cooldown_hours=None, move_asof=None):
     return hours_since >= (cfg.COOLDOWN_HOURS if cooldown_hours is None else cooldown_hours)
 
 
+def _ticker_alerted_today(state, ticker, now):
+    """True if `ticker` already went out as some alert's PRIMARY mover today
+    (UTC calendar date). Added 2026-12-23 per explicit user request: a
+    ticker shouldn't alert twice in the same day, full stop -- even across
+    different alert types/keys that don't naturally block each other
+    (single:{ticker} vs sector:{group} vs premarket:{ticker}), which
+    COOLDOWN_HOURS alone doesn't catch since each key has its own cooldown
+    clock. This deliberately overrides the earlier premarket design note
+    that a pre-market move and its regular-session confirmation were worth
+    tracking as separate signals -- the user's instruction takes precedence."""
+    return state.get("ticker_alert_dates", {}).get(ticker) == now.date().isoformat()
+
+
 def _record_alert(state, alert):
     state["alerts"][alert["key"]] = {
         "last_alert_utc": dt.datetime.now(UTC).isoformat(),
         "last_move_pct": alert["metric_pct"],
         "last_move_asof": alert.get("move_asof"),
     }
+    now = dt.datetime.now(UTC)
+    state.setdefault("ticker_alert_dates", {})[alert["primary"]["ticker"]] = now.date().isoformat()
 
 
 def _recently_failed_analysis(state, key, cfg):
@@ -1118,6 +1133,8 @@ def _build_sector_alert(group_label, moves, watchlist, cfg, state, alerts, headl
     key = f"sector:{_norm(group_label)}"
     if not should_alert(state, key, cfg, move_asof=top_move.get("asof")):
         return
+    if _ticker_alerted_today(state, top_ticker, now):
+        return
     peers = [
         {"ticker": t, "company": watchlist[t]["company_name"], "pct": m["pct"]}
         for t, m in ranked[1:1 + cfg.MAX_DISPLAY_PEERS]
@@ -1173,6 +1190,8 @@ def run_cycle(cfg):
         key = f"single:{ticker}"
         if not should_alert(state, key, cfg, move_asof=move.get("asof")):
             continue
+        if _ticker_alerted_today(state, ticker, now):
+            continue
         info = watchlist[ticker]
         headline = _find_headline(info["company_name"], cfg, locale=_locale_for_ticker(ticker, cfg), ticker=ticker)
         peers = same_group_peers(ticker, info["industry"], watchlist, scanned, cfg.MAX_DISPLAY_PEERS)
@@ -1192,8 +1211,12 @@ def run_cycle(cfg):
     # -- US pre-market: a live, still-forming move, not a regular-session ---
     # one -- only checked during the pre-market window itself (see
     # scan_premarket_moves's docstring for the cost reasoning), and tracked
-    # under its own "premarket:{ticker}" cooldown key so it doesn't block
-    # (or get blocked by) that ticker's regular single:{ticker} alert.
+    # under its own "premarket:{ticker}" cooldown key so a repeat pre-market
+    # move isn't blocked by that ticker's regular single:{ticker} cooldown.
+    # It's still subject to _ticker_alerted_today like every other alert
+    # type, though -- the user does not want the same ticker twice in one
+    # day even if one appearance was a pre-market move and the other its
+    # regular-session confirmation.
     if _is_us_premarket_now(now):
         premarket = scan_premarket_moves(watchlist, cfg)
         for ticker, move in premarket.items():
@@ -1201,6 +1224,8 @@ def run_cycle(cfg):
                 continue
             key = f"premarket:{ticker}"
             if not should_alert(state, key, cfg, cooldown_hours=cfg.PREMARKET_COOLDOWN_HOURS):
+                continue
+            if _ticker_alerted_today(state, ticker, now):
                 continue
             info = watchlist[ticker]
             headline = _find_headline(info["company_name"], cfg, locale=_locale_for_ticker(ticker, cfg), ticker=ticker)
