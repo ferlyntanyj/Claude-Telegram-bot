@@ -26106,5 +26106,87 @@
       "look_out": "Watch whether the -10% level holds or gives back some ground, and whether the 14 other group triggers cluster around a common sub-theme (AI capex, inventory correction, or China demand) that would clarify the driver.",
       "memory": "Unimicron has triggered this same alert 4 times in the last 180 days, most recently on 2026-12-22 at -6.9%, and 14 other Electronic Components names have done so in the same window — suggesting a recurring pattern of sharp intraday drawdowns across the group rather than a novel shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T05:32:35.381678+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300308.SZ",
+      "company": "Zhongji Innolight",
+      "pct": -6.916822508957576,
+      "last": 414.760009765625,
+      "prev": 445.5799865722656,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "000500.KS",
+        "company": "Gaon Cable",
+        "pct": -4.421052631578948
+      },
+      {
+        "ticker": "601138.SS",
+        "company": "Foxconn Industrial Internet",
+        "pct": -3.0520707621909615
+      }
+    ],
+    "analysis": {
+      "business_model": "Zhongji Innolight designs and manufactures high-speed optical transceivers (pluggable optical modules) used to interconnect switches, servers, and GPUs in data centers and telecom networks. Revenue is driven by demand for higher-bandwidth optical modules tied to AI data-center buildouts and telecom upgrades.",
+      "sentiment": "Bearish - broad sector sell-off with no single identifiable catalyst",
+      "why_moved": "No specific news story or corporate catalyst is identified; the headline explicitly notes this is a price move only. The -6.9% intraday drop in Zhongji Innolight came alongside declines across Communication Equipment peers in multiple markets, consistent with a sector-wide flow or sentiment reset rather than a company-specific event.",
+      "read_across": "Peers across geographies are all down — Accton -9.8% (TW), Gaon Cable -4.4% (KS), Foxconn Industrial Internet -3.1% (SS) — pointing to a broad Communication Equipment / optical-networking selloff rather than an isolated name issue.",
+      "look_out": "With no named catalyst, watch whether the move holds into the next session or reverses, and whether any macro data point (e.g., AI capex commentary, US-China trade policy) surfaces to explain the sector-wide pressure.",
+      "memory": "Our own tracking shows 6 other names in the Communication Equipment group triggered this same alert within the last 180 days, indicating recurring episodic volatility in this sector rather than a first-time shock."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T05:32:35.381701+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300408.SZ",
+      "company": "Chaozhou Three-Circle",
+      "pct": -6.519838652098708,
+      "last": 64.08999633789062,
+      "prev": 68.55999755859375,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.523809523809524
+      },
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -8.00996100858259
+      },
+      {
+        "ticker": "002938.SZ",
+        "company": "Avary Holding (Shenzhen) Co",
+        "pct": -5.892666706443139
+      }
+    ],
+    "analysis": {
+      "business_model": "Chaozhou Three-Circle is a Chinese printed circuit board (PCB) manufacturer, producing rigid and flexible circuit boards used across consumer electronics, automotive, and industrial applications.",
+      "sentiment": "Bearish - no catalyst identified, broad PCB sector selloff underway",
+      "why_moved": "No specific catalyst is stated in the available data; this is a price-only move. The -6.5% drop coincides with a sharp sector-wide selloff across PCB and electronic-components peers, suggesting a broad flow-driven or sentiment-based pullback rather than a company-specific event.",
+      "read_across": "Peers Unimicron (-9.5%), Shennan Circuits (-8.0%), and Avary Holding (-5.9%) are all down materially intraday, indicating the move is a sector-wide de-risking in PCB names rather than an isolated company-specific issue.",
+      "look_out": "Watch whether the broader Electronic Components group continues to show breadth in the next session, and whether the 14 other names that have already triggered this alert in the past 180 days show follow-through or a stabilizing pattern.",
+      "memory": "Chaozhou Three-Circle triggered this alert only once in the past 180 days (2026-09-21, +5.8%), while 14 other names in the Electronic Components group have also triggered, suggesting the sector is experiencing elevated two-sided volatility rather than a one-off idiosyncratic shock."
+    }
   }
 ]
