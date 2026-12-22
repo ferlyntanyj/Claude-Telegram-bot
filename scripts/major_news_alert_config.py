@@ -22,8 +22,10 @@ primary mover, a one-line business-model blurb (added 2026-09-18 -- price-
 first detection surfaces far more, and far less familiar, names than
 headline-matching ever did), a "Sentiment" line, an "Analysis" section with
 why-it-moved + industry read-across, up to MAX_DISPLAY_PEERS peer movements,
-and a "Memory" line recalling a historical parallel if the model has one
-("Look out" dropped 2026-12-23 to save tokens -- see major_news_alert.render_telegram):
+and a "Memory" line citing earlier company/peer news (2-30 days prior) that
+explains this move, if any was found (redefined 2026-12-23 -- used to be a
+generic historical-volatility parallel; "Look out" also dropped the same
+day to save tokens -- see major_news_alert.render_telegram):
   1. Single-stock: any watchlist ticker whose own move clears
      SINGLE_STOCK_MOVE_PCT. Peers shown alongside it come from other
      watchlist names in the same industry (major_news_engine.same_group_peers),
@@ -309,20 +311,21 @@ DEFAULT_SOURCE_WEIGHT = 0   # unknown source -> dropped
 MIN_SOURCE_WEIGHT = 6       # higher bar than the digests -- this is an alert, not a scan
 
 # ---------------------------------------------------------------------------
-# Catalyst/memory grounding -- added 2026-10-30 per user feedback that
-# write_analysis()'s "why_moved" is almost always generic filler and its
-# "memory" almost always the prompt's own escape-hatch sentence. Rather than
-# asking the LLM to find a catalyst or recall history unaided, run_cycle()
-# now hands it two cheap, deterministic facts when they exist, computed
-# before the Groq call: whether the mover reported earnings recently
-# (_recent_earnings_fact, a very common real catalyst that no news search
-# is required to confirm), and whether this ticker/industry has crossed this
-# alert's own threshold before, per our own alert log (_historical_move_fact)
-# -- real local pattern data instead of the model's blind world-history
-# recall, which the log shows defaults to "no clear parallel" ~80% of the time.
+# Catalyst grounding -- added 2026-10-30 per user feedback that
+# write_analysis()'s "why_moved" is almost always generic filler. Rather
+# than asking the LLM to find a catalyst unaided, run_cycle() hands it a
+# cheap, deterministic fact when it exists, computed before the Groq call:
+# whether the mover reported earnings recently (_recent_earnings_fact, a
+# very common real catalyst that no news search is required to confirm).
+#
+# A second fact, _historical_move_fact (whether this ticker/industry had
+# crossed this alert's own threshold before, per our own alert log), used
+# to ground "memory" the same way -- removed 2026-12-23 per explicit user
+# correction: "memory" isn't supposed to be about past VOLATILITY at all,
+# it's supposed to cite actual earlier news about the company/its peers
+# that explains THIS move. See major_news_engine._gather_prior_coverage.
 # ---------------------------------------------------------------------------
 EARNINGS_LOOKBACK_HOURS = 72  # how recent a reported-earnings date counts as this move's catalyst
-MEMORY_LOOKBACK_DAYS = 180    # how far back _historical_move_fact checks this ticker/industry's own history
 
 # ---------------------------------------------------------------------------
 # HTTP -- used by gather_related_headlines()'s targeted per-mover/per-industry

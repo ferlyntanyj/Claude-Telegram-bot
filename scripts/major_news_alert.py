@@ -140,7 +140,7 @@ def render_telegram(alert):
         f'{peers_block}\n\n'
         f'<b>Memory:</b>\n'
         f'{memory}\n'
-        f'<i>(recalled from general knowledge -- not verified against a source)</i>\n\n'
+        f'<i>(from earlier Google News coverage found this cycle, not verified beyond that)</i>\n\n'
         f'<i>Automated, data ~15-20 min delayed (Yahoo Finance) — not investment advice.</i>'
     )
 

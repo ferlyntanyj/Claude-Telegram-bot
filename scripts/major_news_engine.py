@@ -596,7 +596,14 @@ def _locale_for_ticker(ticker, cfg):
     return cfg.GOOGLE_NEWS_LOCALE
 
 
-def gather_related_headlines(query_text, cfg, max_results=5, lookback_hours=48, locale=None):
+def gather_related_headlines(query_text, cfg, max_results=5, lookback_hours=48,
+                              min_lookback_hours=0, locale=None):
+    """min_lookback_hours (added 2026-12-23): skip anything NEWER than this,
+    the complement of lookback_hours -- lets a caller ask for a WINDOW
+    (e.g. 48h-30d ago) instead of just "everything in the last N hours",
+    used by _gather_prior_coverage() to look for earlier/root-cause news
+    without re-surfacing the same recent items _gather_industry_peer_
+    context() already found."""
     import urllib.parse
 
     hl, gl, ceid = locale or cfg.GOOGLE_NEWS_LOCALE
@@ -621,7 +628,7 @@ def gather_related_headlines(query_text, cfg, max_results=5, lookback_hours=48, 
         if aged is None:
             continue
         age_h, published = aged
-        if age_h > lookback_hours:
+        if age_h > lookback_hours or age_h < min_lookback_hours:
             continue
         source_name = brief_engine._source_name(entry, "Google News")
         weight = cfg.SOURCE_WEIGHTS.get(brief_engine._norm_source(source_name), cfg.DEFAULT_SOURCE_WEIGHT)
@@ -725,56 +732,6 @@ def _recent_earnings_fact(ticker, now_utc, cfg):
         return None
 
 
-def _historical_move_fact(ticker, industry, watchlist, cfg):
-    """Has THIS ticker, or another name in the same `industry`, crossed a
-    move threshold before, per our own append-only alert log
-    (cfg.OUT_LOG_JSON_PATH)? Grounds write_analysis()'s "memory" field in
-    real, local pattern data instead of pure LLM world-history recall --
-    confirmed 2026-10-30 that recall alone defaults to the prompt's own
-    escape-hatch sentence in the large majority of logged alerts. Industry
-    matching only applies to the fine-grained industry grouping (not the
-    coarser region+sector grouping, whose label doesn't match watchlist's
-    `industry` field) -- a known, accepted gap rather than mismatched data.
-    Returns None if the log is missing/empty/unparseable or nothing matches."""
-    try:
-        with open(cfg.OUT_LOG_JSON_PATH, "r", encoding="utf-8") as f:
-            log = json.load(f)
-    except (FileNotFoundError, json.JSONDecodeError):
-        return None
-
-    cutoff = dt.datetime.now(UTC) - dt.timedelta(days=cfg.MEMORY_LOOKBACK_DAYS)
-    same_ticker, same_industry_tickers = [], set()
-    for entry in log:
-        try:
-            when = dt.datetime.fromisoformat(entry["alert_utc"])
-        except (KeyError, ValueError, TypeError):
-            continue
-        if when < cutoff:
-            continue
-        primary = entry.get("primary") or {}
-        t = primary.get("ticker")
-        if t == ticker:
-            same_ticker.append((when, primary.get("pct")))
-        elif industry and watchlist.get(t, {}).get("industry") == industry:
-            same_industry_tickers.add(t)
-
-    facts = []
-    if same_ticker:
-        same_ticker.sort(key=lambda x: x[0], reverse=True)
-        when, pct = same_ticker[0]
-        pct_str = f"{pct:+.1f}%" if isinstance(pct, (int, float)) else "an unlogged size"
-        facts.append(
-            f"This ticker has triggered this alert {len(same_ticker)}x in our own tracking over "
-            f"the last {cfg.MEMORY_LOOKBACK_DAYS} days, most recently {when.date().isoformat()} ({pct_str})."
-        )
-    if len(same_industry_tickers) >= cfg.SECTOR_MIN_PEERS:
-        facts.append(
-            f"{len(same_industry_tickers)} other names in the {industry} group have also triggered "
-            f"this alert in our own tracking over the last {cfg.MEMORY_LOOKBACK_DAYS} days."
-        )
-    return " ".join(facts) if facts else None
-
-
 # ---------------------------------------------------------------------------
 # Structured analysis write-up (Groq) -- five named sections rather than one
 # blob, so the Telegram render can lay them out under fixed headers.
@@ -783,7 +740,7 @@ def _historical_move_fact(ticker, industry, watchlist, cfg):
 # line, while why_moved/read_across/memory are what readers actually use.)
 # ---------------------------------------------------------------------------
 _ANALYSIS_UNAVAILABLE = "(unavailable — LLM call failed; see logs.)"
-_NO_MEMORY = "No clear historical parallel comes to mind."
+_NO_MEMORY = "No earlier company/peer news was found that explains this move."
 _ANALYSIS_FIELDS = ("business_model", "sentiment", "why_moved", "read_across", "memory")
 
 
@@ -836,6 +793,67 @@ def _gather_industry_peer_context(alert, cfg):
     )
 
 
+# 48h floor = don't re-surface what _gather_industry_peer_context already
+# found; 30d ceiling = old enough to plausibly be a slow-building root
+# cause, not so old it's no longer connected to today's move.
+_PRIOR_COVERAGE_MIN_HOURS = 48
+_PRIOR_COVERAGE_MAX_DAYS = 30
+
+
+def _gather_prior_coverage(alert, cfg):
+    """Looks 2-30 days BEFORE this alert for earlier news about the primary
+    company itself, or its displayed peers, that could be the real root
+    cause of today's move only now showing up in the price -- a supplier's
+    earlier earnings warning, a customer's guidance cut, a product issue
+    flagged weeks ago. Added 2026-12-23 per explicit user correction:
+    "memory" was pattern-matching against past VOLATILITY (has a move like
+    this happened to this ticker/industry before -- see the now-removed
+    _historical_move_fact), which the user said is NOT what they want --
+    they want the actual earlier news that explains THIS move, not a
+    generic "this kind of thing happens" analogy. Same cost shape as
+    _gather_industry_peer_context: free Google News fetches, no Groq
+    tokens. Returns "" if nothing turns up."""
+    primary = alert["primary"]
+    locale = _locale_for_ticker(primary["ticker"], cfg)
+    seen_titles = {_norm(alert["headline"]["title"])}
+    lines = []
+
+    for r in gather_related_headlines(
+        primary["company"], cfg, max_results=2,
+        lookback_hours=_PRIOR_COVERAGE_MAX_DAYS * 24,
+        min_lookback_hours=_PRIOR_COVERAGE_MIN_HOURS, locale=locale,
+    ):
+        key = _norm(r["title"])
+        if key in seen_titles:
+            continue
+        seen_titles.add(key)
+        lines.append(f'- "{r["title"]}" ({r["source"]}, {r["published"][:10]}) '
+                      f'[about {primary["company"]} itself]')
+
+    for p in alert["peers"]:
+        peer_locale = _locale_for_ticker(p["ticker"], cfg)
+        for r in gather_related_headlines(
+            p["company"], cfg, max_results=1,
+            lookback_hours=_PRIOR_COVERAGE_MAX_DAYS * 24,
+            min_lookback_hours=_PRIOR_COVERAGE_MIN_HOURS, locale=peer_locale,
+        ):
+            key = _norm(r["title"])
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+            lines.append(f'- "{r["title"]}" ({r["source"]}, {r["published"][:10]}) '
+                          f'[peer: {p["company"]}]')
+
+    if not lines:
+        return ""
+    return (
+        "\nEarlier coverage from before this move (2-30 days prior) -- check whether any "
+        "of this is the real root cause only now showing up in the price (a supplier's "
+        f"earlier warning, a customer's guidance cut, a product issue flagged weeks ago):\n"
+        f"{chr(10).join(lines)}\n"
+    )
+
+
 def write_analysis(alert, cfg):
     """Returns {business_model, sentiment, why_moved, read_across, memory},
     all strings. On any failure returns the same shape with a clear
@@ -851,11 +869,13 @@ def write_analysis(alert, cfg):
     Sector-wide alerts get extra same-story grounding: gather_related_
     headlines() on the triggering headline's own text pulls a handful of
     other recent headlines about that SAME story (not just the one that
-    triggered the alert) so the write-up -- especially "memory", which is
-    otherwise just the model's own recall -- has more than one data point to
-    reason from. _gather_industry_peer_context() runs for every alert type
-    (see its own docstring) and looks wider: the mover's industry and its
-    peers' own names, not just this one story."""
+    triggered the alert). _gather_industry_peer_context() runs for every
+    alert type (see its own docstring) and looks wider: the mover's
+    industry and its peers' own names, not just this one story.
+    _gather_prior_coverage() looks further BACK (2-30 days before this
+    alert) for earlier company/peer news that "memory" can cite as this
+    move's real root cause -- see that function's docstring for why this
+    replaced the old volatility-pattern framing."""
     headline = alert["headline"]
     primary = alert["primary"]
     peer_desc = "; ".join(
@@ -874,18 +894,13 @@ def write_analysis(alert, cfg):
             lines = "\n".join(f'- "{r["title"]}" ({r["source"]})' for r in related)
             context_block = f"\nOther recent coverage of this story:\n{lines}\n"
     context_block += _gather_industry_peer_context(alert, cfg)
+    context_block += _gather_prior_coverage(alert, cfg)
 
     facts_block = ""
     if alert.get("earnings_fact"):
         facts_block += (
             f"\nKnown recent corporate event -- treat this as the stated catalyst if it fits "
             f"the move: {alert['earnings_fact']}\n"
-        )
-    if alert.get("memory_fact"):
-        facts_block += (
-            f"\nOur own historical tracking data for this name/group -- prefer this over a "
-            f"general/invented historical analogy when writing the memory field: "
-            f"{alert['memory_fact']}\n"
         )
 
     # Instruction text below trimmed ~35% on 2026-10-30 (reworded, not
@@ -921,11 +936,14 @@ def write_analysis(alert, cfg):
         'is given, say so plainly and describe price action/sector flows instead",\n'
         '  "read_across": "1-2 sentences on the read-across for domestic/international peers, '
         'supply chain, or the wider industry",\n'
-        '  "memory": "1-2 sentences: has something like this -- this kind of shock, or this '
-        'company/sector under similar pressure -- happened before, and how did it play out. '
-        'Lead with the historical tracking data above if given (it\'s real, not a guess) '
-        f'rather than inventing a general analogy; otherwise use exactly \'{_NO_MEMORY}\' if '
-        'nothing solid comes to mind -- no weak/forced analogies"\n'
+        '  "memory": "1-2 sentences: does the earlier coverage above (if given) explain or '
+        'foreshadow this move -- cite the SPECIFIC earlier item (a supplier\'s earlier '
+        'warning, a customer\'s guidance cut, a product issue flagged weeks ago) and how it '
+        'connects. This is about this company\'s own or its peers\' PRIOR news, not a '
+        '\'has this kind of thing happened before in general\' analogy -- never invent a '
+        'historical parallel that is not grounded in the earlier coverage given. If no '
+        f'earlier coverage was given above, or none of it explains the move, say exactly '
+        f'\'{_NO_MEMORY}\'"\n'
         "}"
     )
     try:
@@ -1119,7 +1137,6 @@ def _build_sector_alert(group_label, moves, watchlist, cfg, state, alerts, headl
         "median_pct": result["median_pct"],
         "breadth_share_pct": result["breadth_share_pct"],
         "earnings_fact": _recent_earnings_fact(top_ticker, now, cfg),
-        "memory_fact": _historical_move_fact(top_ticker, industry, watchlist, cfg),
     })
 
 
@@ -1170,7 +1187,6 @@ def run_cycle(cfg):
             "peers": peers,
             "industry": info["industry"],
             "earnings_fact": _recent_earnings_fact(ticker, now, cfg),
-            "memory_fact": _historical_move_fact(ticker, info["industry"], watchlist, cfg),
         })
 
     # -- US pre-market: a live, still-forming move, not a regular-session ---
@@ -1200,7 +1216,6 @@ def run_cycle(cfg):
                 "peers": peers,
                 "industry": info["industry"],
                 "earnings_fact": _recent_earnings_fact(ticker, now, cfg),
-                "memory_fact": _historical_move_fact(ticker, info["industry"], watchlist, cfg),
             })
 
     # -- Sector-wide: two independent groupings over `tradeable`, both fed
