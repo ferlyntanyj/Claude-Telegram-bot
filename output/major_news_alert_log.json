@@ -26352,5 +26352,87 @@
       "look_out": "With no named catalyst, watch for follow-through in the next session to distinguish a one-day liquidity or positioning flush from the start of a sustained sector correction; any subsequent guidance or earnings calls from major memory or logic customers that reset volume assumptions would be the most likely near-term driver.",
       "memory": "Our own tracking shows 9 other names in the Semiconductor Equipment & Materials group triggered the same alert within the last 180 days, indicating this kind of multi-name intraday selloff in the equipment space has recurred frequently over the past half-year and does not necessarily precede a sustained trend."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T08:17:48.933728+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "MTX.DE",
+      "company": "MTU Aero Engines",
+      "pct": 7.381657511561768,
+      "last": 324.3999938964844,
+      "prev": 302.1000061035156,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "047810.KS",
+        "company": "Korea Aerospace",
+        "pct": 6.927710843373491
+      },
+      {
+        "ticker": "012450.KS",
+        "company": "Hanwha Aerospace",
+        "pct": 3.862660944205998
+      },
+      {
+        "ticker": "RHM.DE",
+        "company": "Rheinmetall",
+        "pct": 3.323027689552127
+      }
+    ],
+    "analysis": {
+      "business_model": "MTU Aero Engines designs and manufactures turbofan engines and engine components for commercial and business aircraft, with maintenance and aftermarket services as a key revenue stream.",
+      "sentiment": "Bullish - multi-geography A&D sector bid with no negative catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade) is identified in the available data; the move appears to be a sector-wide price action with multiple Aerospace & Defense names rising simultaneously across Europe and Korea.",
+      "read_across": "Korea Aerospace (+6.9%), Hanwha Aerospace (+3.9%), and Rheinmetall (+3.3%) all moved in the same session, suggesting a broad international A&D bid rather than a single-name event.",
+      "look_out": "Without a named catalyst, watch for follow-through in the next session to distinguish a one-day flow spike from a sustained sector re-rating; a specific corporate or macro trigger may emerge in subsequent coverage.",
+      "memory": "This ticker has triggered the same alert twice in the last 180 days, most recently on 2026-12-21 (+7.0%), and 10 other names in the Aerospace & Defense group have also triggered during that window, indicating this is a recurring pattern of sharp intraday moves within the sector rather than an isolated event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T08:17:48.933739+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Germany · XETRA",
+    "primary": {
+      "ticker": "PAH3.DE",
+      "company": "Porsche SE",
+      "pct": 6.121554731771495,
+      "last": 24.270000457763672,
+      "prev": 22.8700008392334,
+      "currency": "EUR"
+    },
+    "peers": [
+      {
+        "ticker": "GM",
+        "company": "General Motors",
+        "pct": 7.438310158113159
+      },
+      {
+        "ticker": "F",
+        "company": "Ford Motor Company",
+        "pct": 5.396293101597438
+      },
+      {
+        "ticker": "7267.T",
+        "company": "Honda Motor Co., Ltd.",
+        "pct": 4.626623376623384
+      }
+    ],
+    "analysis": {
+      "business_model": "Porsche SE is a German holding company whose primary asset is its equity stake in Porsche AG, the sports-car manufacturer. Its value is derived largely from the performance of that holding rather than from operating its own vehicle production.",
+      "sentiment": "Bullish - broad auto sector rally with no single negative catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action) is identified in the available data. The move appears to be a sector-wide rally in auto manufacturers, with GM +7.4%, Ford +5.4%, and Honda +4.6% all moving in the same direction, suggesting a macro or sector-flow driver rather than a company-specific event.",
+      "read_across": "All major domestic and international auto peers are participating in the rally simultaneously, indicating a sector-wide re-rating rather than idiosyncratic news. The breadth (four other names in the Auto Manufacturers group also triggering alerts) suggests investors are rotating into or repositioning in the auto complex broadly.",
+      "look_out": "Without a clear catalyst, the key risk is that this moves as a non-fundamental flow reversal — watch whether auto names can sustain gains over the next few sessions or fade once easy flow is exhausted. Any upcoming earnings or guidance from major OEMs will be the first hard test of whether fundamentals are catching up to the price move.",
+      "memory": "Our own tracking shows 4 other names in the Auto Manufacturers group have also triggered this alert within the last 180 days, indicating sector-wide rallies in this complex are a recurring pattern over the past six months rather than a one-off event."
+    }
   }
 ]

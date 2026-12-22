@@ -1675,9 +1675,9 @@
       "last_move_asof": "2026-12-21"
     },
     "single:MTX.DE": {
-      "last_alert_utc": "2026-12-21T08:16:53.566324+00:00",
-      "last_move_pct": -8.841275899999212,
-      "last_move_asof": "2026-12-18"
+      "last_alert_utc": "2026-12-22T08:17:48.315454+00:00",
+      "last_move_pct": 7.381657511561768,
+      "last_move_asof": "2026-12-22"
     },
     "single:DTG.DE": {
       "last_alert_utc": "2026-12-21T11:47:53.292296+00:00",
@@ -1718,9 +1718,14 @@
       "last_alert_utc": "2026-12-22T06:04:45.221518+00:00",
       "last_move_pct": -6.173526140155728,
       "last_move_asof": "2026-12-22"
+    },
+    "single:PAH3.DE": {
+      "last_alert_utc": "2026-12-22T08:17:48.924509+00:00",
+      "last_move_pct": 6.121554731771495,
+      "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T08:00:47.040001+00:00",
+  "last_run_utc": "2026-12-22T08:15:33.032135+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4196,9 +4201,6 @@
     },
     "single:MRO.L": {
       "last_attempt_utc": "2026-12-10T08:16:59.362191+00:00"
-    },
-    "single:PAH3.DE": {
-      "last_attempt_utc": "2026-11-27T08:19:28.626595+00:00"
     },
     "single:SMT.L": {
       "last_attempt_utc": "2026-11-27T08:36:43.015964+00:00"
