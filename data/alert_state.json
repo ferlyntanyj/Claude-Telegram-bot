@@ -1750,7 +1750,7 @@
       "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T17:30:46.320526+00:00",
+  "last_run_utc": "2026-12-22T17:45:35.025541+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4405,7 +4405,7 @@
       "last_attempt_utc": "2026-12-22T04:47:56.984188+00:00"
     },
     "single:SNPS": {
-      "last_attempt_utc": "2026-12-22T15:32:13.953813+00:00"
+      "last_attempt_utc": "2026-12-22T17:47:41.701392+00:00"
     }
   },
   "ticker_alert_dates": {
