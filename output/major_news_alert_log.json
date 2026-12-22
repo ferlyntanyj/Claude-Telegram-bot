@@ -25491,5 +25491,292 @@
       "look_out": "With no stated catalyst, the critical near-term question is volume and follow-through; an unexplained 13% jump in a smaller-cap name risks mean reversion if no fundamental driver emerges.",
       "memory": "No clear historical parallel comes to mind."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237946+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "005380.KS",
+      "company": "Hyundai Motor",
+      "pct": 15.229357798165143,
+      "last": 314000.0,
+      "prev": 272500.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "GM",
+        "company": "General Motors",
+        "pct": 7.438310158113159
+      },
+      {
+        "ticker": "000270.KS",
+        "company": "Kia",
+        "pct": 7.1651090342679025
+      },
+      {
+        "ticker": "F",
+        "company": "Ford Motor Company",
+        "pct": 5.396293101597438
+      }
+    ],
+    "analysis": {
+      "business_model": "Hyundai Motor designs, manufactures, and sells passenger and commercial vehicles globally, with significant operations in North America, Europe, and emerging markets.",
+      "sentiment": "Bullish - no catalyst identified, broad sector momentum",
+      "why_moved": "No specific news catalyst is identified in the available data; the +15.2% intraday move appears to be part of a sector-wide auto rally rather than a company-specific event.",
+      "read_across": "Global auto peers moved in the same direction (GM +7.4%, Kia +7.2%, Ford +5.4%), consistent with a sector-flow or macro-driven bid rather than a single-name idiosyncratic catalyst.",
+      "look_out": "Without an identifiable fundamental driver, watch for fade risk into the close and whether the move holds at the next open; a sector-wide rally lacking news support often gives back gains quickly.",
+      "memory": "No clear historical parallel comes to mind."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237959+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "028260.KS",
+      "company": "Samsung C&T",
+      "pct": 6.937394247038919,
+      "last": 316000.0,
+      "prev": 295500.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "000720.KS",
+        "company": "Hyundai E&C",
+        "pct": 4.0791100123609425
+      },
+      {
+        "ticker": "601668.SS",
+        "company": "China State Construction Engineering",
+        "pct": -1.6842089201274724
+      },
+      {
+        "ticker": "601868.SS",
+        "company": "China Energy Engineering Corporation",
+        "pct": 1.3043466092057088
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung C&T is the engineering, construction, logistics, and retail arm of the Samsung Group, with E&C (infrastructure and building construction) as a major revenue driver.",
+      "sentiment": "Bullish - strong +6.9% intraday gain with domestic peer confirmation",
+      "why_moved": "No specific catalyst identified; the move is flagged as price action only. The rally appears driven by sector-level flows within Korean construction rather than a company-specific event.",
+      "read_across": "Hyundai E&C's concurrent +4.1% gain suggests a domestic Korean construction sector bid, while Chinese construction names are mixed (-1.7% to +1.3%), indicating the move is not a broad global E&C rally.",
+      "look_out": "With no identifiable catalyst, the key risk is a mean-reversion fade if the move lacks follow-through tomorrow; watch whether the broader Korean E&C group sustains or the gains prove isolated to a one-day rotation.",
+      "memory": "Our own tracking shows this ticker triggered the same alert only once in the last 180 days (2026-09-21, +5.1%), and 5 other names in the Engineering & Construction group also triggered it in the same window — pointing to episodic sector-level moves rather than a sustained trend."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237963+00:00",
+    "type": "single_stock",
+    "headline": "김호령, 4년 55억에 KIA 떠나 키움 간다",
+    "source": "중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yY1JMeU43YUZBdkFZbXl3U3M3WmxzS2lZZWk3Q2tEUGFXNnRUMDV2VnEzNzJTYUEwVjBtR09lV21hN0Riemg0cnZrT3dGdWJPSkNJekpR?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "000270.KS",
+      "company": "Kia",
+      "pct": 7.1651090342679025,
+      "last": 103200.0,
+      "prev": 96300.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "005380.KS",
+        "company": "Hyundai Motor",
+        "pct": 15.229357798165143
+      },
+      {
+        "ticker": "GM",
+        "company": "General Motors",
+        "pct": 7.438310158113159
+      },
+      {
+        "ticker": "F",
+        "company": "Ford Motor Company",
+        "pct": 5.396293101597438
+      }
+    ],
+    "analysis": {
+      "business_model": "Kia is a South Korean automotive manufacturer producing passenger cars, SUVs, and commercial vehicles sold primarily through its own global dealer network.",
+      "sentiment": "Neutral - headline is a KBO baseball transfer, not an auto-company catalyst",
+      "why_moved": "The headline concerns baseball player Kim Ho-ryong's 4-year, 5.5 B KRW contract move from KIA Tigers to Kiwoom Heroes; no corporate or sector catalyst for Kia Motors' +7.2% intraday move is stated in the provided text. The price action appears unrelated to this headline.",
+      "read_across": "Peers moved in the same direction (Hyundai Motor +15.2%, GM +7.4%, Ford +5.4%), suggesting a broad auto-sector bid rather than a company-specific event, though the driver is not identified in the given text.",
+      "look_out": "Without a stated catalyst, the follow-through risk is that the +7.2% move may be sector-wide momentum or technical; watch whether the broader auto group sustains gains on volume in the next session.",
+      "memory": "This ticker has triggered this alert 1x in our own tracking over the last 180 days, most recently 2026-10-19 (+5.3%), indicating episodic rather than trend-following volatility in the name."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237966+00:00",
+    "type": "single_stock",
+    "headline": "한화에어로스페이스, 8천612억원 규모 대공포 '천호' 3차 양산",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiT3p2azZpcHNkLXRpVklKTExuTUVOVURQNVNVSmhvUWZ0UnRaYmpuaWQwcEFkQlJTZDc4V3dqZmNzeXZRSVkwYzJ2eVNDdEFrSkxaWVJPYXVsRHPSAWBBVV95cUxOMWFuQXdBSWdkcWh0Y25ITXE1MDFjLW9oT1Q2OW1xZWpYWkRYVWxaQmJ6WE5wMUs4MGZ2ODRYN1pVXzlBMVF3a25jMnBoVTItVGo5QWFGejVzYk8yb1Y1X2k?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "012450.KS",
+      "company": "Hanwha Aerospace",
+      "pct": 11.483253588516739,
+      "last": 699000.0,
+      "prev": 627000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "000768.SZ",
+        "company": "AVIC Aircraft",
+        "pct": 9.845360231799894
+      },
+      {
+        "ticker": "MTX.DE",
+        "company": "MTU Aero Engines",
+        "pct": -8.841275899999212
+      },
+      {
+        "ticker": "079550.KS",
+        "company": "LIG Nex1",
+        "pct": 7.307692307692304
+      }
+    ],
+    "analysis": {
+      "business_model": "Hanwha Aerospace is a South Korean defense and aerospace manufacturer that produces weapons systems including the 'Cheonho' anti-aircraft gun platform, sold to military customers under government contract batches.",
+      "sentiment": "Bullish - 861.2 billion KRW contract win for third-batch Cheonho production",
+      "why_moved": "Yonhap News reported a 861.2 billion KRW contract for the third batch of mass production of the 'Cheonho' anti-aircraft gun, directly driving the +11.5% intraday surge.",
+      "read_across": "Domestic peer LIG Nex1 rose +7.3%, suggesting positive spillover within the Korean defense complex, while MTU Aero's -8.8% decline indicates the move is specific to the Korean defense order-book rather than a broad global aerospace rally.",
+      "look_out": "Watch for follow-on contract announcements from other Korean defense primes and whether the A&D group's 10 other alert-triggering names continue to trade in sync or diverge.",
+      "memory": "This ticker has triggered the same alert 2x in the last 180 days, most recently on 2026-10-26 with a -5.2% move, and 10 other Aerospace & Defense names have also triggered in the same window, indicating elevated two-way volatility across the group rather than a one-directional trend."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237968+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "006800.KS",
+      "company": "Mirae Asset Securities",
+      "pct": 8.141962421711902,
+      "last": 25900.0,
+      "prev": 23950.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "071050.KS",
+        "company": "Korea Investment",
+        "pct": 5.054151624548742
+      },
+      {
+        "ticker": "016360.KS",
+        "company": "Samsung Securities",
+        "pct": 4.533678756476678
+      },
+      {
+        "ticker": "005940.KS",
+        "company": "NH Investment & Securities",
+        "pct": 2.754237288135597
+      }
+    ],
+    "analysis": {
+      "business_model": "Mirae Asset Securities is a Korean investment bank whose core revenue drivers are brokerage commissions, asset management fees, and proprietary trading, serving retail and institutional clients across domestic and cross-border markets.",
+      "sentiment": "Bullish - broad Korean discount broker sector rallying in tandem",
+      "why_moved": "No specific catalyst is identified; this is a price-only alert with no accompanying headline or coverage. The move is sector-wide, with every major Korean discount broker rising 2.8%–8.1%, consistent with a broad equity-trading-volume surge or sector-level flow into Korean brokers.",
+      "read_across": "The entire Korean discount-broker cohort is participating—Mirae Asset +8.1%, Korea Investment +5.1%, Samsung Securities +4.5%, NH Investment +2.8%—pointing to a sector-wide bid rather than a single-name idiosyncratic event, likely tied to elevated overall KRX trading volumes.",
+      "look_out": "Watch whether KRX daily trading volume and retail investor activity sustain the elevated levels driving these gains; with no named catalyst, follow-through depends on continued market turnover rather than a one-off headline.",
+      "memory": "Our tracking shows this name triggered a similar alert once in the last 180 days, on 2026-09-22 (+5.8%), indicating these are episodic sector-level surges rather than a persistent trend specific to Mirae Asset."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237970+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "272210.KS",
+      "company": "Hanwha Systems",
+      "pct": 6.7164179104477695,
+      "last": 71500.0,
+      "prev": 67000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "012450.KS",
+        "company": "Hanwha Aerospace",
+        "pct": 11.483253588516739
+      },
+      {
+        "ticker": "000768.SZ",
+        "company": "AVIC Aircraft",
+        "pct": 9.845360231799894
+      },
+      {
+        "ticker": "MTX.DE",
+        "company": "MTU Aero Engines",
+        "pct": -8.841275899999212
+      }
+    ],
+    "analysis": {
+      "business_model": "South Korean defense contractor primarily producing armored fighting vehicles, ammunition, and related military hardware; part of the broader Hanwha group in the Aerospace & Defense sector.",
+      "sentiment": "Bullish - Asian defense names moving in tandem on sector-wide strength",
+      "why_moved": "No specific catalyst is identified in the available data; this is a price-only move. The stock rose +6.7% intraday alongside Hanwha Aerospace (+11.5%) and AVIC Aircraft (+9.8%), suggesting a sector-level flow into Asian aerospace & defense names.",
+      "read_across": "Positive read-across for Asian aerospace & defense peers (Hanwha Aerospace, AVIC Aircraft both up double-digit or near it), but notably divergent from European aerospace (MTU Aero Engines -8.8%), suggesting the move is regionally or theme-specific rather than a global defense re-rating.",
+      "look_out": "Whether the Asian defense strength extends or reverses, given MTU's sharp decline signals disagreement on aerospace & defense valuation across regions; also whether this triggers the same alert again given its recurrence.",
+      "memory": "This name has triggered the same alert 4 times in the last 180 days (most recently 2026-10-27, +5.8%), and 10 other Aerospace & Defense names have also triggered it in the same window — indicating this is a recurring volatility pattern in the group rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T00:24:27.237972+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "307950.KS",
+      "company": "Hyundai AutoEver",
+      "pct": 13.685474189675872,
+      "last": 473500.0,
+      "prev": 416500.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "IT",
+        "company": "Gartner",
+        "pct": -2.1960932948993817
+      },
+      {
+        "ticker": "002236.SZ",
+        "company": "Zhejiang Dahua Technology",
+        "pct": 2.1857902139337693
+      },
+      {
+        "ticker": "NXT.AX",
+        "company": "NextDC",
+        "pct": 2.0194499631619234
+      }
+    ],
+    "analysis": {
+      "business_model": "Hyundai AutoEver is a Hyundai Motor Group subsidiary that develops and delivers IT systems, software, and digital transformation solutions primarily for the automotive and mobility sectors.",
+      "sentiment": "Bullish - idiosyncratic spike with no identified sector-wide driver",
+      "why_moved": "No specific catalyst is identified in the available data; the source is flagged as price data only with no news story attached. The +13.7% intraday move from 416,500 to 473,500 KRW appears to be a specific, isolated price event.",
+      "read_across": "Peer reaction is muted and mixed (Gartner -2.2%, Zhejiang Dahua +2.2%, NextDC +2.0%), suggesting the move is company-specific rather than a broader Information Technology Services sector signal.",
+      "look_out": "Without a named catalyst, the key risk is mean-reversion on the +13.7% pop; watch whether volume and follow-through in the next session confirm a genuine re-rating or whether the move fades.",
+      "memory": "Our own tracking shows this name triggered the same alert once in the last 180 days (2026-09-22, +7.5%), and 6 other IT Services names have also triggered it in the same window — indicating episodic, non-trending volatility rather than a sustained trend."
+    }
   }
 ]
