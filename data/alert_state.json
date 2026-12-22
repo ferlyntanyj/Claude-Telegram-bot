@@ -1400,8 +1400,8 @@
       "last_move_asof": null
     },
     "premarket:AMAT": {
-      "last_alert_utc": "2026-10-30T11:48:28.682266+00:00",
-      "last_move_pct": -6.0063086,
+      "last_alert_utc": "2026-12-22T12:33:09.760280+00:00",
+      "last_move_pct": -6.0267487,
       "last_move_asof": null
     },
     "premarket:LRCX": {
@@ -1725,7 +1725,7 @@
       "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T12:15:40.886198+00:00",
+  "last_run_utc": "2026-12-22T12:30:38.439564+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3628,9 +3628,6 @@
     },
     "premarket:AXON": {
       "last_attempt_utc": "2026-11-23T14:40:33.097437+00:00"
-    },
-    "premarket:AMAT": {
-      "last_attempt_utc": "2026-11-27T09:18:19.132777+00:00"
     },
     "premarket:DELL": {
       "last_attempt_utc": "2026-12-11T13:47:22.326792+00:00"
