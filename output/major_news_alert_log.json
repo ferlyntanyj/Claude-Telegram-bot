@@ -26926,5 +26926,46 @@
       "look_out": "With no named catalyst, watch whether the sector-wide decline extends into the following days or stabilizes, and monitor for any emerging commentary on semiconductor capital expenditure plans from major customers (foundries, memory makers) that could confirm or rule out a demand-driven repricing.",
       "memory": "Our own tracking shows Qnity triggered this same alert once in the last 180 days, on 2026-10-30 with an -8.7% move, and 10 other names in the Semiconductor Equipment & Materials group also triggered it during that window—indicating this is a recurring pattern of clustered sector-wide drops rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T14:03:05.956284+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "CIEN",
+      "company": "Ciena",
+      "pct": -6.0705085,
+      "last": 275.73,
+      "prev": 293.56,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "300308.SZ",
+        "company": "Zhongji Innolight",
+        "pct": -9.908432880057994
+      },
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "000500.KS",
+        "company": "Gaon Cable",
+        "pct": -4.210526315789476
+      }
+    ],
+    "analysis": {
+      "business_model": "Ciena designs and sells optical transport and packet networking equipment that moves data across long-haul and metro fiber networks for telcos, carriers, and enterprise carriers.",
+      "sentiment": "Bearish - broad optical/comm-equipment sector selloff, no offsetting catalyst",
+      "why_moved": "No specific catalyst or news story is identified for this move. The price action (CIEN -6.1%) arrived alongside sharp declines in global optical and comm-equipment peers, suggesting a sector-wide flow or sentiment shift rather than a company-specific event.",
+      "read_across": "Zhongji Innolight (-9.9%), Accton (-9.8%), and Gaon Cable (-4.2%) all fell in tandem, indicating the selloff spans Chinese, Taiwanese, and Korean optical/networking names alongside the US, pointing to a sector-level de-risking in communication equipment equities.",
+      "look_out": "With six other names in the Communication Equipment group having triggered the same alert in the past 180 days, watch whether this episode proves part of a sustained sector re-rating or fades within a day or two without follow-through in volume or additional names.",
+      "memory": "CIEN itself has triggered this alert three times in the last 180 days, most recently on 2026-10-30 with a -7.6% intraday move, indicating a pattern of recurring sharp down-legs in this name. The broader group has seen six other names hit the same threshold over the same window, suggesting the Communication Equipment cohort is experiencing elevated volatility rather than an isolated event."
+    }
   }
 ]
