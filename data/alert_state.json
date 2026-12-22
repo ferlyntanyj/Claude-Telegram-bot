@@ -1345,8 +1345,8 @@
       "last_move_asof": null
     },
     "premarket:MRVL": {
-      "last_alert_utc": "2026-10-30T10:48:40.591815+00:00",
-      "last_move_pct": -6.077672,
+      "last_alert_utc": "2026-12-22T10:18:00.253215+00:00",
+      "last_move_pct": -6.403658,
       "last_move_asof": null
     },
     "premarket:GLW": {
@@ -1725,7 +1725,7 @@
       "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T10:00:47.628399+00:00",
+  "last_run_utc": "2026-12-22T10:15:32.929641+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -3628,9 +3628,6 @@
     },
     "premarket:LRCX": {
       "last_attempt_utc": "2026-12-04T14:03:30.281393+00:00"
-    },
-    "premarket:MRVL": {
-      "last_attempt_utc": "2026-12-04T14:03:41.229499+00:00"
     },
     "premarket:ABNB": {
       "last_attempt_utc": "2026-11-06T13:34:58.324273+00:00"
