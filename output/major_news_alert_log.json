@@ -27663,5 +27663,45 @@
       "read_across": "Keysight's -5.2% move confirms broad weakness across the optical/test-and-measurement sector, while Codan (+2.1%) and Keyence (+1.5%) held roughly flat, suggesting the selloff is concentrated in the US-listed optical/photonic names rather than a global industry-wide fundamental shock.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T23:32:01.673917+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Australia · ASX",
+    "primary": {
+      "ticker": "LYC.AX",
+      "company": "Lynas Rare Earths",
+      "pct": 7.189117142771906,
+      "last": 16.549999237060547,
+      "prev": 15.4399995803833,
+      "currency": "AUD"
+    },
+    "peers": [
+      {
+        "ticker": "600111.SS",
+        "company": "China Northern Rare Earth Group",
+        "pct": 4.88755964825629
+      },
+      {
+        "ticker": "5713.T",
+        "company": "Sumitomo Metal Mining Co., Ltd.",
+        "pct": -2.8146230993206123
+      },
+      {
+        "ticker": "MIN.AX",
+        "company": "Mineral Resources",
+        "pct": 1.0358006891537208
+      }
+    ],
+    "analysis": {
+      "business_model": "Lynas Rare Earths is a producer of rare earth elements, mining and processing ore (primarily from its Mount Weld operation in Western Australia) into oxides and concentrated products used in permanent magnets, electronics, and industrial applications.",
+      "sentiment": "Bullish - strong intraday gain with confirmed peer support from China Northern Rare Earth",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action, or peer news) is stated in the provided text. The headline explicitly notes 'no specific news story found — price move only,' so this is a price action/sector flow move without a named driver.",
+      "read_across": "China Northern Rare Earth (+4.9%) moving in the same direction suggests a sector-wide rare earths bid, while Sumitomo Metal Mining (-2.8%) diverging and Mineral Resources (+1.0%) staying flat indicate the move is concentrated in the pure-play rare earth names rather than a broad materials rally.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]

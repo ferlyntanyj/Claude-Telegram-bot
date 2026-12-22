@@ -1748,9 +1748,14 @@
       "last_alert_utc": "2026-12-22T15:18:57.868885+00:00",
       "last_move_pct": -6.454941714601981,
       "last_move_asof": "2026-12-22"
+    },
+    "single:LYC.AX": {
+      "last_alert_utc": "2026-12-22T23:32:01.660277+00:00",
+      "last_move_pct": 7.189117142771906,
+      "last_move_asof": "2026-12-23"
     }
   },
-  "last_run_utc": "2026-12-22T23:15:38.881283+00:00",
+  "last_run_utc": "2026-12-22T23:30:42.416430+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1814,9 +1819,6 @@
     },
     "single:COL.AX": {
       "last_attempt_utc": "2026-11-01T23:17:40.332369+00:00"
-    },
-    "single:LYC.AX": {
-      "last_attempt_utc": "2026-12-14T04:02:40.891498+00:00"
     },
     "single:REH.AX": {
       "last_attempt_utc": "2026-11-01T23:18:01.930390+00:00"
@@ -4412,6 +4414,7 @@
     }
   },
   "ticker_alert_dates": {
-    "COHR": "2026-12-22"
+    "COHR": "2026-12-22",
+    "LYC.AX": "2026-12-22"
   }
 }
