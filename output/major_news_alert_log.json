@@ -26885,5 +26885,46 @@
       "look_out": "Watch for whether the sector-wide move deepens into the next session or if a specific catalyst (macro data, a major customer guidance cut, or a policy signal) emerges to confirm or refute a sustained de-rating in the equipment group.",
       "memory": "Teradyne has triggered this same alert 3 times in our tracking over the last 180 days, most recently on 2026-10-30 with a -7.7% move. Nine other names in the Semiconductor Equipment & Materials group have also triggered this alert in the same window, suggesting the group experiences clustered downside episodes of this magnitude as a recurring pattern."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T13:50:37.586676+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "Q",
+      "company": "Qnity Electronics",
+      "pct": -6.7761045,
+      "last": 106.76,
+      "prev": 114.5,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "042700.KS",
+        "company": "Hanmi Semiconductor",
+        "pct": -6.507230255839824
+      },
+      {
+        "ticker": "002371.SZ",
+        "company": "NAURA Technology Group",
+        "pct": -4.534773297753592
+      },
+      {
+        "ticker": "688012.SS",
+        "company": "Advanced Micro-Fabrication Equipment",
+        "pct": -4.107599393610595
+      }
+    ],
+    "analysis": {
+      "business_model": "Qnity Electronics designs and manufactures electroplating and electrochemical equipment used in advanced semiconductor packaging and interconnect processes (e.g., through-silicon via, copper interconnect).",
+      "sentiment": "Bearish - no catalyst identified, broad semiconductor equipment group selling",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade/downgrade, or regulatory action) was identified for this move. The price action occurred alongside a broad pullback across the semiconductor equipment group, suggesting sector-level flow or macro repricing rather than a company-specific event.",
+      "read_across": "Hanmi Semiconductor (-6.5%), NAURA Technology (-4.5%), and Advanced Micro-Fabrication Equipment (-4.1%) all declined in the same session, indicating this is a group-wide semiconductor equipment sell-off rather than an idiosyncratic Qnity event. The breadth across geographies (Korea, China, US) points to a shared driver—likely sentiment on end-market capex or a macro factor hitting the sector uniformly.",
+      "look_out": "With no named catalyst, watch whether the sector-wide decline extends into the following days or stabilizes, and monitor for any emerging commentary on semiconductor capital expenditure plans from major customers (foundries, memory makers) that could confirm or rule out a demand-driven repricing.",
+      "memory": "Our own tracking shows Qnity triggered this same alert once in the last 180 days, on 2026-10-30 with an -8.7% move, and 10 other names in the Semiconductor Equipment & Materials group also triggered it during that window—indicating this is a recurring pattern of clustered sector-wide drops rather than a one-off event."
+    }
   }
 ]
