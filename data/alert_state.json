@@ -318,9 +318,9 @@
       "last_move_asof": "2026-10-05"
     },
     "single:COHR": {
-      "last_alert_utc": "2026-10-30T13:55:24.277549+00:00",
-      "last_move_pct": -8.987440862704988,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T17:02:08.642784+00:00",
+      "last_move_pct": -14.205388421274701,
+      "last_move_asof": "2026-12-22"
     },
     "single:NXT.L": {
       "last_alert_utc": "2026-09-18T14:17:12.585324+00:00",
@@ -1750,7 +1750,7 @@
       "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T16:51:10.553098+00:00",
+  "last_run_utc": "2026-12-22T17:01:00.607253+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2195,9 +2195,6 @@
     },
     "single:BE": {
       "last_attempt_utc": "2026-12-17T19:22:03.144502+00:00"
-    },
-    "single:COHR": {
-      "last_attempt_utc": "2026-12-22T14:55:13.922801+00:00"
     },
     "single:FLEX": {
       "last_attempt_utc": "2026-12-17T18:47:45.894227+00:00"
@@ -4410,5 +4407,8 @@
     "single:SNPS": {
       "last_attempt_utc": "2026-12-22T15:32:13.953813+00:00"
     }
+  },
+  "ticker_alert_dates": {
+    "COHR": "2026-12-22"
   }
 }
