@@ -26024,5 +26024,87 @@
       "look_out": "Watch for follow-through or mean-reversion in the Electronic Components group over the next few sessions and whether any macro data point (PMI, AI-hardware guidance from hyperscalers) provides a confirmable narrative for the flow.",
       "memory": "Unimicron has triggered this same alert 3 times in the last 180 days, most recently 2026-10-21 (+8.5%), and 14 other names in the Electronic Components group have also triggered it in the same window — indicating episodic, two-way volatility in the group rather than a one-directional regime shift."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T05:03:04.867763+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 9.961190168175937,
+      "last": 850.0,
+      "prev": 773.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "000660.KS",
+        "company": "SK Hynix",
+        "pct": -5.292702485966316
+      },
+      {
+        "ticker": "2303.TW",
+        "company": "UMC",
+        "pct": -4.288933959150365
+      },
+      {
+        "ticker": "300223.SZ",
+        "company": "Ingenic Semiconductor",
+        "pct": -3.586899775091723
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek is a fabless semiconductor company designing connectivity and interface chips (Wi-Fi, Bluetooth, USB, audio, and video) embedded in consumer electronics, PCs, and networking devices.",
+      "sentiment": "Bullish - idiosyncratic spike while sector peers decline sharply",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, downgrade, or regulatory action) is identified in the available data; this is a price-data-only alert. The +10.0% move is decoupled from the broader semiconductor group, where key peers are down 3.6–5.3%, suggesting a stock-specific flow or positioning event rather than a sector-wide driver.",
+      "read_across": "SK Hynix (-5.3%), UMC (-4.3%), and Ingenic Semiconductor (-3.6%) are all down meaningfully, indicating the strength in Realtek is not a sector-wide signal. The wider semis group is under pressure, so any momentum trade here lacks near-term sector tailwind.",
+      "look_out": "Without an identifiable catalyst, the key risk is a quick reversal if the move proved to be algorithmic or liquidity-driven rather than fundamental. Monitor whether volume sustains and whether any corporate announcement or analyst note surfaces in the next session.",
+      "memory": "Our own tracking shows this ticker has triggered the same alert 5 times in the last 180 days, most recently 2026-12-22 (+9.4%), and 19 other Semiconductors names have also triggered it in the same window — suggesting this is a recurring pattern of sharp, idiosyncratic moves in this name rather than a novel event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T05:03:04.867777+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3037.TW",
+      "company": "Unimicron",
+      "pct": -9.984639016897079,
+      "last": 586.0,
+      "prev": 651.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -6.793200541390954
+      },
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": -5.223880597014929
+      },
+      {
+        "ticker": "300408.SZ",
+        "company": "Chaozhou Three-Circle",
+        "pct": -5.017495528747329
+      }
+    ],
+    "analysis": {
+      "business_model": "Unimicron is a Taiwanese manufacturer of printed circuit boards (PCBs) and multilayer ceramic capacitors (MLCCs), serving electronics and consumer-device supply chains.",
+      "sentiment": "Bearish - no named catalyst; broad sector-wide PCB/component sell-off",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade/downgrade, or regulatory event) is stated in the available data. The move appears to be a sector-wide de-risking in Electronic Components, with Unimicron the largest decliner at -10.0% and multiple PCB/MLCC names down 5-7% in tandem.",
+      "read_across": "Shennan Circuits, Nan Ya Plastics, and Chaozhou Three-Circle are all down 5-7%, indicating the pressure is group-level (Electronic Components) rather than idiosyncratic to Unimicron. With 14 other names in the group also triggering the alert in the last 180 days, this points to a sustained sector de-rating rather than a one-off event.",
+      "look_out": "Watch whether the -10% level holds or gives back some ground, and whether the 14 other group triggers cluster around a common sub-theme (AI capex, inventory correction, or China demand) that would clarify the driver.",
+      "memory": "Unimicron has triggered this same alert 4 times in the last 180 days, most recently on 2026-12-22 at -6.9%, and 14 other Electronic Components names have done so in the same window — suggesting a recurring pattern of sharp intraday drawdowns across the group rather than a novel shock."
+    }
   }
 ]
