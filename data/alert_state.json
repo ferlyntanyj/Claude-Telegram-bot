@@ -1704,7 +1704,7 @@
       "last_move_asof": "2026-12-21"
     }
   },
-  "last_run_utc": "2026-12-22T02:15:38.316420+00:00",
+  "last_run_utc": "2026-12-22T02:30:45.159373+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4459,6 +4459,9 @@
     },
     "single:GM": {
       "last_attempt_utc": "2026-12-21T19:30:52.361551+00:00"
+    },
+    "sector:south korea healthcare": {
+      "last_attempt_utc": "2026-12-22T02:32:45.433244+00:00"
     }
   }
 }
