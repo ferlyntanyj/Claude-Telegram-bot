@@ -241,9 +241,9 @@
       "last_move_asof": "2026-12-22"
     },
     "sector:semiconductor equipment materials": {
-      "last_alert_utc": "2026-10-30T14:32:49.275826+00:00",
-      "last_move_pct": -5.0552304104745645,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T15:03:25.509661+00:00",
+      "last_move_pct": -7.103070755064911,
+      "last_move_asof": "2026-12-22"
     },
     "sector:apparel retail": {
       "last_alert_utc": "2026-09-18T07:33:49.872743+00:00",
@@ -351,9 +351,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:STX": {
-      "last_alert_utc": "2026-10-30T14:32:48.694760+00:00",
-      "last_move_pct": -6.187269637955827,
-      "last_move_asof": "2026-10-30"
+      "last_alert_utc": "2026-12-22T15:03:24.491079+00:00",
+      "last_move_pct": -6.089785581681473,
+      "last_move_asof": "2026-12-22"
     },
     "single:AAI.AX": {
       "last_alert_utc": "2026-09-22T00:05:38.828306+00:00",
@@ -604,9 +604,9 @@
       "last_move_pct": 5.022536225237184
     },
     "sector:computer hardware": {
-      "last_alert_utc": "2026-12-21T02:32:33.443366+00:00",
-      "last_move_pct": 2.370933193908009,
-      "last_move_asof": "2026-12-21"
+      "last_alert_utc": "2026-12-22T15:03:24.994505+00:00",
+      "last_move_pct": -4.251538987235409,
+      "last_move_asof": "2026-12-22"
     },
     "single:CRWD": {
       "last_alert_utc": "2026-12-18T14:50:10.114180+00:00",
@@ -1745,7 +1745,7 @@
       "last_move_asof": "2026-12-22"
     }
   },
-  "last_run_utc": "2026-12-22T14:45:34.207537+00:00",
+  "last_run_utc": "2026-12-22T15:00:54.394856+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2037,9 +2037,6 @@
     },
     "single:FDXF": {
       "last_attempt_utc": "2026-11-02T18:47:48.931660+00:00"
-    },
-    "single:STX": {
-      "last_attempt_utc": "2026-12-17T19:19:02.317894+00:00"
     },
     "single:CIEN": {
       "last_attempt_utc": "2026-12-17T19:51:05.880313+00:00"

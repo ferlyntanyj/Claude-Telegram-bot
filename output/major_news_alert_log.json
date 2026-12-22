@@ -27377,5 +27377,128 @@
       "look_out": "With no identifiable single catalyst, the key follow-through risk is whether the move extends into a multi-day trend or reverses within a day; watch for whether additional names in the group trigger the same alert or whether a clarifying commentary (macro data, a major customer signal) emerges to confirm or negate a fundamental driver.",
       "memory": "TER has triggered this alert 4 times in our tracking over the last 180 days, most recently on 2026-12-22 at -6.6%, and 10 other names in the Semiconductor Equipment & Materials group have also triggered within the same window — indicating this is a recurring pattern of sharp intra-day sector resets rather than a one-off event."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T15:03:25.522193+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "STX",
+      "company": "Seagate Technology",
+      "pct": -6.089785581681473,
+      "last": 574.4299926757812,
+      "prev": 611.6799926757812,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "SNDK",
+        "company": "Sandisk",
+        "pct": -6.543927413017214
+      },
+      {
+        "ticker": "WDC",
+        "company": "Western Digital",
+        "pct": -5.112570676776507
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies",
+        "pct": -4.835776678728521
+      }
+    ],
+    "analysis": {
+      "business_model": "Seagate Technology designs and manufactures hard disk drives (HDDs), providing data storage hardware for enterprise, consumer, and cloud infrastructure use.",
+      "sentiment": "Bearish - no specific catalyst identified, broad sector-wide price action",
+      "why_moved": "No specific news story or corporate catalyst was identified for this move; it is a pure price action event. The decline occurred alongside broad weakness across the Computer Hardware group, suggesting a sector-level flow or sentiment shift rather than a company-specific event.",
+      "read_across": "The move is group-wide: Sandisk (-6.5%), Western Digital (-5.1%), and Dell (-4.8%) all declined in tandem, indicating a sector-level sell-off in Computer Hardware rather than an isolated name-specific event.",
+      "look_out": "Watch whether the Computer Hardware group decline continues broadly or stabilizes, and monitor for any sector-level catalyst (e.g., macro data, AI infrastructure capex signal) that may emerge in the coming sessions to explain the flow.",
+      "memory": "STX has triggered this same alert 4 times in the last 180 days, most recently on 2026-10-30 at -6.2%, and 11 other names in the Computer Hardware group have also triggered the alert over the same period — indicating this is a recurring pattern of sharp intraday drawdowns across the sector rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T15:03:25.522215+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "pct": -6.543927413017214,
+      "last": 85.83940124511719,
+      "prev": 91.8499984741211,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "STX",
+        "company": "Seagate Technology",
+        "pct": -6.089785581681473
+      },
+      {
+        "ticker": "WDC",
+        "company": "Western Digital",
+        "pct": -5.112570676776507
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies",
+        "pct": -4.835776678728521
+      }
+    ],
+    "analysis": {
+      "business_model": "Sandisk designs and sells NAND flash memory-based storage products, including solid-state drives, memory cards, and USB storage solutions.",
+      "sentiment": "Bearish - broad computer hardware and storage sector selloff",
+      "why_moved": "No specific catalyst is identified in the available data; the move appears to be a sector-wide price action with all major storage and computer hardware peers declining in tandem.",
+      "read_across": "The decline is not isolated to Sandisk — Seagate (-6.1%), Western Digital (-5.1%), and Dell (-4.8%) are all falling sharply, indicating a group-wide de-rating in the Computer Hardware sector rather than a name-specific issue.",
+      "look_out": "Watch for whether the sector-wide selloff extends or stabilizes; if no identifiable fundamental catalyst emerges, the move may reflect positioning or macro flows affecting the hardware group broadly.",
+      "memory": "SNDK has triggered this same alert 6 times over the last 180 days in our tracking, most recently on 2026-12-22 with a -7.3% move, and 11 other Computer Hardware group names have also hit the threshold, suggesting a recurring volatility pattern rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T15:03:25.522220+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "TER",
+      "company": "Teradyne",
+      "pct": -8.67749873525242,
+      "last": 223.11000061035156,
+      "prev": 244.30999755859375,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -7.165283824805824
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -7.103070755064911
+      },
+      {
+        "ticker": "KLAC",
+        "company": "KLA Corporation",
+        "pct": -6.8450677653604135
+      }
+    ],
+    "analysis": {
+      "business_model": "Teradyne designs and manufactures semiconductor test and inspection equipment used to verify the functionality and reliability of chips during manufacturing. Its revenue is driven by selling these test systems to semiconductor fabs and foundries globally.",
+      "sentiment": "Bearish - broad semiconductor equipment sector sell-off",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, downgrade, or regulatory action) is identified in the available data; this appears to be a sector-wide price move rather than a company-specific event. Teradyne fell -8.7% intraday to 223.11 from a prior close of 244.31, in line with or slightly worse than major peers.",
+      "read_across": "All major U.S. semiconductor equipment peers fell in tandem — Lam Research -7.2%, Applied Materials -7.1%, KLA -6.8% — indicating a sector-level reset rather than an idiosyncratic Teradyne issue. This suggests the move is driven by a shared macro or sentiment factor affecting the group as a whole.",
+      "look_out": "Watch whether this intraday move holds at the close and whether the broader Semi Equipment & Materials group continues to underperform on the following session, which would confirm a sustained sector rotation rather than a one-day flush.",
+      "memory": "Teradyne has triggered this same alert 5 times in the last 180 days, most recently on 2026-12-22 with a -7.7% move. 10 other names in the Semiconductor Equipment & Materials group have also triggered this alert over the same period, indicating a recurring pattern of sharp intraday drawdowns across this peer set within roughly a six-month window."
+    }
   }
 ]
