@@ -26188,5 +26188,87 @@
       "look_out": "Watch whether the broader Electronic Components group continues to show breadth in the next session, and whether the 14 other names that have already triggered this alert in the past 180 days show follow-through or a stabilizing pattern.",
       "memory": "Chaozhou Three-Circle triggered this alert only once in the past 180 days (2026-09-21, +5.8%), while 14 other names in the Electronic Components group have also triggered, suggesting the sector is experiencing elevated two-sided volatility rather than a one-off idiosyncratic shock."
     }
+  },
+  {
+    "alert_utc": "2026-12-22T05:47:28.702293+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "402340.KS",
+      "company": "SK Square",
+      "pct": -6.130790190735691,
+      "last": 689000.0,
+      "prev": 734000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "ARES",
+        "company": "Ares Management",
+        "pct": 2.7048105092372765
+      },
+      {
+        "ticker": "BX",
+        "company": "Blackstone Inc.",
+        "pct": 1.7066969936278653
+      },
+      {
+        "ticker": "KKR",
+        "company": "KKR & Co.",
+        "pct": 1.6695587068440654
+      }
+    ],
+    "analysis": {
+      "business_model": "SK Square is a South Korean fintech company (subsidiary of SK Telecom) that operates the Toss digital payment and banking platform, earning revenue from payment processing, lending, and financial services.",
+      "sentiment": "Bearish - no catalyst cited, sharp intraday drop with peers rising",
+      "why_moved": "No specific catalyst or news story is identified; the move is flagged as price-data only. SK Square fell 6.1% intraday to 689,000 KRW from a prior close of 734,000 KRW with no stated corporate event or headline driver.",
+      "read_across": "Alternative-asset and financial peers (Ares +2.7%, Blackstone +1.7%, KKR +1.7%) all traded higher, indicating the move is idiosyncratic to SK Square rather than reflecting a broader financial-services selloff.",
+      "look_out": "Watch for whether the drop is followed by a corporate disclosure or earnings release that explains the move, and whether the stock stabilizes near the 689,000 KRW level or extends lower given the repeated volatility pattern.",
+      "memory": "This ticker has triggered the same alert 4 times in our tracking over the last 180 days, most recently on 2026-10-15 with a -7.7% move, indicating a recurring pattern of sharp intraday drops rather than a one-off event."
+    }
+  },
+  {
+    "alert_utc": "2026-12-22T05:47:28.702304+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300308.SZ",
+      "company": "Zhongji Innolight",
+      "pct": -6.919068966591824,
+      "last": 414.75,
+      "prev": 445.5799865722656,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "000500.KS",
+        "company": "Gaon Cable",
+        "pct": -4.210526315789476
+      },
+      {
+        "ticker": "601138.SS",
+        "company": "Foxconn Industrial Internet",
+        "pct": -3.308542857128882
+      },
+      {
+        "ticker": "000063.SZ",
+        "company": "ZTE",
+        "pct": -1.3403917566209733
+      }
+    ],
+    "analysis": {
+      "business_model": "Zhongji Innolight designs and manufactures optical transceivers and modules used in data-center and telecom network infrastructure, with revenue driven by demand for high-speed optical interconnects.",
+      "sentiment": "Bearish - no catalyst identified, broad group-wide selling",
+      "why_moved": "No specific news story or corporate event is identified; the move appears to be a sector-level flow. Multiple Communication Equipment peers declined simultaneously (Gaon Cable -4.2%, Foxconn Industrial Internet -3.3%, ZTE -1.3%), pointing to a group-wide sell-off rather than a single-name catalyst.",
+      "read_across": "The simultaneous weakness across Gaon Cable, Foxconn Industrial Internet, and ZTE suggests a sector-wide pressure on Communication Equipment names, potentially reflecting de-risking in the broader optical/telecom hardware supply chain.",
+      "look_out": "Watch whether the Communication Equipment group weakness extends to a third consecutive session or stabilizes, and whether any specific catalyst (earnings, guidance revision, or macro data) emerges to explain the flow.",
+      "memory": "In our own tracking, this ticker triggered the same alert once in the last 180 days (2026-12-22, -6.9%), and 6 other names in the Communication Equipment group also triggered the alert over the same window, indicating this is a recurring pattern of sharp single-day drops across the group rather than an isolated event."
+    }
   }
 ]
