@@ -1,23 +1,22 @@
-# Asia Market Evening Brief -- 23 Dec 2026, 01:33 SGT
+# Asia Market Evening Brief -- 24 Dec 2026, 01:17 SGT
 
 ## Macro & policy
+- [Japan's fiscal 2027 budget to jump a quarter to record $938bn](https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn) — Nikkei Asia
+- [South Korean government says central bank to leave Seoul](https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul) — Nikkei Asia
 - [Bank of Korea staff cry foul over proposed move out of Seoul](https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul) — Nikkei Asia
 - [US Congress passes sweeping controls on chip exports to China](https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china) — Nikkei Asia
-- [Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner](https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner) — Nikkei Asia
-- [Japan's parliament wraps up, BOJ governor speech, Thai rate decision](https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision) — Nikkei Asia
-- [Central banks face inflation and AI investment risks in 2027](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTEhlWmRsMWIyYjFwRnFzOThJa1hPOHpNZmJqWjE4Y3drclU1WGNaSXdKZXF6WU0zYmNkWFlEQS1XbHRLOHBRT0t1ZmVwMldHNFYyaFlqOHVDclZEWnYxVEItWlBrRmc?oc=5) — Nation Thailand
+- [South Korean plan to move central bank out of Seoul sparks union protest](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5) — Reuters
 
 ## Markets
 - [Vietnam's rise and food heritage fuel surge in fine dining](https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining) — Nikkei Asia
-- [Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll](https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll) — Nikkei Asia
-- [LG pivots to physical AI as Chinese rivals surge in appliances](https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances) — Nikkei Asia
-- [US chip crackdown tests China trade truce ahead of Jan. 10 deadline](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmIzQWFiRnJZRlc0dEt3dkhJRTkydFJlajZ0ZXR5SUNaR1ItSmFqUHpBcjBqdThWeERobWw5RGhHTHBXNFNPVWZXaS1mVVhsNXF5THkwc2ZjSHdZeF9ZT3pUT2pRdXpRWThhT1pjNV9CWm8xeDZkSWFDbUtrOXdURGhhRXBXcDY2c3J2ZVJ3VEZlTzM4Y1dOeC1LclhVaEVqdEwzQklLQkEyajJPODBRQlVBdmw3dDF1UzdURHB2LUl0MG1WZUx4VTAyWUc1SGpRdXRFR0d2ajNFQQ?oc=5) — Nikkei Asia
+- [Toyota and Nissan in talks on tie-up, Nikkei says](https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-tie-up-nikkei-says-6733901) — CNA Business
+- [Where to invest $10,000 in 2027 as Singapore bank shares retreat](https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat) — The Straits Times
 
 ## Geopolitics
+- [Japan's Mercian to export affordable domestically-produced wine to Taiwan](https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan) — Nikkei Asia
 - [Asian tech stocks slump as US passes AI chip export control bill](https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill) — Nikkei Asia
-- [Schools become senior homes as Taiwan, Singapore adapt to low birth rates](https://asia.nikkei.com/economy/demography/schools-become-senior-homes-as-taiwan-singapore-adapt-to-low-birth-rates) — Nikkei Asia
-- [Taiwan's diplomatic scene bustles despite international exclusion](https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion) — Nikkei Asia
-- [New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back](https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVR2eXhCeGx4WnNGdVh5dTVPSmVMaVUzck9TM3lsRjFCcWdMSTNIOEdIUlkyY0xnS19UR2FYbmxTZHg3TlFMbUR1Z2FjcE8wUDQ5eHBDQW9QOWdBd1FjNXZIaGRvMm1uaWZKZDY2OTdpbmREOHItWG1ySzFiYmVfaUdabG1odFAxN1ZESjFQTnNNanhfQ2k0ZG00U3BwOTJqRXIyTGZ6S0lHUTNLVXd6emJwN3o?oc=5) — Bloomberg.com
-- [3 AI Hardware Stocks With Lower China Exposure After US Chip Export Curbs](https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWVUeEdHYm8tbnptUkZtRWtNOXdCTkNubzBOdDNaWVZjTlpUc1FmUUg5YllPNy1DVjFVbUM4c0xUUVExUlFIdnlaVW5vX2xIUFNFOUxsM1FPNEhoWTBxdms1dFNNS3Z6WUljaW1vTExCUnFGc0phX0VPVjFtUFJwcGkyVndpQkNaalJNejY3cWdYNER0?oc=5) — Yahoo Finance
+- [Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5) — WSJ
+- [US-China Trade Escalation Threats Fly Into the Holidays](https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5) — Bloomberg.com
+- [EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5) — Reuters
 
-_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (14 headlines, 14h window)._
+_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (13 headlines, 14h window)._
