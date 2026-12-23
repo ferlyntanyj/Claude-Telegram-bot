@@ -27783,5 +27783,45 @@
       "read_across": "Samsung C&T, China Communications Construction Company, and Sichuan Road & Bridge all rose in tandem, suggesting a broad bid in global construction and infrastructure names rather than an idiosyncratic event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T01:18:04.433446+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3037.TW",
+      "company": "Unimicron",
+      "pct": -9.984639016897079,
+      "last": 586.0,
+      "prev": 651.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 9.961190168175937
+      },
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.782608695652172
+      },
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": -4.975124378109452
+      }
+    ],
+    "analysis": {
+      "business_model": "Unimicron is a leading manufacturer of printed circuit boards (PCBs), specializing in high-frequency, high-speed, and high-layer-count boards used in communications infrastructure, servers, and consumer electronics.",
+      "sentiment": "Bearish - no catalyst identified, sharp single-day drop",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade/downgrade, or regulatory action) is stated in the provided text; the headline explicitly notes 'no specific news story found — price move only.' The move appears to be price-action/flow-driven, with peers showing divergent moves (Accton -9.8%, Realtek +10.0%), so a uniform sector-wide catalyst is not evident.",
+      "read_across": "Peer moves are mixed rather than uniformly negative — Accton fell -9.8% alongside Unimicron while Realtek rose +10.0% and Nan Ya Plastics fell -5.0% — suggesting idiosyncratic or sub-sector-specific pressure rather than a broad PCB/electronics industry event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
