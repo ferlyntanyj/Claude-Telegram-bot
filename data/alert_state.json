@@ -1735,9 +1735,9 @@
       "last_move_asof": "2026-12-23"
     },
     "single:CDNS": {
-      "last_alert_utc": "2026-12-22T14:57:00.095251+00:00",
-      "last_move_pct": -6.125740447153838,
-      "last_move_asof": "2026-12-22"
+      "last_alert_utc": "2026-12-23T17:06:58.056898+00:00",
+      "last_move_pct": -14.604072739760243,
+      "last_move_asof": "2026-12-23"
     },
     "single:MPWR": {
       "last_alert_utc": "2026-12-23T15:01:45.703035+00:00",
@@ -1745,9 +1745,9 @@
       "last_move_asof": "2026-12-23"
     },
     "single:VRT": {
-      "last_alert_utc": "2026-12-22T15:18:57.868885+00:00",
-      "last_move_pct": -6.454941714601981,
-      "last_move_asof": "2026-12-22"
+      "last_alert_utc": "2026-12-23T17:06:58.766539+00:00",
+      "last_move_pct": -7.159217577987176,
+      "last_move_asof": "2026-12-23"
     },
     "single:LYC.AX": {
       "last_alert_utc": "2026-12-22T23:32:01.660277+00:00",
@@ -1768,9 +1768,14 @@
       "last_alert_utc": "2026-12-23T16:02:40.654056+00:00",
       "last_move_pct": -6.02620220600778,
       "last_move_asof": "2026-12-23"
+    },
+    "single:SNPS": {
+      "last_alert_utc": "2026-12-23T17:06:57.340354+00:00",
+      "last_move_pct": -11.09782815485315,
+      "last_move_asof": "2026-12-23"
     }
   },
-  "last_run_utc": "2026-12-23T16:45:33.230439+00:00",
+  "last_run_utc": "2026-12-23T17:00:49.597319+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4406,26 +4411,17 @@
     "sector:south korea healthcare": {
       "last_attempt_utc": "2026-12-22T04:47:56.984188+00:00"
     },
-    "single:SNPS": {
-      "last_attempt_utc": "2026-12-23T14:52:21.626475+00:00"
-    },
     "single:SN": {
       "last_attempt_utc": "2026-12-23T15:01:37.006657+00:00"
     },
     "sector:biotechnology": {
       "last_attempt_utc": "2026-12-23T00:17:33.678146+00:00"
     },
-    "single:CDNS": {
-      "last_attempt_utc": "2026-12-23T14:54:08.720643+00:00"
-    },
-    "single:VRT": {
-      "last_attempt_utc": "2026-12-23T14:56:28.364941+00:00"
-    },
     "single:COHR": {
-      "last_attempt_utc": "2026-12-23T14:57:53.994200+00:00"
+      "last_attempt_utc": "2026-12-23T17:05:35.881921+00:00"
     },
     "single:CIEN": {
-      "last_attempt_utc": "2026-12-23T14:58:47.299133+00:00"
+      "last_attempt_utc": "2026-12-23T17:06:56.654279+00:00"
     },
     "single:CSGP": {
       "last_attempt_utc": "2026-12-23T16:17:38.520296+00:00"
@@ -4453,6 +4449,9 @@
     "LITE": "2026-12-23",
     "TER": "2026-12-23",
     "AMD": "2026-12-23",
-    "Q": "2026-12-23"
+    "Q": "2026-12-23",
+    "SNPS": "2026-12-23",
+    "CDNS": "2026-12-23",
+    "VRT": "2026-12-23"
   }
 }

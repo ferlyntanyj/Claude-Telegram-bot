@@ -28503,5 +28503,125 @@
       "read_across": "The coordinated decline across Teradyne (-10.7%), Applied Materials (-8.1%), Lam Research (-7.8%), and Qnity (-6.0%) points to a sector-level de-rating rather than an idiosyncratic event, likely reflecting macro or sentiment-driven capital rotation out of semiconductors.",
       "memory": "Teradyne underperformed on 2026-12-18 and Applied Materials underperformed on 2026-12-02, both flagged without a stated catalyst, suggesting a gradual sector-wide deterioration that culminated in this sharper move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T17:06:58.779475+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "SNPS",
+      "company": "Synopsys",
+      "pct": -11.09782815485315,
+      "last": 420.125,
+      "prev": 472.57000732421875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "601360.SS",
+        "company": "360 Security Technology",
+        "pct": 5.022826128846614
+      },
+      {
+        "ticker": "GDDY",
+        "company": "GoDaddy",
+        "pct": 3.5153602310620924
+      },
+      {
+        "ticker": "ORCL",
+        "company": "Oracle Corporation",
+        "pct": -3.3063315333184407
+      }
+    ],
+    "analysis": {
+      "business_model": "Synopsys provides electronic design automation (EDA) software and tools used by semiconductor companies to design and verify chips, with AI reshaping the chip design process as a key industry theme.",
+      "sentiment": "Bearish - single-day -11.1% drop with no identified catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, downgrade, regulatory action, or peer event) is stated in the provided coverage for this -11.1% intraday move; the headline explicitly notes no specific news story was found. The price action is unexplained by any named event above; Oracle's -3.3% underperformance suggests some broader tech/software weakness but does not account for the magnitude of Synopsys' drop.",
+      "read_across": "Oracle's -3.3% decline on the same day hints at sector-level weakness in large-cap software, but GoDaddy's +3.5% gain and 360 Security's +5.0% gain indicate the move is not uniform across all tech names, making Synopsys' -11.1% drop anomalous relative to its peers.",
+      "memory": "No earlier company/peer news was found that explains this move. The Bloomberg piece on Synopsys marking 40 years amid AI reshaping chip design (2026-12-18) and the MarketWatch note of Friday underperformance provide context but do not foreshadow a single-day -11.1% decline."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T17:06:58.779485+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "CDNS",
+      "company": "Cadence Design Systems",
+      "pct": -14.604072739760243,
+      "last": 275.32501220703125,
+      "prev": 322.4100036621094,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "600845.SS",
+        "company": "Baosight Software",
+        "pct": 4.018374052087692
+      },
+      {
+        "ticker": "DDOG",
+        "company": "Datadog",
+        "pct": -4.002154498565947
+      },
+      {
+        "ticker": "301269.SZ",
+        "company": "Empyrean Technology",
+        "pct": 3.0777304377664683
+      }
+    ],
+    "analysis": {
+      "business_model": "Cadence Design Systems provides electronic design automation (EDA) software used by semiconductor and electronics companies to design, simulate, and verify chips and complex electronic systems.",
+      "sentiment": "Bearish - no identified catalyst for a sharp 14.6% intraday decline",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action, or peer event) is identified in the provided headline or coverage. The peer moves are mixed (Datadog -4%, Baosight +4%, Empyrean +3.1%), ruling out a uniform sector-wide driver; the move appears to be CDNS-specific but its cause is not stated in the available text.",
+      "read_across": "Peers are directionally split rather than uniformly negative, suggesting the decline is company-specific rather than a broad EDA or software-sector selloff. Datadog's -4% move is modestly aligned but too small to indicate a shared fundamental trigger.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T17:06:58.779489+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "VRT",
+      "company": "Vertiv",
+      "pct": -7.159217577987176,
+      "last": 181.11380004882812,
+      "prev": 195.0800018310547,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "006400.KS",
+        "company": "Samsung SDI",
+        "pct": -6.17021276595745
+      },
+      {
+        "ticker": "5801.T",
+        "company": "Furukawa Electric Co., Ltd.",
+        "pct": -3.6086051353226956
+      },
+      {
+        "ticker": "6503.T",
+        "company": "Mitsubishi Electric Corp.",
+        "pct": 3.050913330742322
+      }
+    ],
+    "analysis": {
+      "business_model": "Vertiv designs and manufactures power management, thermal management, and IT infrastructure solutions for data centers and other critical facilities, with revenue driven by demand for data center buildout and expansion.",
+      "sentiment": "Bearish - no catalyst found, broad price rejection",
+      "why_moved": "No specific catalyst is identified in the available coverage; the headline explicitly states no news story was found and the move is attributed to price data alone. The -7.2% intraday drop appears to be a standalone price action with no identifiable earnings, guidance, upgrade/downgrade, or regulatory driver stated above.",
+      "read_across": "Peer Samsung SDI fell 6.2% and Furukawa Electric fell 3.6%, but no shared industry-wide driver (tariff, macro print, policy) is cited in the coverage provided, so the read-across is unclear. The moves may reflect independent, company-specific flows rather than a common sector catalyst.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
