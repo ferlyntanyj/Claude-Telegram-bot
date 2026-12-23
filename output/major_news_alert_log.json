@@ -27903,5 +27903,45 @@
       "read_across": "The Indonesian gas deal, combined with the earlier US shale gas acquisition, points to POSCO International aggressively building a global gas portfolio, which could pressure other Korean resource-focused traders or attract peer capital into similar deals.",
       "memory": "The earlier Chosun Ilbo item (2026-11-24) reports POSCO Group completed a US shale gas field acquisition for 740 billion KRW with explicit 'energy business expansion' framing, establishing a clear pattern of sequential gas M&A that makes the Indonesian deal a continuation of the same strategy now landing in the price."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T03:32:47.974417+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "6505.TW",
+      "company": "Formosa Petrochemical",
+      "pct": 6.784260796525388,
+      "last": 78.69999694824219,
+      "prev": 73.69999694824219,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "010950.KS",
+        "company": "S-Oil",
+        "pct": 2.35294117647058
+      },
+      {
+        "ticker": "267250.KS",
+        "company": "HD Hyundai",
+        "pct": 1.898305084745755
+      },
+      {
+        "ticker": "5019.T",
+        "company": "Idemitsu Kosan Co., Ltd.",
+        "pct": 1.3851653261840902
+      }
+    ],
+    "analysis": {
+      "business_model": "Formosa Petrochemical is a major Taiwan-based petrochemical producer within the Formosa Plastics Group, producing and selling basic chemicals such as ethylene, polyethylene, and polypropylene to downstream manufacturers.",
+      "sentiment": "Bullish - no specific catalyst identified for sharp intraday gain",
+      "why_moved": "No specific news catalyst is identified in the provided headline or coverage; the +6.8% intraday move appears to be a price/flow-driven event without a stated fundamental driver such as earnings, guidance, policy, or a peer's corporate news.",
+      "read_across": "Peers S-Oil (+2.4%), HD Hyundai (+1.9%), and Idemitsu (+1.4%) moved modestly higher in the same session, hinting at a possible sector-wide energy/petrochemical flow, though no shared fundamental catalyst is identified in the given coverage.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
