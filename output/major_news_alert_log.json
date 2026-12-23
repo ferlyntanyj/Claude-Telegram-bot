@@ -27823,5 +27823,45 @@
       "read_across": "Peer moves are mixed rather than uniformly negative — Accton fell -9.8% alongside Unimicron while Realtek rose +10.0% and Nan Ya Plastics fell -5.0% — suggesting idiosyncratic or sub-sector-specific pressure rather than a broad PCB/electronics industry event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T02:47:43.005927+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3008.TW",
+      "company": "Largan",
+      "pct": -6.979542719614917,
+      "last": 3865.0,
+      "prev": 4155.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.385665529010234
+      },
+      {
+        "ticker": "2327.TW",
+        "company": "Yageo",
+        "pct": -6.185567010309279
+      },
+      {
+        "ticker": "1303.TW",
+        "company": "Nan Ya Plastics",
+        "pct": -5.235602094240843
+      }
+    ],
+    "analysis": {
+      "business_model": "Largan designs and manufactures precision optical components, including optical filters and Meta Lens (ML) modules used in consumer electronics and AR glasses, with a significant revenue tie to Apple supply chains.",
+      "sentiment": "Bearish - broad sector sell-off in electronic components, no company-specific catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade/downgrade, or regulatory action) is stated in the provided text; the headline explicitly notes 'no specific news story found' and attributes the move to price data alone. The simultaneous declines across peers (Unimicron -9.4%, Yageo -6.2%, Nan Ya Plastics -5.2%) point to a sector-wide flow rather than a Largan-specific event.",
+      "read_across": "All listed electronic-component peers are selling off in tandem (Unimicron -9.4%, Yageo -6.2%, Nan Ya Plastics -5.2%), indicating a broad de-risking or positioning shift in the TSMC-supply-chain / passive-component complex rather than an isolated Largan issue.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
