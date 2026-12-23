@@ -27863,5 +27863,45 @@
       "read_across": "All listed electronic-component peers are selling off in tandem (Unimicron -9.4%, Yageo -6.2%, Nan Ya Plastics -5.2%), indicating a broad de-risking or positioning shift in the TSMC-supply-chain / passive-component complex rather than an isolated Largan issue.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T03:03:39.755842+00:00",
+    "type": "single_stock",
+    "headline": "포스코인터내셔널, 인도네시아 가스전 인수 계약에 '불기둥' [종목+]",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IUzhGQ25iTTFvMVZna3JoeDNuYVhEWGE2STJTY1RxYzlQOFdQVEY3aVp2RmQyOEJPMGVtQkh1N21icHFBbzZIRndZWjJITE9iMl9UdEllUENIZw?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "047050.KS",
+      "company": "POSCO International",
+      "pct": 7.005076142131972,
+      "last": 52700.0,
+      "prev": 49250.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "5803.T",
+        "company": "Fujikura Ltd.",
+        "pct": -2.4968789013732784
+      },
+      {
+        "ticker": "078930.KS",
+        "company": "GS",
+        "pct": 2.295552367288378
+      },
+      {
+        "ticker": "6501.T",
+        "company": "Hitachi, Ltd.",
+        "pct": -1.8487109905020338
+      }
+    ],
+    "analysis": {
+      "business_model": "POSCO International is the trading and investment arm of the POSCO Group, with revenue driven by commodity trading and an expanding energy portfolio (gas, oil, resources).",
+      "sentiment": "Bullish - Indonesian gas field acquisition signals continued energy M&A expansion",
+      "why_moved": "The headline explicitly names an Indonesian gas field acquisition contract (인도네시아 가스전 인수 계약) as the catalyst. This is an M&A event, not an industry-wide macro driver.",
+      "read_across": "The Indonesian gas deal, combined with the earlier US shale gas acquisition, points to POSCO International aggressively building a global gas portfolio, which could pressure other Korean resource-focused traders or attract peer capital into similar deals.",
+      "memory": "The earlier Chosun Ilbo item (2026-11-24) reports POSCO Group completed a US shale gas field acquisition for 740 billion KRW with explicit 'energy business expansion' framing, establishing a clear pattern of sequential gas M&A that makes the Indonesian deal a continuation of the same strategy now landing in the price."
+    }
   }
 ]
