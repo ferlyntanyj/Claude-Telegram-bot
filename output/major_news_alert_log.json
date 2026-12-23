@@ -27983,5 +27983,45 @@
       "read_across": "Lite-On's parallel -3.3% decline suggests sector-level softness among Taiwan-based ODMs/EMS players, while the absence of a named driver means the read-across to US peers like HP (which gained +4.2%) is limited to a possible relative rotation rather than a shared fundamental catalyst.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T06:02:48.002681+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002916.SZ",
+      "company": "Shennan Circuits",
+      "pct": -6.028814563820295,
+      "last": 180.02999877929688,
+      "prev": 191.5800018310547,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.215017064846421
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": -7.460890493381466
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": -6.6037735849056585
+      }
+    ],
+    "analysis": {
+      "business_model": "Shennan Circuits is a Chinese manufacturer of printed circuit boards (PCBs) and related electronic interconnect products, serving automotive, telecom, and consumer electronics customers.",
+      "sentiment": "Bearish - broad PCB/electronics components sector selling, no single named catalyst",
+      "why_moved": "No specific corporate catalyst is identified; the headline states only 'no specific news story found — price move only.' The move appears sector-wide, with peers Unimicron (-9.2%), Largan (-7.5%), and Delta Electronics (-6.6%) falling in the same window, consistent with a broad electronics-components sell-off rather than a Shennan-specific event.",
+      "read_across": "The simultaneous declines across Unimicron, Largan, and Delta Electronics point to a sector-level de-risking in PCB and power-electronics components, which could weigh on the entire Asia-Pacific hardware supply chain if the flow persists.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
