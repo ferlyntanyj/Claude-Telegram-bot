@@ -28023,5 +28023,85 @@
       "read_across": "The simultaneous declines across Unimicron, Largan, and Delta Electronics point to a sector-level de-risking in PCB and power-electronics components, which could weigh on the entire Asia-Pacific hardware supply chain if the flow persists.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T06:32:36.469775+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300308.SZ",
+      "company": "Zhongji Innolight",
+      "pct": -6.334851191928759,
+      "last": 376.0,
+      "prev": 401.42999267578125,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.93975903614458
+      },
+      {
+        "ticker": "300628.SZ",
+        "company": "Yealink Network Technology",
+        "pct": 3.038428644661706
+      },
+      {
+        "ticker": "601138.SS",
+        "company": "Foxconn Industrial Internet",
+        "pct": -2.9930491359944744
+      }
+    ],
+    "analysis": {
+      "business_model": "Zhongji Innolight designs and manufactures optical transceivers (optical modules) used to transmit data in telecommunications networks and data centers. Its core revenue driver is high-speed optical interconnect components for telecom carriers and hyperscale data center operators.",
+      "sentiment": "Bearish - large intraday drop with no identified catalyst, peer Accton also down sharply",
+      "why_moved": "No specific catalyst is stated; the headline explicitly notes 'no specific news story found — price move only.' The move coincides with a sharp 9.9% drop in Accton (2345.TW), a direct optical-module peer, suggesting possible sector-wide selling or flows in the data-center optics group rather than company-specific news.",
+      "read_across": "Accton's -9.9% and Foxconn Industrial Internet's -3.0% point to broadening weakness across the data-center / AI hardware supply chain, while Yealink's +3.0% gain shows the pressure is concentrated in optical interconnect and server-adjacent names rather than the wider networking-equipment complex.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T06:32:36.469792+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "600183.SS",
+      "company": "Shengyi Technology",
+      "pct": -6.527545488830833,
+      "last": 55.9900016784668,
+      "prev": 59.900001525878906,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.215017064846421
+      },
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -7.813968617614098
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": -7.460890493381466
+      }
+    ],
+    "analysis": {
+      "business_model": "Shengyi Technology is a leading Chinese manufacturer of copper-clad laminates (CCL) and prepregs, the core base materials used in printed circuit boards (PCBs) for electronics.",
+      "sentiment": "Bearish - sector-wide PCB sell-off without an identified catalyst",
+      "why_moved": "No specific catalyst was identified in the source material; the headline explicitly notes no news story was found. The move appears to be a sector-wide price action, with all listed PCB peers falling 6.5–9.2% simultaneously.",
+      "read_across": "All tracked PCB sector peers (Unimicron -9.2%, Shennan Circuits -7.8%, Largan -7.5%) are down in tandem, indicating a broad-based sector de-rating rather than an idiosyncratic event at Shengyi.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
