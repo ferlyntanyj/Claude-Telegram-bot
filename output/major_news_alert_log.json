@@ -27943,5 +27943,45 @@
       "read_across": "Peers S-Oil (+2.4%), HD Hyundai (+1.9%), and Idemitsu (+1.4%) moved modestly higher in the same session, hinting at a possible sector-wide energy/petrochemical flow, though no shared fundamental catalyst is identified in the given coverage.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T03:47:01.310146+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "6669.TW",
+      "company": "Wiwynn",
+      "pct": -6.4615384615384635,
+      "last": 1520.0,
+      "prev": 1625.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "HPQ",
+        "company": "HP Inc.",
+        "pct": 4.154103032735401
+      },
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": -3.3175355450236976
+      },
+      {
+        "ticker": "P",
+        "company": "Everpure",
+        "pct": 2.626061956207293
+      }
+    ],
+    "analysis": {
+      "business_model": "Wiwynn is a contract manufacturer (ODM) of servers and computing hardware, with a heavy focus on AI and cloud data center systems for hyperscale customers.",
+      "sentiment": "Bearish - no named catalyst for a sharp 6.5% intraday drop",
+      "why_moved": "No specific catalyst is identified; the headline explicitly states no news story was found and the move is attributed to price data alone. The concurrent -3.3% in Lite-On (2301.TW) hints at broader weakness in the Taiwan ODM sector, but no policy, tariff, macro print, or peer event is named as a driver.",
+      "read_across": "Lite-On's parallel -3.3% decline suggests sector-level softness among Taiwan-based ODMs/EMS players, while the absence of a named driver means the read-across to US peers like HP (which gained +4.2%) is limited to a possible relative rotation rather than a shared fundamental catalyst.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
