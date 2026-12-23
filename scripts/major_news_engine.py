@@ -744,29 +744,71 @@ _NO_MEMORY = "No earlier company/peer news was found that explains this move."
 _ANALYSIS_FIELDS = ("business_model", "sentiment", "why_moved", "read_across", "memory")
 
 
-def _gather_industry_peer_context(alert, cfg):
+def _identify_supply_chain_terms(alert, cfg):
+    """One small, cheap extra Groq call per write_analysis() call -- added
+    2026-12-23 per explicit user request that why_moved check three things:
+    the primary ticker's own news, its industry's news, AND its supply
+    chain (upstream suppliers, downstream customers, a key raw-material/
+    input cost, or its closest competitor) -- e.g. a Pentagon ban on
+    Chinese magnets moving Lynas, or Advantest's competing product moving
+    AEM. There's no supplier/customer relationship data anywhere in this
+    pipeline's watchlist (ticker/industry/sector/region only) to look this
+    up for free, so this asks the model itself, using only its general
+    knowledge of the company. That answer is NOT trusted as a fact --
+    it's only used as search TERMS, fed into free Google News searches
+    right after (see _gather_industry_peer_context/_gather_prior_coverage)
+    -- so a wrong or vague guess here just means an empty/irrelevant
+    search, not a hallucinated claim in the alert itself.
+    Returns a list of 0-4 short strings, or [] on any failure or
+    low-confidence response -- best-effort grounding, never sinks the
+    alert, same shape as _recent_earnings_fact."""
+    primary = alert["primary"]
+    prompt = (
+        f'In 2-4 short search terms (specific company names or precise themes, not generic '
+        f'words), name what could most plausibly move {primary["company"]} ({primary["ticker"]})\'s '
+        f'stock via its supply chain or competitive landscape: a specific raw material/input cost, '
+        f'a major customer or customer industry, a key supplier, or its closest competitor and any '
+        f'competing product. Reply with ONLY the terms, comma-separated, nothing else. If you are '
+        f'not confident in anything specific to this company, reply with exactly "none".'
+    )
+    try:
+        text = _run_completion(prompt, cfg, max_tokens=300)
+    except Exception:  # noqa: BLE001 -- best-effort grounding, never sinks the alert
+        return []
+    text = text.strip().strip(".")
+    if not text or text.lower() == "none":
+        return []
+    terms = [t.strip() for t in text.split(",") if t.strip() and t.strip().lower() != "none"]
+    return terms[:4]
+
+
+def _gather_industry_peer_context(alert, cfg, supply_chain_terms=()):
     """A few extra, free (non-Groq) Google News fetches beyond the one
     headline that triggered the alert: the primary mover's own industry
     (to catch a macro/policy story -- a government bill, tariff, rate
     decision -- that explains the move but would never turn up searching
-    just the company's own name) and each displayed peer's own name (to
+    just the company's own name), each displayed peer's own name (to
     catch a competitor's product launch, earnings beat/miss, or
-    stronger/weaker guidance that reads across to the primary mover).
+    stronger/weaker guidance that reads across to the primary mover), and
+    each supply-chain term from _identify_supply_chain_terms (a raw
+    material, a major customer, a key supplier, or a closest competitor
+    the model itself named for this specific ticker).
     Added 2026-12-23 per user feedback: a real alert's why_moved missed
     that the actual driver was a US bill hitting the whole industry, and
-    the user asked specifically that peers' own news be checked too, not
-    just the primary company's. Runs for every alert type now (previously
+    the user asked specifically that peers' own news -- and, separately,
+    the company's actual supply chain -- be checked too, not just the
+    primary company's. Runs for every alert type now (previously
     sector-only); cost is a handful of free HTTP fetches, not Groq tokens,
     so it doesn't touch LLM_ANALYSIS_MAX_TOKENS's budget, only the
     prompt's own input size. Returns "" if nothing new turns up."""
     primary = alert["primary"]
     seen_titles = {_norm(alert["headline"]["title"])}
     lines = []
+    locale = _locale_for_ticker(primary["ticker"], cfg)
 
     industry = alert.get("industry")
     industry_query = f"{industry} stocks" if industry else None
     if industry_query:
-        locale = _locale_for_ticker(primary["ticker"], cfg)
         for r in gather_related_headlines(industry_query, cfg, max_results=3, locale=locale):
             key = _norm(r["title"])
             if key in seen_titles:
@@ -783,13 +825,22 @@ def _gather_industry_peer_context(alert, cfg):
             seen_titles.add(key)
             lines.append(f'- "{r["title"]}" ({r["source"]}) [peer: {p["company"]}]')
 
+    for term in supply_chain_terms:
+        for r in gather_related_headlines(term, cfg, max_results=1, locale=locale):
+            key = _norm(r["title"])
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+            lines.append(f'- "{r["title"]}" ({r["source"]}) [supply chain: {term}]')
+
     if not lines:
         return ""
     return (
-        "\nOther recent coverage (industry-wide and peers) -- check this for an "
-        "industry-wide driver (policy, tariff, macro data) or a peer's own news "
-        "(competitor product launch, earnings, guidance) that explains or reads "
-        f"across to this move:\n{chr(10).join(lines)}\n"
+        "\nOther recent coverage (industry-wide, peers, and supply chain) -- check this for "
+        "an industry-wide driver (policy, tariff, macro data), a peer's own news (competitor "
+        "product launch, earnings, guidance), or a supply-chain driver (raw material/input "
+        "cost, a major customer's demand, a key supplier) that explains or reads across to "
+        f"this move:\n{chr(10).join(lines)}\n"
     )
 
 
@@ -800,19 +851,21 @@ _PRIOR_COVERAGE_MIN_HOURS = 48
 _PRIOR_COVERAGE_MAX_DAYS = 30
 
 
-def _gather_prior_coverage(alert, cfg):
+def _gather_prior_coverage(alert, cfg, supply_chain_terms=()):
     """Looks 2-30 days BEFORE this alert for earlier news about the primary
-    company itself, or its displayed peers, that could be the real root
-    cause of today's move only now showing up in the price -- a supplier's
-    earlier earnings warning, a customer's guidance cut, a product issue
-    flagged weeks ago. Added 2026-12-23 per explicit user correction:
-    "memory" was pattern-matching against past VOLATILITY (has a move like
-    this happened to this ticker/industry before -- see the now-removed
+    company itself, its displayed peers, or its supply chain (see
+    _identify_supply_chain_terms) that could be the real root cause of
+    today's move only now showing up in the price -- a supplier's earlier
+    earnings warning, a customer's guidance cut, a product issue flagged
+    weeks ago. Added 2026-12-23 per explicit user correction: "memory" was
+    pattern-matching against past VOLATILITY (has a move like this
+    happened to this ticker/industry before -- see the now-removed
     _historical_move_fact), which the user said is NOT what they want --
     they want the actual earlier news that explains THIS move, not a
     generic "this kind of thing happens" analogy. Same cost shape as
-    _gather_industry_peer_context: free Google News fetches, no Groq
-    tokens. Returns "" if nothing turns up."""
+    _gather_industry_peer_context: free Google News fetches (the supply-
+    chain terms themselves cost one shared Groq call, not an extra one per
+    function). Returns "" if nothing turns up."""
     primary = alert["primary"]
     locale = _locale_for_ticker(primary["ticker"], cfg)
     seen_titles = {_norm(alert["headline"]["title"])}
@@ -844,13 +897,26 @@ def _gather_prior_coverage(alert, cfg):
             lines.append(f'- "{r["title"]}" ({r["source"]}, {r["published"][:10]}) '
                           f'[peer: {p["company"]}]')
 
+    for term in supply_chain_terms:
+        for r in gather_related_headlines(
+            term, cfg, max_results=1,
+            lookback_hours=_PRIOR_COVERAGE_MAX_DAYS * 24,
+            min_lookback_hours=_PRIOR_COVERAGE_MIN_HOURS, locale=locale,
+        ):
+            key = _norm(r["title"])
+            if key in seen_titles:
+                continue
+            seen_titles.add(key)
+            lines.append(f'- "{r["title"]}" ({r["source"]}, {r["published"][:10]}) '
+                          f'[supply chain: {term}]')
+
     if not lines:
         return ""
     return (
         "\nEarlier coverage from before this move (2-30 days prior) -- check whether any "
         "of this is the real root cause only now showing up in the price (a supplier's "
-        f"earlier warning, a customer's guidance cut, a product issue flagged weeks ago):\n"
-        f"{chr(10).join(lines)}\n"
+        "earlier warning, a customer's guidance cut, a product issue flagged weeks ago, or "
+        f"other supply-chain news):\n{chr(10).join(lines)}\n"
     )
 
 
@@ -871,11 +937,12 @@ def write_analysis(alert, cfg):
     other recent headlines about that SAME story (not just the one that
     triggered the alert). _gather_industry_peer_context() runs for every
     alert type (see its own docstring) and looks wider: the mover's
-    industry and its peers' own names, not just this one story.
-    _gather_prior_coverage() looks further BACK (2-30 days before this
-    alert) for earlier company/peer news that "memory" can cite as this
-    move's real root cause -- see that function's docstring for why this
-    replaced the old volatility-pattern framing."""
+    industry, its peers' own names, and its supply chain (per
+    _identify_supply_chain_terms). _gather_prior_coverage() looks further
+    BACK (2-30 days before this alert) for earlier company/peer/supply-
+    chain news that "memory" can cite as this move's real root cause --
+    see that function's docstring for why this replaced the old
+    volatility-pattern framing."""
     headline = alert["headline"]
     primary = alert["primary"]
     peer_desc = "; ".join(
@@ -893,8 +960,11 @@ def write_analysis(alert, cfg):
         if related:
             lines = "\n".join(f'- "{r["title"]}" ({r["source"]})' for r in related)
             context_block = f"\nOther recent coverage of this story:\n{lines}\n"
-    context_block += _gather_industry_peer_context(alert, cfg)
-    context_block += _gather_prior_coverage(alert, cfg)
+    # One shared supply-chain-terms call feeds both gather functions below
+    # rather than each making its own -- one extra Groq call per alert, not two.
+    supply_chain_terms = _identify_supply_chain_terms(alert, cfg)
+    context_block += _gather_industry_peer_context(alert, cfg, supply_chain_terms)
+    context_block += _gather_prior_coverage(alert, cfg, supply_chain_terms)
 
     facts_block = ""
     if alert.get("earnings_fact"):
@@ -926,14 +996,16 @@ def write_analysis(alert, cfg):
         'has never heard of it",\n'
         '  "sentiment": "One word (Bullish/Bearish/Mixed/Neutral), dash, reason clause under '
         '12 words, e.g. Bearish - investors reassessing AI capex growth assumptions",\n'
-        '  "why_moved": "1-2 sentences on why the price moved. Name a specific catalyst '
-        '(earnings, guidance, M&A, up/downgrade, regulatory action) ONLY if explicitly stated '
-        'above -- in the headline, coverage, a known corporate event, OR the industry/peer '
-        'coverage below (an industry-wide driver like a government bill/tariff/macro print, or '
-        'a peer\'s own news -- a competitor product launch, earnings beat/miss, stronger/weaker '
-        'guidance -- that plausibly reads across to this move). Say which of those it is. Never '
-        'say \'reported earnings\'/\'beat expectations\' unless literally stated there. If none '
-        'is given, say so plainly and describe price action/sector flows instead",\n'
+        '  "why_moved": "1-2 sentences on why the price moved. Check three things, in order: '
+        '(1) the primary company\'s own news -- the headline, coverage, or a known corporate '
+        'event (earnings, guidance, M&A, up/downgrade, regulatory action); (2) its industry -- '
+        'a government bill/tariff/macro print hitting the whole sector; (3) its supply chain or '
+        'competitive landscape, from the coverage below -- a raw material/input cost, a major '
+        'customer\'s demand, a key supplier, or a competitor\'s own news (product launch, '
+        'earnings beat/miss, guidance). Name a specific catalyst ONLY if explicitly stated in '
+        'one of those three, and say which one. Never say \'reported earnings\'/\'beat '
+        'expectations\' unless literally stated there. If none of the three gives anything, say '
+        'so plainly and describe price action/sector flows instead",\n'
         '  "read_across": "1-2 sentences on the read-across for domestic/international peers, '
         'supply chain, or the wider industry",\n'
         '  "memory": "1-2 sentences: does the earlier coverage above (if given) explain or '
