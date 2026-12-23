@@ -27743,5 +27743,45 @@
       "read_across": "The intraday split (Doosan +6.2%, Wuxi Lead +2.7% vs. Generac -3.0%, GE Vernova -2.8%) implies a geographic rotation within power-equipment equities rather than a sector-wide fundamental signal, potentially pressured by the Barron's 'sell these 2 GE stocks' piece weighing on US-listed names specifically.",
       "memory": "The earlier CNBC item (2026-12-03) that GE Vernova's CEO 'signals strong orders' is a sector-positive data point for power-generation demand that could be providing a backdrop for Doosan's current strength, though it is a peer-specific comment rather than a direct Doosan catalyst."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T01:02:09.479019+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "000720.KS",
+      "company": "Hyundai E&C",
+      "pct": 8.78859857482186,
+      "last": 91600.0,
+      "prev": 84200.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "028260.KS",
+        "company": "Samsung C&T",
+        "pct": 4.306220095693769
+      },
+      {
+        "ticker": "601800.SS",
+        "company": "China Communications Construction Company",
+        "pct": 1.7268467109988084
+      },
+      {
+        "ticker": "600039.SS",
+        "company": "Sichuan Road&Bridge",
+        "pct": 1.7103718437949
+      }
+    ],
+    "analysis": {
+      "business_model": "Hyundai E&C is a South Korean construction and engineering firm, generating revenue primarily from infrastructure, building construction, and EPC (engineering, procurement, construction) projects domestically and internationally.",
+      "sentiment": "Bullish - sharp intraday gain with peer construction stocks also rising",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, upgrade, or regulatory action) was identified in the provided coverage. The move appears to be a sector-wide price action in construction/infrastructure, with multiple peers advancing simultaneously.",
+      "read_across": "Samsung C&T, China Communications Construction Company, and Sichuan Road & Bridge all rose in tandem, suggesting a broad bid in global construction and infrastructure names rather than an idiosyncratic event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
