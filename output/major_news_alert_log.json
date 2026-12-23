@@ -28463,5 +28463,45 @@
       "read_across": "All semiconductor peers declined simultaneously (MRVL -8.8%, MPWR -8.5%, ASE Group -6.3%), confirming a broad policy-driven move rather than any single company-specific event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T16:02:40.666040+00:00",
+    "type": "single_stock",
+    "headline": "Kim Na-young Starts Year-End Date With Husband My Q",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVdSTVNqTi0ybmEtNUQtZ0ozTjRMbTVLTDBxVnZtQVFGRl9NV2tTQkdiVDVkOW5uZFVHdnJrSDdjZDVqdzFyWnY3LXFJWmR3OWlYZTZCREV6TGFFY3czRG1fR0twNm1leElNUzF2TzF0LUtnd1duWTdqYjV2cjJ4ZGdIR1JNNVBtRV9JZWJn?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "Q",
+      "company": "Qnity Electronics",
+      "pct": -6.02620220600778,
+      "last": 107.5999984741211,
+      "prev": 114.5,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -10.689284309010628
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -8.05976201379327
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -7.8062040432077655
+      }
+    ],
+    "analysis": {
+      "business_model": "Qnity Electronics designs and licenses high-speed serdes (serializer/deserializer) and AEC (Active Electrical Connector) technology enabling ultra-high-bandwidth data transfer in data centers, 5G infrastructure, and advanced computing systems.",
+      "sentiment": "Bearish - broad semiconductor sector selling with no company-specific catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, regulatory action, or peer event) is stated in any of the provided coverage. The move appears to be a sector-wide sell-off in semiconductor equipment and connectivity names, with all key peers declining 6-11% on the same session.",
+      "read_across": "The coordinated decline across Teradyne (-10.7%), Applied Materials (-8.1%), Lam Research (-7.8%), and Qnity (-6.0%) points to a sector-level de-rating rather than an idiosyncratic event, likely reflecting macro or sentiment-driven capital rotation out of semiconductors.",
+      "memory": "Teradyne underperformed on 2026-12-18 and Applied Materials underperformed on 2026-12-02, both flagged without a stated catalyst, suggesting a gradual sector-wide deterioration that culminated in this sharper move."
+    }
   }
 ]
