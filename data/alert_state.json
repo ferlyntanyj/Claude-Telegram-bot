@@ -1770,7 +1770,7 @@
       "last_move_asof": "2026-12-23"
     }
   },
-  "last_run_utc": "2026-12-23T16:00:57.931264+00:00",
+  "last_run_utc": "2026-12-23T16:15:36.175475+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4426,6 +4426,9 @@
     },
     "single:CIEN": {
       "last_attempt_utc": "2026-12-23T14:58:47.299133+00:00"
+    },
+    "single:CSGP": {
+      "last_attempt_utc": "2026-12-23T16:17:38.520296+00:00"
     }
   },
   "ticker_alert_dates": {
