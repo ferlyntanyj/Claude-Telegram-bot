@@ -27703,5 +27703,45 @@
       "read_across": "China Northern Rare Earth (+4.9%) moving in the same direction suggests a sector-wide rare earths bid, while Sumitomo Metal Mining (-2.8%) diverging and Mineral Resources (+1.0%) staying flat indicate the move is concentrated in the pure-play rare earth names rather than a broad materials rally.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T00:49:49.372002+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "034020.KS",
+      "company": "Doosan Enerbility",
+      "pct": 6.165703275529855,
+      "last": 55100.0,
+      "prev": 51900.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "GNRC",
+        "company": "Generac",
+        "pct": -3.020616432920775
+      },
+      {
+        "ticker": "GEV",
+        "company": "GE Vernova",
+        "pct": -2.7938225890734136
+      },
+      {
+        "ticker": "300450.SZ",
+        "company": "WUXI LEAD INTELLIGENT EQUIPMENT",
+        "pct": 2.699998219807953
+      }
+    ],
+    "analysis": {
+      "business_model": "Doosan Enerbility designs and manufactures gas turbines and power generation equipment for utility-scale and industrial energy production.",
+      "sentiment": "Bullish - strong outperformance while US peers declined",
+      "why_moved": "No specific company-level catalyst (earnings, guidance, M&A, regulatory action) is identified in the provided coverage. The move appears to be a relative-strength/flow rotation: Doosan is +6.2% while direct US peers Generac (-3.0%) and GE Vernova (-2.8%) are lower, suggesting capital rotating within the power-equipment space toward non-US names.",
+      "read_across": "The intraday split (Doosan +6.2%, Wuxi Lead +2.7% vs. Generac -3.0%, GE Vernova -2.8%) implies a geographic rotation within power-equipment equities rather than a sector-wide fundamental signal, potentially pressured by the Barron's 'sell these 2 GE stocks' piece weighing on US-listed names specifically.",
+      "memory": "The earlier CNBC item (2026-12-03) that GE Vernova's CEO 'signals strong orders' is a sector-positive data point for power-generation demand that could be providing a backdrop for Doosan's current strength, though it is a peer-specific comment rather than a direct Doosan catalyst."
+    }
   }
 ]
