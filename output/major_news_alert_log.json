@@ -28423,5 +28423,45 @@
       "read_across": "The near-uniform 7-9% decline across every major semiconductor equipment name points to a single sector-level factor rather than company-specific news, implying the same driver is hitting the full semicap supply chain simultaneously.",
       "memory": "Teradyne underperformed on Friday 12/18 and KLA also underperformed on the same day (per earlier coverage), showing the relative weakness began before Tuesday, but no specific prior event (supplier warning, customer guidance cut, product issue) is cited that explains the magnitude of this Tuesday move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T15:20:44.328869+00:00",
+    "type": "single_stock",
+    "headline": "AI Stocks Tumble After Congress Passes Chip-Export Bill and It Doesn’t Make Sense",
+    "source": "Barron's",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3JFZjlYc1NmRUxUQTktWUVrb3pnRWkyQkZpM2YwOEhYOVFGUkdkcFJpQk1NS3RiMHBfUGhSV1V4eWJEZEhlbEJCNzV6WVEwc3ZmbjBDWWZzR0Via3Bqc1dUdnlpNm5GRk00T3VpRDRzSDcxSEk2dHZ4SXVCajZqbkF4SWJTMUNRdEdVdVNiSzM0ZTZCdFAyaDhDNks?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "pct": -6.137360891301357,
+      "last": 473.95001220703125,
+      "prev": 504.94000244140625,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "pct": -8.805656413236985
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": -8.5498600987306
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": -6.320754716981137
+      }
+    ],
+    "analysis": {
+      "business_model": "AMD designs and manufactures microprocessors, graphics processors, and AI accelerators sold into data centers, consumer electronics, and gaming markets.",
+      "sentiment": "Bearish - new AI chip export curbs passed by Congress",
+      "why_moved": "Industry-wide regulatory catalyst: the U.S. House passed a bill tightening AI export controls, triggering a sector-wide selloff in chip stocks.",
+      "read_across": "All semiconductor peers declined simultaneously (MRVL -8.8%, MPWR -8.5%, ASE Group -6.3%), confirming a broad policy-driven move rather than any single company-specific event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
