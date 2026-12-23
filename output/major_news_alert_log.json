@@ -28103,5 +28103,325 @@
       "read_across": "All tracked PCB sector peers (Unimicron -9.2%, Shennan Circuits -7.8%, Largan -7.5%) are down in tandem, indicating a broad-based sector de-rating rather than an idiosyncratic event at Shengyi.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925489+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "AMAT",
+      "company": "Applied Materials",
+      "pct": -7.60031279196991,
+      "last": 293.6000061035156,
+      "prev": 317.75,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -9.3897108880714
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -7.3600563185260315
+      },
+      {
+        "ticker": "KLAC",
+        "company": "KLA Corporation",
+        "pct": -7.062700612769501
+      }
+    ],
+    "analysis": {
+      "business_model": "Applied Materials designs and manufactures semiconductor fabrication equipment (etch, deposition, ion implantation, and other wafer-processing tools) sold to chipmakers worldwide.",
+      "sentiment": "Bearish - broad semi-equipment sector sell-off with no identified catalyst",
+      "why_moved": "No specific news catalyst is identified; the headline explicitly states 'no specific news story found — price move only.' All major semiconductor equipment peers (TER -9.4%, LRCX -7.4%, KLAC -7.1%) are down in lockstep, indicating a sector-wide flow or macro reversal rather than a company-specific event.",
+      "read_across": "The near-uniform 7–9% decline across TER, LRCX, KLAC, and AMAT points to a sector-wide de-rating of semiconductor capital-equipment names, likely reflecting a broader reassessment of chipmaking capex or a macro/positioning unwind that affects the group collectively.",
+      "memory": "Teradyne underperforming Tuesday and KLA underperforming Monday (both MarketWatch) plus Teradyne and KLA already underperforming on Dec 18 (MarketWatch) show the peer group had been lagging for a week or more, foreshadowing the now-confirming broad semi-equipment selloff."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925510+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "LRCX",
+      "company": "Lam Research",
+      "pct": -7.3600563185260315,
+      "last": 177.06272888183594,
+      "prev": 191.1300048828125,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -9.3897108880714
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -7.60031279196991
+      },
+      {
+        "ticker": "KLAC",
+        "company": "KLA Corporation",
+        "pct": -7.062700612769501
+      }
+    ],
+    "analysis": {
+      "business_model": "Lam Research designs and manufactures semiconductor manufacturing equipment, primarily deposition and etch tools used to build advanced chips, with revenue driven by wafer-fab capital spending at major foundries and IDMs.",
+      "sentiment": "Bearish - sector-wide semiconductor equipment sell-off with no identified catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, policy, tariff, or peer news) is stated in the provided coverage. The move is sector-wide: all major semiconductor equipment peers fell in the same session (TER -9.4%, AMAT -7.6%, KLAC -7.1%), consistent with a broad risk-off or de-risking flow into the group rather than a company-specific event.",
+      "read_across": "The move is uniform across the semiconductor equipment peer set (Teradyne, Applied Materials, KLA, Lam), suggesting a sector-level driver—likely macro or sentiment—rather than an idiosyncratic issue at any single name. International exposure (e.g., Asian foundry capex cycles) is a plausible transmission channel but is not named in the coverage.",
+      "memory": "Earlier coverage shows Lam Research was already underperforming its sector peers as of Dec 16 (MarketWatch), and both Teradyne and KLA showed relative weakness on Dec 18 (underperforming competitors/market). This pattern of persistent peer-relative underperformance foreshadowed the broader sector decline but no specific prior catalyst (supplier warning, customer guidance cut, product issue) is identified in any of the earlier items."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925514+00:00",
+    "type": "single_stock",
+    "headline": "KLA Corp. stock underperforms Monday when compared to competitors",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWRRUzBKMVhUNmVXQ3VjLVJZSk9HRHpUaUQwZ3VOMlZwU3NNT0dhZ01iRUpIelNvLW82UzNhVmxLTjNIRzF0S3B4MEFvSWRySUNIa3BjNXVTT21NS0diUVFKRXJ0NW1DWWRXSmI0RjA1TElVckNMOHR5QzQ3TUFYVmRtTS1QMTlGZWRCTnJuOUhYLUFsWTVUVTZTYlVwNEhPaTlSd1YxREgyVkpmY25qRnE0d1BjR3BkcGJRY1R2eDlHZw?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "KLAC",
+      "company": "KLA Corporation",
+      "pct": -7.062700612769501,
+      "last": 136.65499877929688,
+      "prev": 147.0399932861328,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "pct": -9.3897108880714
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -7.60031279196991
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -7.3600563185260315
+      }
+    ],
+    "analysis": {
+      "business_model": "KLA Corporation designs and sells semiconductor manufacturing equipment that inspects wafers for defects and measures (metrology) layer thickness and other dimensions during chip fabrication.",
+      "sentiment": "Bearish - entire semi-equipment peer group down 7-9% simultaneously",
+      "why_moved": "No specific catalyst (earnings, guidance, policy, tariff, or macro print) is named in any of the provided coverage. All major semiconductor equipment peers (TER -9.4%, AMAT -7.6%, LRCX -7.4%) declined in similar magnitude the same day, indicating a broad sector-wide sell-off rather than a KLA-specific event.",
+      "read_across": "The uniform 7-9% decline across Applied Materials, Lam Research, and Teradyne points to a single industry-wide driver hitting the entire semiconductor equipment complex simultaneously, rather than any one company's fundamental issue.",
+      "memory": "No earlier company/peer news was found that explains this move. The prior 'underperforms' headlines for KLA (Dec 11, Dec 18) and Teradyne (Dec 18) describe mild relative weakness, not a specific cause, and the Cramer comment on Lam Research (Dec 9) is a positive opinion, not a catalyst."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925517+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "pct": -8.221835406429069,
+      "last": 160.52000427246094,
+      "prev": 174.89999389648438,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": -7.8621104286503485
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": -6.320754716981137
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": -5.898123324396787
+      }
+    ],
+    "analysis": {
+      "business_model": "Marvell Technology designs custom application-specific integrated circuits (ASICs) and semiconductor solutions for data center, networking, and enterprise infrastructure, with AI-focused custom silicon as a core revenue driver.",
+      "sentiment": "Bearish - US bill tightening AI export controls hits chip demand outlook",
+      "why_moved": "Industry-wide driver: the US House passed a bill tightening AI export controls, which is weighing on chip stocks broadly. This compounds an earlier company-specific catalyst where Bloomberg (2026-12-02) reported Marvell gave a sales forecast that failed to hit high expectations, leaving the stock vulnerable to the sector-wide selloff.",
+      "read_across": "Peers MPWR (-7.9%), ASE Group (-6.3%), and MediaTek (-5.9%) are falling in tandem, confirming the export-control bill is a sector-wide driver hitting the entire chip supply chain from fabless design to foundry.",
+      "memory": "Bloomberg (2026-12-02) reported Marvell's sales forecast failed to hit high expectations, and CNBC (2026-12-08) noted the CEO was defending the Lumentum deal 'despite stock sell-off' — both indicate the stock was already under pressure from weak guidance before the export-control bill provided the additional catalyst for this sharper drop."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925519+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "pct": -7.065866055074677,
+      "last": 85.36000061035156,
+      "prev": 91.8499984741211,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "6669.TW",
+        "company": "Wiwynn",
+        "pct": -4.923076923076919
+      },
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": -4.739336492891
+      },
+      {
+        "ticker": "3231.TW",
+        "company": "Wistron",
+        "pct": -3.0405405405405372
+      }
+    ],
+    "analysis": {
+      "business_model": "Sandisk designs and sells NAND flash memory chips and storage products (SSDs, memory cards, USB drives) to consumer, enterprise, and mobile device customers.",
+      "sentiment": "Bearish - broad hardware sector sell-off without identified catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action) is identified in the provided text; the headline explicitly states only a price move was found. The -7.1% decline coincides with a broad sell-off across EMS/hardware peers (Wiwynn -4.9%, Lite-On -4.7%, Wistron -3.0%), suggesting sector-wide flows rather than a Sandisk-specific event.",
+      "read_across": "Synchronous declines across major EMS/ODM names (Wiwynn, Lite-On, Wistron) point to a sector-wide risk-off move in hardware supply chains, potentially pressuring other components and storage suppliers in the same complexes.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925522+00:00",
+    "type": "single_stock",
+    "headline": "Monolithic Power Systems Inc. stock underperforms Tuesday when compared to competitors",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnI1Wld6RFE0V09xUTd1cmtrYTRRMG5XYW9MSFdIWnB1VUtORDdiYjBFQkNYUmljM0laLTdhOGUzYzdWUVlXSl9JMWFoY3o5RU1IYmROQWNWRzZRWXMwZDU1QWZ5eFItT290bDFINTNxR2otMjIxOWFyY05IS05hOWMzcXdFa3l4bjBmOVk3ZXpCVTBDLXVobzAzTkx6WVhhY1Flcm51VlJ2ZEJTQUw1WF9tWWlESnBrOWtrdUVYY19RbFVrSnpZRWZsaVBsTXE5c0M2LV91eFJZV1QtM2c?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "MPWR",
+      "company": "Monolithic Power Systems",
+      "pct": -7.8621104286503485,
+      "last": 1412.050048828125,
+      "prev": 1532.5400390625,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "pct": -8.221835406429069
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": -6.320754716981137
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": -5.898123324396787
+      }
+    ],
+    "analysis": {
+      "business_model": "Monolithic Power Systems designs and sells power management integrated circuits (PMICs) that convert and condition electrical power for data centers, automotive, industrial, and consumer end markets.",
+      "sentiment": "Bearish - House passed bill tightening AI export controls",
+      "why_moved": "Industry-wide driver: the House passed a bill tightening AI export controls, and US export curbs on chip stocks sent the entire sector lower (FT, CNBC). MPWR fell -7.9% in line with peers such as Marvell (-8.2%) and ASE (-6.3%), indicating a sector-flow move rather than company-specific news.",
+      "read_across": "The export-control bill is hitting the entire chip supply chain broadly; international peers ASE Group (-6.3%) and MediaTek (-5.9%) are also down, suggesting any name with China-exposed revenue or supply chain is being de-risked simultaneously.",
+      "memory": "No earlier company/peer news was found that explains this move. The prior items (MPWR outperforming on 12-16, underperforming on 12-14, and Marvell's Lumentum deal defense) do not connect to the export-control catalyst driving today's decline."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925524+00:00",
+    "type": "single_stock",
+    "headline": "China’s Retaliation Target Might Be Marvell’s $115 Billion Deal for Lumentum",
+    "source": "Barron's",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDM0ZHBSakw3X2JqVlBRQUJkbVlEY2VhTUNsU0c4ZV9QckxLeE50Zl9DVnNPblNvUW1wSjhYb2RTSkluV01BSHpyeFdjVWx6WlY5UjJHd25mZ1pmSHRhbE1Xa0k4R3gxM3I5cXlIdFZkSzhzU1RESXRrY3dUeVF0RXYtTHlMZVRlOFBB?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "pct": -8.599631439050093,
+      "last": 629.5474853515625,
+      "prev": 688.780029296875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "2345.TW",
+        "company": "Accton",
+        "pct": -9.93975903614458
+      },
+      {
+        "ticker": "CIEN",
+        "company": "Ciena",
+        "pct": -7.73435984503773
+      },
+      {
+        "ticker": "300308.SZ",
+        "company": "Zhongji Innolight",
+        "pct": -6.377203141418408
+      }
+    ],
+    "analysis": {
+      "business_model": "Lumentum designs and manufactures optical components and laser technologies used in data-center and telecom networking infrastructure, with AI-driven data-center demand as a key revenue driver.",
+      "sentiment": "Bearish - China retaliation directly targeting the pending Marvell-Lumentum acquisition",
+      "why_moved": "China's retaliation is now explicitly aimed at Marvell's $115 billion acquisition of Lumentum, as stated in the Barron's headline. This is a geopolitical/regulatory action threatening to block or disrupt the deal itself, not an earnings or product event.",
+      "read_across": "The entire AI optical-networking peer group is down sharply (Ciena -7.7%, Accton -9.9%, Zhongji Innolight -6.4%), indicating the China retaliation is being read across the whole sector's supply chain exposure rather than being Lumentum-specific.",
+      "memory": "Marvell's Dec 1 Reuters piece noted shares slipping on 'Lumentum deal worries' and the Dec 8 CNBC piece showed the CEO actively defending the deal against skepticism — both foreshadow that the acquisition was already a source of vulnerability, which China's retaliation has now concretized into a direct threat."
+    }
+  },
+  {
+    "alert_utc": "2026-12-23T15:01:46.925527+00:00",
+    "type": "single_stock",
+    "headline": "Teradyne Inc. stock underperforms Tuesday when compared to competitors",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOckVPVFBIZmdrdkNVekhyNExKbEZYSGFxbzZrVElDX2NRdDRvcnVGakxId3g1bkwycEFKcGlCLW1OM3hfVldQOWxoZHlkV19FYmUyR2VCRFdsV2J0bjVoN1RNQWFTWGx4ZFZ6aEZnTTdfRjZuWjBicERDZ042OVJHcjZsSURrUzhUZFhZRThuRUZZZmctcDEwWHJ2azI5N1h1XzBsNWs5b2Z3NjhVbllIOWtLZ1htQUxVTndQQjBlclkzd2otbnB6cw?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "TER",
+      "company": "Teradyne",
+      "pct": -9.3897108880714,
+      "last": 221.3699951171875,
+      "prev": 244.30999755859375,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials",
+        "pct": -7.60031279196991
+      },
+      {
+        "ticker": "LRCX",
+        "company": "Lam Research",
+        "pct": -7.3600563185260315
+      },
+      {
+        "ticker": "KLAC",
+        "company": "KLA Corporation",
+        "pct": -7.062700612769501
+      }
+    ],
+    "analysis": {
+      "business_model": "Teradyne designs and sells semiconductor test equipment (testers and handlers) that validate chip function during manufacturing, along with industrial automation and healthcare robotics products.",
+      "sentiment": "Bearish - entire semicap sector down 7-9% with no named catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, tariff, macro print, or regulatory action) is named in the provided coverage. All major semicap peers (AMAT -7.6%, LRCX -7.4%, KLAC -7.1%, TER -9.4%) moved down in unison, indicating a sector-wide driver that is not identified in the available text.",
+      "read_across": "The near-uniform 7-9% decline across every major semiconductor equipment name points to a single sector-level factor rather than company-specific news, implying the same driver is hitting the full semicap supply chain simultaneously.",
+      "memory": "Teradyne underperformed on Friday 12/18 and KLA also underperformed on the same day (per earlier coverage), showing the relative weakness began before Tuesday, but no specific prior event (supplier warning, customer guidance cut, product issue) is cited that explains the magnitude of this Tuesday move."
+    }
   }
 ]
