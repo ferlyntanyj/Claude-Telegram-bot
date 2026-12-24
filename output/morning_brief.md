@@ -1,27 +1,27 @@
-# US Market Morning Brief -- 23 Dec 2026, 14:21 SGT
+# US Market Morning Brief -- 24 Dec 2026, 14:30 SGT
 
 ## Markets
-- [Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html) — CNBC Top News
-- [This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in](https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html) — CNBC Top News
-- [US consumer confidence falls in December as midterm elections euphoria fizzles](https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5) — Reuters
-- [Trump leaves open whether he’ll sign AI chip export control bill](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html) — CNBC Top News
+- [Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) — CNBC Top News
+- [U.S., China extend trade truce by six months as Trump weighs AI chip export bill](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) — CNBC Top News
+- [Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’](https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html) — CNBC Top News
+- [Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand](https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html) — CNBC Top News
 
 ## Macro, Fed & data
-- [10-year yield remains above 5% as investors look ahead to a key inflation gauge](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) — CNBC Top News
-- [Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus](https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkJfQ0V5M2x5MEtzZm1qNFV6dkE3eHFOOWZvUUhHLWNoYVR3c2JoVUREN1RMT1dYRVNra3VpZ3R5eXhaRjNFWm5qcU5HXzFheXhfazEyZkYyRmxRNmNhQTU0bDMzTWFZMEVzd1VHbEFEYlIyWFJXbTdLQ1RMMHpCN0gzd1dKeG5WOFAyX29SWWpDWEE?oc=5) — Yahoo Finance
-- [IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected](https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html) — CNBC Top News
-- [Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: ‘Serious Money’](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXBpZGs5OGNGdEVzVE1YajMtQzdrSWp1eExkQmJMd2QzVWIybUZISVp5aGdwbnZieGZ2UTVHcEFHQ0pPYjRmZ1ZPcXRVU0pkTnBLMzVOeGEzaHBFMGt4WVlGYzR3NjVHS01Zdmwtbk9aZWZIbjBfMG5vMVllOWdqT2V6aXo5X0cxWDVIMk5qLXc?oc=5) — Yahoo Finance
+- [Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5) — Reuters
+- [Sticky US inflation keeps Fed on track for 2027 rate hikes](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5) — Reuters
+- [Wall Street gains, oil dips after US inflation report](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) — Reuters
+- [US Stock Futures Steady Ahead of Inflation Report: Markets Wrap](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5) — Bloomberg.com
 
 ## Stocks & earnings
-- [S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5) — Reuters
-- [How major US stock indexes fared Tuesday 12/22/2026](https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2ZTWi11WG1wNy04c3lOX1lCMWxSNEVkMHpoTnFUWjNIVzA1VGtoVHdodmItSi1tYjNjOTlUZzlVbFRkUkFaNUJhT3hONU5PckdWcDJMZHBFWENfVHF3RUVVZzhDU2N1M0ItaHBjMWJOaEhzdC1kdTdFVlR4ajlGQTc3RWE1WFBMcTBlRE5BZXFaV2c?oc=5) — AP News
-- [Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts](https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html) — CNBC Top News
-- [SpaceX shares hit Trump Accounts on Monday, earlier than expected](https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html) — CNBC Top News
+- [Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses](https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html) — CNBC Top News
+- [Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027](https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html) — CNBC Top News
+- [Energy Vault Holdings (NRGV) Stock Sees Fair Value Cut As Analysts Weigh Margin Risks](https://news.google.com/rss/articles/CBMingFBVV95cUxOQktrcGhHVmFlUzE0aTlpTjBDdzEzNllBV2JoVHZ0WVQwcFBMNUltaHRRQjRZeXpSeFA0eXpveGpqRnE0ZG5jWGpUNmc5bWFQZmtLbWtqTlFPSXctSF9JLUFISzlJVExLM3VralBwNWc2bWhrTEZaUjBhOVJNaW9sUjFPVm9MZXBqeEFWSkpoeWxla2Utd3JlSnRTNVozZw?oc=5) — Yahoo Finance
+- [Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGpkSWlxMDJXRlN6V2RhVnJYakt1SjFnXzFVRHJqOGpiVG81TzZmeWhGcElFbFJzSmFudFh3akQyUXpCS1NjekFIcHhrM2NEaHRjc1dqWmRpSjZ0SFBzNWN5bkVKUDZ3UDF1dlBrVnpZMjllNF92cFJGRWdFUm54VmRkWE90Si1JSFZmNThabFU3eE05STRDOC13cnR0TnFmWjg5cFNR?oc=5) — Yahoo Finance
 
 ## Geopolitics
-- [Trump says 'no immediate plan' for new military action against Iran](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html) — CNBC Top News
-- [Wall Street lower on AI worries, Middle East attacks push up oil prices](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5) — Reuters
-- [Israel's Eisenkot lands in Florida for first meeting with Trump](https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html) — CNBC Top News
-- [Senate Democrat calls Hegseth to testify before Congress on Iran war](https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html) — CNBC Top News
+- [US, China agree to extend trade truce for six months despite chip tensions](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5) — Reuters
+- [US and China Agree to Extend Trade Truce by Six Months](https://news.google.com/rss/articles/CBMirAFBVV95cUxNazNpalJpR3hUcFBYcGo5M01ZTndHTUs5aTl3cVhqU2JDMl8wSDJWSlk5SzZnVGhiOEl2c0o5S2RvQWRDSmZvWTk2UE5QbDlTcWtWMkhHb0NFOHNRejc0SjVxV3pELWE0TFhHWTZuQlM5blRjbkxsdEFCQlk4TThlWFY0RzYxaWNtc3Y1RjVkZ01iZ3p3VlU0RDJHeks5dDZuT2JwdC1VdzdiNlZw?oc=5) — Bloomberg.com
+- [US-China Trade Escalation Threats Fly Into the Holidays](https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5) — Bloomberg.com
+- [Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5) — WSJ
 
 _Sources: Google News + CNBC + Fed feeds (16 headlines, 20h window)._
