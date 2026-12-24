@@ -1,22 +1,21 @@
-# Asia Market Evening Brief -- 24 Dec 2026, 01:17 SGT
+# Asia Market Evening Brief -- 25 Dec 2026, 01:16 SGT
 
 ## Macro & policy
 - [Japan's fiscal 2027 budget to jump a quarter to record $938bn](https://asia.nikkei.com/economy/japan-s-fiscal-2027-budget-to-jump-a-quarter-to-record-938bn) — Nikkei Asia
 - [South Korean government says central bank to leave Seoul](https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul) — Nikkei Asia
-- [Bank of Korea staff cry foul over proposed move out of Seoul](https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul) — Nikkei Asia
-- [US Congress passes sweeping controls on chip exports to China](https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china) — Nikkei Asia
-- [South Korean plan to move central bank out of Seoul sparks union protest](https://news.google.com/rss/articles/CBMirgFBVV95cUxPSU5pdmk5OFMzbWxmTjR0OGpkLUI0dUptTXhNTERlQkl0c3dqSzFIbTdCTlBDc3k0QTZvX01GRV9sTDc3QnNBTS1rU2xjVUJFMXZ1bFB3TmI1X2VxbTZJcHV2TERRb05RWXZPcUQyNnh0c3VveUpyQTF4dWNyXzFqNVU3Q042UWNDU3NfNjE4MjdqaFhWOFU5aUVWVmJIUVMweTRmZ0dad2JYYi0wd1E?oc=5) — Reuters
+- [Bank of Japan highlights AI as key factor affecting rate-hike schedule](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5) — Reuters
+- [Japan Two-Year Bond Auction Demand In-Line With 12-Month Average](https://news.google.com/rss/articles/CBMitgFBVV95cUxNeDQyZ1A1S3JjOElpQTNSNXRGb2lTM25DZVRtY1pEd0JZZUVVVmFIRXR3SVZRdUtGc1NMVWpKS3J3UFNpRi1mMkk5SW9PNnZNOXUxMV9FdERQeFFRUVozZjM3TkRfcUlRTXlfOE9fTE1qcWVhUHdwc09PVE0taVRPekM3bXdkbTFQeFJJdnBwdDdIQi1WYzFRQkZFcHFtWEgyN0Z1TFQ4d1JHZ2IzenZhOVh5OHY4dw?oc=5) — Bloomberg.com
+- [Japan's central bank chief flags AI as key factor in rate hike decisions](https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVBlZ01FSWx5U1VQLVZWRmZ4dWNCTEVJNFBEazVubnBEX25mTzNlYXBZVW5DM1RqbHBYWFpXR0VIX3BONmxkM0dTblpGczMzUUhoV25YS0pBRW0tQVljYk9HaEk1N291aHRvNVgwQzM2cm5uX0VMdzgwcUJaeXhRalhpbnVzWGRzNy1NUi11elk1NlFteWNGSlBteXlnazhnYVNBY0t1Wi1tWUVORk81Ykh5eVY4VDM5WFE?oc=5) — Nikkei Asia
 
 ## Markets
-- [Vietnam's rise and food heritage fuel surge in fine dining](https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining) — Nikkei Asia
-- [Toyota and Nissan in talks on tie-up, Nikkei says](https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-tie-up-nikkei-says-6733901) — CNA Business
-- [Where to invest $10,000 in 2027 as Singapore bank shares retreat](https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat) — The Straits Times
+- [Introducing The Nikkei Asia Podcast](https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast) — Nikkei Asia
+- [CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO](https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo) — Nikkei Asia
 
 ## Geopolitics
+- [US, China agree to extend trade truce for six months despite chip tensions](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5) — Reuters
+- [Analysis: Xi-Trump honeymoon tests Taiwan's diplomatic resolve](https://asia.nikkei.com/editor-s-picks/china-up-close/analysis-xi-trump-honeymoon-tests-taiwan-s-diplomatic-resolve) — Nikkei Asia
 - [Japan's Mercian to export affordable domestically-produced wine to Taiwan](https://asia.nikkei.com/business/food-beverage/japan-s-mercian-to-export-affordable-domestically-produced-wine-to-taiwan) — Nikkei Asia
-- [Asian tech stocks slump as US passes AI chip export control bill](https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill) — Nikkei Asia
-- [Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down](https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5) — WSJ
-- [US-China Trade Escalation Threats Fly Into the Holidays](https://news.google.com/rss/articles/CBMijAFBVV95cUxONFpiZUFkbW5RcXRJME9reExyY1FNTlpOSmdGVDg1bElLTlZtM2JocE5URUpuZmNSWmo3ZXZvbUdvNExZbjYwZzRIbm1ZelpCSWRJV0JORUJMOEpkNzhIYTRkZDBfZTdBT2VZd2JJN25oQXh2aWY5X05HT3NiTVVmeHhCbFpIVDFuaVpYSA?oc=5) — Bloomberg.com
-- [EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5) — Reuters
+- [China Extends US Trade Truce, Delaying Showdown Over Chips](https://news.google.com/rss/articles/CBMiswFBVV95cUxPa3VxNEJJODl4NDVwZ3NHa0YzcmdFZWJtX09KckFwb0tuMEJNeHItdEJBeEdaRF9fbkVzal9YQXRPZXpBM01OamlXQTRzVDZ4em1BT2NQZ21KNEdzTmJ5SVFJeWVHTTE0ZklGd2VzRkZGeHExN2ZlNEN3elhMNmhJNi1DWmZuTWFWLVZucmJYZXlqc0xOY0RVeDJWVEV5UmtMQ2hKbTEzQVpEU1NGM0RvVnNnaw?oc=5) — Bloomberg.com
+- [US and China Agree to Extend Trade Truce by Another Six Months](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5) — Bloomberg.com
 
-_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (13 headlines, 14h window)._
+_Sources: Google News + CNBC Asia + Straits Times + Nikkei Asia feeds (12 headlines, 14h window)._
