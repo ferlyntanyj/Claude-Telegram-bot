@@ -29023,5 +29023,45 @@
       "read_across": "All listed peers (Netflix +2.5%, Disney +2.1%, Fox +1.9%) are positive, consistent with a sector-wide sentiment improvement in global entertainment and streaming stocks. A Chinese content company outperforming its US-listed peers by a wide margin (+6.4%) suggests additional local or China-market-specific demand not captured in the provided coverage.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T05:47:15.999074+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601100.SS",
+      "company": "Jiangsu Hengli Hydraulic",
+      "pct": 6.427609119489253,
+      "last": 118.72000122070312,
+      "prev": 111.55000305175781,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "002050.SZ",
+        "company": "ZHEJIANG SANHUA INTELLIGENT CONTROLS",
+        "pct": 4.953382220442815
+      },
+      {
+        "ticker": "1590.TW",
+        "company": "AirTac",
+        "pct": 3.482587064676612
+      },
+      {
+        "ticker": "6954.T",
+        "company": "Fanuc Corp.",
+        "pct": 3.264832615180646
+      }
+    ],
+    "analysis": {
+      "business_model": "Jiangsu Hengli Hydraulic manufactures hydraulic cylinders, hydraulic pumps, and related hydraulic transmission components primarily for use in heavy construction and industrial equipment.",
+      "sentiment": "Bullish - broad sector rally with no single identified catalyst",
+      "why_moved": "No specific news story, earnings release, or corporate event was found to explain the +6.4% intraday move. The price action appears to be a sector-level rally, as multiple peers across hydraulic and pneumatic components moved in tandem the same day.",
+      "read_across": "Peers across the hydraulic, pneumatic, and industrial automation supply chain moved in the same direction (Sanhua +5.0%, AirTac +3.5%, Fanuc +3.3%), suggesting a broad bid in the components/controls group rather than an idiosyncratic driver.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
