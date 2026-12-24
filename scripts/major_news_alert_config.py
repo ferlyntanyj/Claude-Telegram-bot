@@ -126,8 +126,9 @@ PRICE_SCAN_RETRY_COOLDOWN_SECONDS = 20
 # _tradeable_now() withholds qualification (not the scan itself) for this
 # many minutes after EVERY exchange's own session open (the session table
 # already covers all of them), so no new alert can fire on it, on any
-# market.
-MARKET_OPEN_GRACE_MINUTES = 15
+# market. Raised from 15 to 30 on 2026-12-24 per user request, after an
+# alert fired on a price that was still showing the prior day's close.
+MARKET_OPEN_GRACE_MINUTES = 30
 
 # ---------------------------------------------------------------------------
 # US pre-market -- deliberately narrow, US-only (see
