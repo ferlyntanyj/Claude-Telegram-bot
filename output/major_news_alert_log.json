@@ -28903,5 +28903,45 @@
       "read_across": "The simultaneous strength in Wiwynn (+7.4%) and Supermicro (+5.5%) alongside Lite-On suggests a sector-wide bid in hardware/EMS names, likely driven by favorable sector flows or macro sentiment rather than a single company event. Sandisk's -6.0% move is an outlier within the group.",
       "memory": "No earlier company/peer news was found that explains this move. The prior Supermicro lawsuit (CNBC, 2026-12-10) regarding a China/Nvidia chip deal is a legal matter that, if anything, is a negative for Supermicro and does not plausibly drive the current bullish sector move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T03:32:06.456982+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601360.SS",
+      "company": "360 Security Technology",
+      "pct": 6.177153119859957,
+      "last": 9.109999656677246,
+      "prev": 8.579999923706055,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "300454.SZ",
+        "company": "Sangfor Technologies",
+        "pct": 4.725972533170042
+      },
+      {
+        "ticker": "GDDY",
+        "company": "GoDaddy",
+        "pct": 3.64372722792905
+      },
+      {
+        "ticker": "4704.T",
+        "company": "Trend Micro Inc.",
+        "pct": 2.9309054627089104
+      }
+    ],
+    "analysis": {
+      "business_model": "360 Security Technology is a cybersecurity company (as indicated by its name and its peer grouping with Sangfor Technologies, Trend Micro, and GoDaddy).",
+      "sentiment": "Bullish - broad sector rally with no company-specific negative catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action) is stated in the headline or coverage. The move appears to be a sector-wide flow: 360 is up 6.2% alongside Sangfor +4.7%, GoDaddy +3.6%, and Trend Micro +2.9%, with no single named driver.",
+      "read_across": "All listed cybersecurity peers are up in tandem (ranging +2.9% to +6.2%), confirming a sector-level bid rather than an idiosyncratic event; no tariff, macro print, or peer-specific news is identified as the trigger.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
