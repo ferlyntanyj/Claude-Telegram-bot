@@ -28823,5 +28823,45 @@
       "read_across": "All listed peers are PCB or display-component makers trading down 7–9%, indicating the selloff is spreading across the broader electronic components supply chain rather than isolating to Yageo alone.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T02:50:07.443142+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300433.SZ",
+      "company": "Lens Technology",
+      "pct": 6.929859956067697,
+      "last": 25.459999084472656,
+      "prev": 23.809999465942383,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "011070.KS",
+        "company": "LG Innotek",
+        "pct": 8.005822416302767
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 4.545454545454541
+      },
+      {
+        "ticker": "002475.SZ",
+        "company": "Luxshare Precision Industry",
+        "pct": 3.605507726885482
+      }
+    ],
+    "analysis": {
+      "business_model": "Lens Technology is a major Chinese manufacturer of camera lens modules and optical components, supplying smartphone, automotive, and emerging robotics/AI device markets.",
+      "sentiment": "Bullish - sector rally on physical AI robotics camera demand",
+      "why_moved": "No Lens Technology-specific catalyst is stated in the coverage. The move is sector-driven: peer LG Innotek's demonstration of a 12g space camera module (조선일보) and its CES physical-AI robot camera reveal provide a read-across catalyst lifting the entire camera module/optics peer group (LG Innotek +8.0%, Delta +4.5%, Luxshare +3.6%).",
+      "read_across": "The broad co-directional move across camera module and precision optics names (Korean, Chinese, and Taiwanese) points to a sector-wide re-rating on compact_camera_module demand for physical AI and robotics applications, not a single-company event.",
+      "memory": "The earlier item — LG Innotek's CES 2026 reveal of an ultra-small camera for a robot palm under 'Physical AI' (중앙일보, 2026-12-20) — foreshadows this move by establishing the narrative that miniature camera modules are a core component in physical-AI robotics, a demand driver that now reads across to Lens Technology as a leading camera module supplier."
+    }
   }
 ]
