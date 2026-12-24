@@ -29063,5 +29063,29 @@
       "read_across": "Peers across the hydraulic, pneumatic, and industrial automation supply chain moved in the same direction (Sanhua +5.0%, AirTac +3.5%, Fanuc +3.3%), suggesting a broad bid in the components/controls group rather than an idiosyncratic driver.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T16:17:14.086479+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "TPR",
+      "company": "Tapestry, Inc.",
+      "pct": 6.182798823074553,
+      "last": 130.35000610351562,
+      "prev": 122.76000213623047,
+      "currency": "USD"
+    },
+    "peers": [],
+    "analysis": {
+      "business_model": "Tapestry is a designer accessories and footwear company operating premium brands including Coach and Kate Spade, generating revenue primarily from handbags, wallets, and fashion accessories.",
+      "sentiment": "Bullish - no specific catalyst identified for the 6.2% move",
+      "why_moved": "No specific news story, corporate event, or sector catalyst is identified in the provided text. The price rose 6.2% intraday with no explainer found across the three checks (own news, industry, supply chain).",
+      "read_across": "No peers were identified and no industry- or sector-level catalyst was found in the provided coverage, limiting read-across value.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
