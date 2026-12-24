@@ -28663,5 +28663,165 @@
       "read_across": "The synchronized gains across Mercedes-Benz, Porsche SE, and BMW indicate a broad auto-sector bid, potentially driven by macro or sector-rotation flows. Nissan's outsized +11.3% gain relative to peers suggests additional idiosyncratic demand or a catch-up move from a prior underweight positioning.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T01:19:41.250810+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2308.TW",
+      "company": "Delta Electronics",
+      "pct": -6.6037735849056585,
+      "last": 990.0,
+      "prev": 1060.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.215017064846421
+      },
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -7.521663808530954
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": -7.460890493381466
+      }
+    ],
+    "analysis": {
+      "business_model": "Delta Electronics designs and manufactures power management solutions (AC-DC and DC-DC power supplies, UPS systems, and smart-connectivity devices) for consumer electronics, data centers, and industrial applications.",
+      "sentiment": "Bearish - broad PCB and power sector selloff with no identified catalyst",
+      "why_moved": "No specific catalyst is stated in the headline or coverage provided; the headline explicitly notes 'no specific news story found — price move only.' The move coincides with a sector-wide decline — Unimicron -9.2%, Shennan Circuits -7.5%, and Largan -7.5% — suggesting broad risk-off or de-rating across the PCB/power components group.",
+      "read_across": "The simultaneous 7–9% drops in Unimicron, Shennan Circuits, and Largan point to a sector-wide selloff in the PCB and power-electronics supply chain rather than an idiosyncratic Delta event, reinforcing the read that this is a group-level flow or sentiment shift.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-24T01:19:41.250832+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3711.TW",
+      "company": "ASE Group",
+      "pct": -6.320754716981137,
+      "last": 496.5,
+      "prev": 530.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "MRVL",
+        "company": "Marvell Technology",
+        "pct": -7.644365685398835
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems",
+        "pct": -7.4569033359013215
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": -5.898123324396787
+      }
+    ],
+    "analysis": {
+      "business_model": "ASE Group is the world's largest outsourced semiconductor assembly and test (OSAT) provider, handling back-end packaging and testing for chip designers and foundries across logic, memory, and power semiconductor segments.",
+      "sentiment": "Bearish - broad semiconductor sector sell-off, no single catalyst identified",
+      "why_moved": "No specific catalyst (earnings, guidance, M&A, regulatory action, or macro print) is stated in the provided coverage. The move appears to be a sector-wide semiconductor sell-off with all listed peers down 5–8%; the Marvell–Lumentum coverage is about adviser compensation on a prior deal, not a new fundamental event that would drive this breadth of losses.",
+      "read_across": "The simultaneous drops in Marvell, Monolithic Power, and MediaTek alongside ASE Group suggest a broad-based de-risking across the semiconductor complex rather than an idiosyncratic issue at any single name. No peer-specific product launch, earnings miss, or guidance cut is cited that would isolate the driver to one company.",
+      "memory": "The earlier MarketWatch item noting Monolithic Power underperforming on Monday (2026-12-14) is a mild precursor of sector weakness just one day prior, but it is a price observation with no stated fundamental cause and does not explain the magnitude of the current move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-24T01:19:41.250836+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3037.TW",
+      "company": "Unimicron",
+      "pct": -9.215017064846421,
+      "last": 532.0,
+      "prev": 586.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -7.521663808530954
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": -7.460890493381466
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": -6.6037735849056585
+      }
+    ],
+    "analysis": {
+      "business_model": "Unimicron is a leading manufacturer of advanced printed circuit boards (PCBs) and IC substrates, serving the consumer electronics, computing, and telecommunications markets.",
+      "sentiment": "Bearish - sharp sector-wide selloff with no stated catalyst",
+      "why_moved": "No specific catalyst (earnings, guidance, regulatory action, or peer news) is provided in the available coverage. The move appears to be a price/flow-driven selloff across the PCB and electronics supply chain sector, with peers Shennan Circuits, Largan, and Delta Electronics all falling 6.6–7.5% concurrently.",
+      "read_across": "The concurrent decline across Shennan Circuits, Largan, and Delta Electronics suggests a sector-wide positioning or flow event in the PCB/electronics manufacturing complex rather than a company-specific issue, which could pressure other advanced-PCB and EMS names.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-24T01:19:41.250839+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2327.TW",
+      "company": "Yageo",
+      "pct": -6.038291605301915,
+      "last": 319.0,
+      "prev": 339.5,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": -9.215017064846421
+      },
+      {
+        "ticker": "002916.SZ",
+        "company": "Shennan Circuits",
+        "pct": -7.521663808530954
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": -7.460890493381466
+      }
+    ],
+    "analysis": {
+      "business_model": "Yageo is one of the world's largest manufacturers of passive electronic components, including multilayer ceramic capacitors (MLCCs), resistors, and inductors, used across consumer electronics, automotive, and industrial applications.",
+      "sentiment": "Bearish - broad passive component and PCB sector-wide selloff",
+      "why_moved": "No specific catalyst is stated; the headline explicitly notes 'no specific news story found — price move only.' The concurrent declines in PCB peers Unimicron (-9.2%), Shennan Circuits (-7.5%), and Largan (-7.5%) point to a sector-wide flow or sentiment hit across the passive component/PCB complex rather than a company-specific event.",
+      "read_across": "All listed peers are PCB or display-component makers trading down 7–9%, indicating the selloff is spreading across the broader electronic components supply chain rather than isolating to Yageo alone.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
