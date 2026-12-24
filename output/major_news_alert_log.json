@@ -28863,5 +28863,45 @@
       "read_across": "The broad co-directional move across camera module and precision optics names (Korean, Chinese, and Taiwanese) points to a sector-wide re-rating on compact_camera_module demand for physical AI and robotics applications, not a single-company event.",
       "memory": "The earlier item — LG Innotek's CES 2026 reveal of an ultra-small camera for a robot palm under 'Physical AI' (중앙일보, 2026-12-20) — foreshadows this move by establishing the narrative that miniature camera modules are a core component in physical-AI robotics, a demand driver that now reads across to Lens Technology as a leading camera module supplier."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T03:17:29.335877+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2301.TW",
+      "company": "Lite-On",
+      "pct": 6.218905472636815,
+      "last": 213.5,
+      "prev": 201.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "6669.TW",
+        "company": "Wiwynn",
+        "pct": 7.4433656957928696
+      },
+      {
+        "ticker": "SNDK",
+        "company": "Sandisk",
+        "pct": -5.9989136938123355
+      },
+      {
+        "ticker": "SMCI",
+        "company": "Supermicro",
+        "pct": 5.465743269107515
+      }
+    ],
+    "analysis": {
+      "business_model": "Lite-On is a Taiwanese electronics manufacturing services (EMS) company that designs and manufactures consumer electronics, optical storage devices, TVs/monitors, and other hardware components for global brand customers.",
+      "sentiment": "Bullish - peer EMS and hardware names rallying together on strong trading day",
+      "why_moved": "No company-specific catalyst (earnings, guidance, M&A, regulatory action) is identified in the provided coverage. The move appears to be part of a broader tech/EMS sector rally, evidenced by peers Wiwynn (+7.4%) and Supermicro (+5.5%) also surging, with MarketWatch noting a 'strong trading day' for Supermicro versus competitors.",
+      "read_across": "The simultaneous strength in Wiwynn (+7.4%) and Supermicro (+5.5%) alongside Lite-On suggests a sector-wide bid in hardware/EMS names, likely driven by favorable sector flows or macro sentiment rather than a single company event. Sandisk's -6.0% move is an outlier within the group.",
+      "memory": "No earlier company/peer news was found that explains this move. The prior Supermicro lawsuit (CNBC, 2026-12-10) regarding a China/Nvidia chip deal is a legal matter that, if anything, is a negative for Supermicro and does not plausibly drive the current bullish sector move."
+    }
   }
 ]
