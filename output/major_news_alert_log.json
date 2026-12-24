@@ -29087,5 +29087,45 @@
       "read_across": "No peers were identified and no industry- or sector-level catalyst was found in the provided coverage, limiting read-across value.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T19:32:51.890437+00:00",
+    "type": "single_stock",
+    "headline": "Generac Stock Jumps on Data Center Regulatory Relief and Winter Storms",
+    "source": "Barron's",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2t1bldNdmFMLWNDWERqdWw3SVUwUXNWbEg2U0NLbkVwcy1OUDI3eFJFd2pXTENPNkZRYkhSaVBTdEhfYWdGZHdKY0tydGFJS2h6NGF3MzFnNWJkTy11Rl92YWtXbndZcGN2TXA0dFEwY2lmX3FJX2RZUk40TXk2TUVNVHNEenlSbXVQZXVlQnVjX05fdUpN?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "GNRC",
+      "company": "Generac",
+      "pct": 6.4099183757794,
+      "last": 239.5500030517578,
+      "prev": 225.1199951171875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "034020.KS",
+        "company": "Doosan Enerbility",
+        "pct": 7.707129094412335
+      },
+      {
+        "ticker": "ENR.DE",
+        "company": "Siemens Energy",
+        "pct": 3.119818752718717
+      },
+      {
+        "ticker": "1590.TW",
+        "company": "AirTac",
+        "pct": -2.898550724637683
+      }
+    ],
+    "analysis": {
+      "business_model": "Generac designs and manufactures power generation equipment (generators) for backup and commercial/industrial power applications, serving residential, commercial, and data-center end markets.",
+      "sentiment": "Bullish - regulatory tailwind plus weather-driven demand spike",
+      "why_moved": "The headline names two explicit catalysts at the industry/company level: (1) data center regulatory relief easing barriers to Generac's products in data-center installations, and (2) winter storms driving near-term backup-power demand. No single corporate event (earnings, M&A, guidance) is cited in the provided coverage.",
+      "read_across": "Doosan Enerbility (+7.7%) and Siemens Energy (+3.1%) are also up, indicating a sector-wide positive move in power-generation equipment; AirTac's -2.9% decline is an outlier. Siemens Energy's separate $1.5 B Saudi grid deal reinforces that large-scale power infrastructure demand is a live theme across the group.",
+      "memory": "Barron's 'Chart of the Day: Generac Poised to Capitalize on Energy Demand' (2026-12-02) explicitly flagged Generac as a beneficiary of rising energy demand, foreshadowing the data-center and winter-storm catalysts now driving the price. The 2026-12-21 MarketWatch note that Generac was underperforming competitors shows the stock was lagging before these catalysts pushed it higher."
+    }
   }
 ]

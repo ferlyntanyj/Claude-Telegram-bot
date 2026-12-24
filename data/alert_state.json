@@ -25,8 +25,9 @@
       "last_move_asof": "2026-10-30"
     },
     "single:GNRC": {
-      "last_alert_utc": "2026-09-17T16:30:57.075002+00:00",
-      "last_move_pct": -9.079531475508896
+      "last_alert_utc": "2026-12-24T19:32:51.877994+00:00",
+      "last_move_pct": 6.4099183757794,
+      "last_move_asof": "2026-12-24"
     },
     "sector:thailand must invest in front end chip production industry body says": {
       "last_alert_utc": "2026-09-18T06:01:37.590635+00:00",
@@ -1806,7 +1807,7 @@
       "last_move_asof": "2026-12-24"
     }
   },
-  "last_run_utc": "2026-12-24T19:15:35.662523+00:00",
+  "last_run_utc": "2026-12-24T19:30:51.423432+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -2608,9 +2609,6 @@
     },
     "single:TRMB": {
       "last_attempt_utc": "2026-12-16T19:32:23.523058+00:00"
-    },
-    "single:GNRC": {
-      "last_attempt_utc": "2026-12-24T17:17:49.348946+00:00"
     },
     "single:ALGN": {
       "last_attempt_utc": "2026-11-09T19:09:04.165040+00:00"
@@ -4476,6 +4474,7 @@
     "601689.SS": "2026-12-24",
     "300413.SZ": "2026-12-24",
     "601100.SS": "2026-12-24",
-    "TPR": "2026-12-24"
+    "TPR": "2026-12-24",
+    "GNRC": "2026-12-24"
   }
 }
