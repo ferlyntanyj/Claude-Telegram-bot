@@ -28943,5 +28943,85 @@
       "read_across": "All listed cybersecurity peers are up in tandem (ranging +2.9% to +6.2%), confirming a sector-level bid rather than an idiosyncratic event; no tariff, macro print, or peer-specific news is identified as the trigger.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T05:05:34.730566+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601689.SS",
+      "company": "Ningbo Tuopu Group",
+      "pct": 6.193292588554966,
+      "last": 53.84000015258789,
+      "prev": 50.70000076293945,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "012330.KS",
+        "company": "Hyundai Mobis",
+        "pct": 4.161979752530942
+      },
+      {
+        "ticker": "6902.T",
+        "company": "Denso Corp.",
+        "pct": 1.6674840608141173
+      },
+      {
+        "ticker": "GPC",
+        "company": "Genuine Parts Company",
+        "pct": 1.5171031972571525
+      }
+    ],
+    "analysis": {
+      "business_model": "Ningbo Tuopu Group is a Chinese automotive parts and components manufacturer based in Ningbo, supplying the global auto parts supply chain alongside peers like Hyundai Mobis, Denso, and Genuine Parts Company.",
+      "sentiment": "Bullish - sector-wide auto parts rally with no negative catalyst",
+      "why_moved": "No specific company-level news, named policy/tariff/macro print, or supply-chain catalyst is explicitly stated in the provided coverage. The move appears to be a broad sector rally: all auto-parts peers (Hyundai Mobis +4.2%, Denso +1.7%, GPC +1.5%) are positive on the same day, suggesting a sector-wide flow or sentiment shift rather than an idiosyncratic driver.",
+      "read_across": "The synchronized gains across Korean, Japanese, and U.S. auto-parts names point to a shared industry catalyst (possibly policy or macro) benefiting the entire global auto-parts supply chain, which would support peers as well.",
+      "memory": "No earlier company/peer news was found that explains this move. The sole prior item (GPC underperforming on 2026-12-21) is directionally opposite and does not foreshadow the current sector-wide rally."
+    }
+  },
+  {
+    "alert_utc": "2026-12-24T05:05:34.730580+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300413.SZ",
+      "company": "Mango Excellent Media",
+      "pct": 6.3586264955384,
+      "last": 25.09000015258789,
+      "prev": 23.59000015258789,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "NFLX",
+        "company": "Netflix",
+        "pct": 2.452530408780418
+      },
+      {
+        "ticker": "DIS",
+        "company": "Walt Disney Company (The)",
+        "pct": 2.1112437940083106
+      },
+      {
+        "ticker": "FOX",
+        "company": "Fox Corporation (Class B)",
+        "pct": 1.93358107948145
+      }
+    ],
+    "analysis": {
+      "business_model": "Mango Excellent Media is a Chinese media and entertainment content company listed on the Shenzhen Stock Exchange, likely involved in content production, distribution, or related digital media services.",
+      "sentiment": "Bullish - peers rallying across entertainment sector",
+      "why_moved": "No specific news on Mango Excellent Media itself was found. No industry-wide policy, tariff, or macro catalyst is named in the provided coverage. The move appears to be sector-driven, as Netflix, Disney, and Fox are all up 2–3% on the same day, suggesting a broad bid in entertainment/streaming equities rather than a company-specific catalyst.",
+      "read_across": "All listed peers (Netflix +2.5%, Disney +2.1%, Fox +1.9%) are positive, consistent with a sector-wide sentiment improvement in global entertainment and streaming stocks. A Chinese content company outperforming its US-listed peers by a wide margin (+6.4%) suggests additional local or China-market-specific demand not captured in the provided coverage.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
