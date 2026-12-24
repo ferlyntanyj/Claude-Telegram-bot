@@ -29127,5 +29127,45 @@
       "read_across": "Doosan Enerbility (+7.7%) and Siemens Energy (+3.1%) are also up, indicating a sector-wide positive move in power-generation equipment; AirTac's -2.9% decline is an outlier. Siemens Energy's separate $1.5 B Saudi grid deal reinforces that large-scale power infrastructure demand is a live theme across the group.",
       "memory": "Barron's 'Chart of the Day: Generac Poised to Capitalize on Energy Demand' (2026-12-02) explicitly flagged Generac as a beneficiary of rising energy demand, foreshadowing the data-center and winter-storm catalysts now driving the price. The 2026-12-21 MarketWatch note that Generac was underperforming competitors shows the stock was lagging before these catalysts pushed it higher."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T23:32:35.682182+00:00",
+    "type": "single_stock",
+    "headline": "Fortescue deal ends China iron ore standoff",
+    "source": "The Star",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYkdZTk00WFkzNFlsVFYzYTdnZkRjVzVkNHdnZVNoZXk5Mnd0UU5Yak1KaHJWWVd3N2E2QTJSdEYzWXNsRTlwYkxEWmt1NzMyZ2hNTnJEY1BlTFJCVnRQVnpQZ0Q3TFdVQUwyVWZnVXhuOHBMdWFzOWFPTmd4MFYxMWE4a1JJWktLYTctb3huRVRiUDNqdGxZbnZqWHVzVzZqUm0yRFctbw?oc=5",
+    "market_name": "Australia · ASX",
+    "primary": {
+      "ticker": "FMG.AX",
+      "company": "Fortescue",
+      "pct": 6.508869311918364,
+      "last": 14.399999618530273,
+      "prev": 13.520000457763672,
+      "currency": "AUD"
+    },
+    "peers": [
+      {
+        "ticker": "010130.KS",
+        "company": "Korea Zinc",
+        "pct": -8.317757009345794
+      },
+      {
+        "ticker": "5713.T",
+        "company": "Sumitomo Metal Mining Co., Ltd.",
+        "pct": 2.0242243238759006
+      },
+      {
+        "ticker": "BHP.AX",
+        "company": "BHP",
+        "pct": 1.4703311778743622
+      }
+    ],
+    "analysis": {
+      "business_model": "Fortescue is an iron ore mining company whose primary revenue comes from selling iron ore to China, its key customer market.",
+      "sentiment": "Bullish - China iron ore standoff resolved, removing key commercial overhang",
+      "why_moved": "The primary catalyst is Fortescue's own news: a deal was struck that ended the China iron ore standoff, directly resolving a supply dispute with its key customer. This is a company-specific event (category 1), not a sector-wide macro print or supply-chain input cost shift.",
+      "read_across": "Peer iron ore miner BHP (BHP.AX) also rose +1.5%, suggesting the China dispute resolution removes a broader overhang for Australian iron ore exporters selling into the Chinese market. Korea Zinc's -8.3% drop appears unrelated to iron ore fundamentals.",
+      "memory": "The same-day Bloomberg item quoting Fortescue's founder framing the China dispute as 'Strong for Australia and Strong for China' directly foreshadows the resolution narrative, and the bond sale driven by 'China's Cheap Money' indicates Fortescue was already managing financial exposure to the dispute before the deal closed."
+    }
   }
 ]
