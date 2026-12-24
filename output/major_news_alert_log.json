@@ -28623,5 +28623,45 @@
       "read_across": "Peer Samsung SDI fell 6.2% and Furukawa Electric fell 3.6%, but no shared industry-wide driver (tariff, macro print, policy) is cited in the coverage provided, so the read-across is unclear. The moves may reflect independent, company-specific flows rather than a common sector catalyst.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-24T00:32:22.001590+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7201.T",
+      "company": "Nissan Motor Co., Ltd.",
+      "pct": 11.3067266065636,
+      "last": 284.5,
+      "prev": 255.60000610351562,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "MBG.DE",
+        "company": "Mercedes-Benz Group",
+        "pct": 2.5630874097143153
+      },
+      {
+        "ticker": "PAH3.DE",
+        "company": "Porsche SE",
+        "pct": 2.2641467486024247
+      },
+      {
+        "ticker": "BMW.DE",
+        "company": "BMW",
+        "pct": 2.1666653951009085
+      }
+    ],
+    "analysis": {
+      "business_model": "Nissan is a Japanese automaker that designs, manufactures, and sells passenger cars, commercial vehicles, and electric vehicles globally, with major markets in North America, China, Europe, and Asia.",
+      "sentiment": "Bullish - broad auto-sector rally with Nissan leading peers",
+      "why_moved": "No specific corporate catalyst (earnings, guidance, M&A, regulatory action) is identified in the provided text. The move is a price-only event; all listed auto peers are simultaneously positive (Mercedes +2.6%, Porsche +2.3%, BMW +2.2%), suggesting a sector-wide sentiment or flow shift rather than a Nissan-specific announcement.",
+      "read_across": "The synchronized gains across Mercedes-Benz, Porsche SE, and BMW indicate a broad auto-sector bid, potentially driven by macro or sector-rotation flows. Nissan's outsized +11.3% gain relative to peers suggests additional idiosyncratic demand or a catch-up move from a prior underweight positioning.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
