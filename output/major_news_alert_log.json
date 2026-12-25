@@ -29287,5 +29287,45 @@
       "read_across": "The AI-cyberattack demand theme from CrowdStrike's CEO comment reads across to cybersecurity peers generally; Okta (+2.3%) and CrowdStrike (+1.4%) are also positive, though GoDaddy (-2.0%) underperforms as it is more digital-services than pure security.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T02:33:47.363997+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "000002.SZ",
+      "company": "China Vanke",
+      "pct": -6.250002739184013,
+      "last": 2.549999952316284,
+      "prev": 2.7200000286102295,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "VHM.VN",
+        "company": "Vinhomes",
+        "pct": -1.5473887814313358
+      },
+      {
+        "ticker": "001979.SZ",
+        "company": "China Merchants Shekou Industrial Zone Holdings",
+        "pct": 1.1523707201956723
+      },
+      {
+        "ticker": "600048.SS",
+        "company": "Poly Real Estate Group",
+        "pct": 0.7504683381911681
+      }
+    ],
+    "analysis": {
+      "business_model": "China Vanke is a Chinese real estate developer engaged in residential and commercial property development and sales.",
+      "sentiment": "Bearish - no identifiable catalyst, stock down 6.3% unexplained",
+      "why_moved": "No specific news story, corporate event, sector-wide policy, or supply-chain catalyst was found. The move appears to be a standalone price action on Vanke, as peers are mixed (one down 1.5%, two up), suggesting no broad sector driver.",
+      "read_across": "Peers are divergent rather than uniformly negative (CM Shekou +1.2%, Poly +0.8%, Vinhomes -1.5%), indicating the selloff is Vanke-specific rather than a systemic China property or Southeast Asian property sector event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
