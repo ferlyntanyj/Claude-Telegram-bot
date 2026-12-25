@@ -29367,5 +29367,45 @@
       "read_across": "The simultaneous strength across Lite-On, HP, and Dell suggests momentum in the broader AI-server and enterprise IT hardware supply chain, which would benefit other ODM/OEM peers (Foxconn, Quanta, Wistron) and component suppliers further upstream.",
       "memory": "The earlier MarketWatch piece (2026-12-22) noting Dell as one of the S&P 500's biggest winners this year foreshadows the sustained sector momentum now visible in the group's simultaneous price action, though it does not identify a specific catalyst for today's move."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T05:04:37.703978+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "011070.KS",
+      "company": "LG Innotek",
+      "pct": 7.423580786026207,
+      "last": 369000.0,
+      "prev": 343500.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": 5.451127819548862
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 4.545454545454541
+      },
+      {
+        "ticker": "300433.SZ",
+        "company": "Lens Technology",
+        "pct": -4.201019723872523
+      }
+    ],
+    "analysis": {
+      "business_model": "LG Innotek designs and manufactures camera modules and optical components for consumer electronics, automotive, and industrial applications, with camera modules as a core revenue driver.",
+      "sentiment": "Bullish - space-grade camera module milestone validated",
+      "why_moved": "LG Innotek's own news: the company's 12g space-use camera module successfully captured Earth images from space (reported by Chosun Ilbo Dec 23 and Yonhap Dec 22), a product milestone validating its capability in high-reliability, ultra-lightweight optical modules. No broader sector event or supply-chain catalyst is identified in the coverage.",
+      "read_across": "Unimicron (+5.5%) and Delta Electronics (+4.5%) moved in tandem, suggesting sector-level optimism in precision optical/electronic components, while Lens Technology (-4.2%), a direct camera-module competitor, underperformed, hinting at possible competitive-relative rotation.",
+      "memory": "The Dec 22–23 coverage (Chosun Ilbo, Yonhap) on the 12g space camera module's successful Earth capture from space is the most likely root cause now showing up in price; it demonstrates a differentiated product capability (ultra-light, space-qualified optics) that could open a new high-value application segment, distinguishing LG Innotek from competitors focused on consumer/auto modules."
+    }
   }
 ]
