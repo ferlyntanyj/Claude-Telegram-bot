@@ -29327,5 +29327,45 @@
       "read_across": "Peers are divergent rather than uniformly negative (CM Shekou +1.2%, Poly +0.8%, Vinhomes -1.5%), indicating the selloff is Vanke-specific rather than a systemic China property or Southeast Asian property sector event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T03:47:32.368001+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "6669.TW",
+      "company": "Wiwynn",
+      "pct": 8.414239482200658,
+      "last": 1675.0,
+      "prev": 1545.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": 6.965174129353224
+      },
+      {
+        "ticker": "HPQ",
+        "company": "HP Inc.",
+        "pct": 2.87319848779779
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies",
+        "pct": 2.478033848061423
+      }
+    ],
+    "analysis": {
+      "business_model": "Wiwynn is a Taiwanese contract manufacturer of servers and IT infrastructure hardware, with its core revenue driven by AI and cloud-computing servers built for hyperscale data center customers.",
+      "sentiment": "Bullish - sector-wide strength in server/IT hardware names",
+      "why_moved": "No Wiwynn-specific news, policy, or supply-chain catalyst is identified in the provided coverage. The move appears to be part of a broad sector rally in server/IT hardware, with peers HP (+2.9%), Dell (+2.5%), and Lite-On (+7.0%) all participating on what MarketWatch characterizes as a 'strong trading day' for the group.",
+      "read_across": "The simultaneous strength across Lite-On, HP, and Dell suggests momentum in the broader AI-server and enterprise IT hardware supply chain, which would benefit other ODM/OEM peers (Foxconn, Quanta, Wistron) and component suppliers further upstream.",
+      "memory": "The earlier MarketWatch piece (2026-12-22) noting Dell as one of the S&P 500's biggest winners this year foreshadows the sustained sector momentum now visible in the group's simultaneous price action, though it does not identify a specific catalyst for today's move."
+    }
   }
 ]
