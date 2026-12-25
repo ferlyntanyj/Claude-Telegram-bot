@@ -29207,5 +29207,45 @@
       "read_across": "The divergence—Fortescue up 6.5% and BHP up 1.5% while Korea Zinc falls 8.3%—suggests a zinc- or Korea-specific driver rather than a broad mining-sector shock, but no such driver is identified in the coverage provided.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T01:34:39.684368+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2345.TW",
+      "company": "Accton",
+      "pct": 6.35451505016722,
+      "last": 1590.0,
+      "prev": 1495.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "HPE",
+        "company": "Hewlett Packard Enterprise",
+        "pct": 2.926029300145694
+      },
+      {
+        "ticker": "LITE",
+        "company": "Lumentum",
+        "pct": 1.7570741547209057
+      },
+      {
+        "ticker": "CIEN",
+        "company": "Ciena",
+        "pct": 0.8898417060489328
+      }
+    ],
+    "analysis": {
+      "business_model": "Accton is a major ODM for high-speed data-center networking hardware, primarily designing and manufacturing Ethernet switches and routing/switching systems for hyperscalers and enterprise customers, with demand heavily tied to AI cluster buildouts.",
+      "sentiment": "Bullish - AI networking demand outpacing supply lifts sector",
+      "why_moved": "No company-specific news was found. The move is best explained by an industry-wide driver: Ciena raised its outlook citing AI-networking demand outpacing supply, signaling a sector-wide demand tailwind that directly benefits Accton as a key switch ODM. Peer moves across HPE, Lumentum, and Ciena confirm a broad AI-networking hardware rally.",
+      "read_across": "Ciena's raised outlook on AI-networking demand outpacing supply is a positive read-across for the entire switch and optical-component supply chain, including other ODMs, optical transceiver makers, and networking infrastructure providers serving hyperscale AI data centers.",
+      "memory": "The earlier WSJ item 'Ciena Raises Outlook as AI-Networking Demand Outpaces Supply' (2026-12-10) directly foreshadows this move by flagging the same demand-side theme—AI networking demand exceeding supply capacity—that would flow through to Accton as a primary switch ODM."
+    }
   }
 ]
