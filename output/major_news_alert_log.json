@@ -29247,5 +29247,45 @@
       "read_across": "Ciena's raised outlook on AI-networking demand outpacing supply is a positive read-across for the entire switch and optical-component supply chain, including other ODMs, optical transceiver makers, and networking infrastructure providers serving hyperscale AI data centers.",
       "memory": "The earlier WSJ item 'Ciena Raises Outlook as AI-Networking Demand Outpaces Supply' (2026-12-10) directly foreshadows this move by flagging the same demand-side theme—AI networking demand exceeding supply capacity—that would flow through to Accton as a primary switch ODM."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T02:03:06.563852+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300454.SZ",
+      "company": "Sangfor Technologies",
+      "pct": 6.118016865132159,
+      "last": 165.82000732421875,
+      "prev": 156.25999450683594,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "pct": 2.265992673214945
+      },
+      {
+        "ticker": "GDDY",
+        "company": "GoDaddy",
+        "pct": -2.010290233190093
+      },
+      {
+        "ticker": "CRWD",
+        "company": "CrowdStrike",
+        "pct": 1.4242880591520457
+      }
+    ],
+    "analysis": {
+      "business_model": "Sangfor Technologies is a Chinese cybersecurity and IT infrastructure vendor selling next-generation firewalls, endpoint security, server virtualization, and hybrid cloud infrastructure to enterprises and public-sector customers in China.",
+      "sentiment": "Bullish - sector tailwind from AI cyberattack demand narrative",
+      "why_moved": "No specific company news was found for Sangfor (headline notes 'price move only'). The closest sector-level signal is the CrowdStrike CEO citing a surge in AI-related cyberattacks, which supports elevated demand for cybersecurity solutions broadly; no policy, tariff, or macro print hitting the whole sector is present in the coverage above.",
+      "read_across": "The AI-cyberattack demand theme from CrowdStrike's CEO comment reads across to cybersecurity peers generally; Okta (+2.3%) and CrowdStrike (+1.4%) are also positive, though GoDaddy (-2.0%) underperforms as it is more digital-services than pure security.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
