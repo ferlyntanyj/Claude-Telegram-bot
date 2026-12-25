@@ -29167,5 +29167,45 @@
       "read_across": "Peer iron ore miner BHP (BHP.AX) also rose +1.5%, suggesting the China dispute resolution removes a broader overhang for Australian iron ore exporters selling into the Chinese market. Korea Zinc's -8.3% drop appears unrelated to iron ore fundamentals.",
       "memory": "The same-day Bloomberg item quoting Fortescue's founder framing the China dispute as 'Strong for Australia and Strong for China' directly foreshadows the resolution narrative, and the bond sale driven by 'China's Cheap Money' indicates Fortescue was already managing financial exposure to the dispute before the deal closed."
     }
+  },
+  {
+    "alert_utc": "2026-12-25T00:36:01.449139+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "010130.KS",
+      "company": "Korea Zinc",
+      "pct": -8.317757009345794,
+      "last": 981000.0,
+      "prev": 1070000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "FMG.AX",
+        "company": "Fortescue",
+        "pct": 6.508869311918364
+      },
+      {
+        "ticker": "BHP.AX",
+        "company": "BHP",
+        "pct": 1.4703311778743622
+      },
+      {
+        "ticker": "LYC.AX",
+        "company": "Lynas Rare Earths",
+        "pct": -1.2867591200951822
+      }
+    ],
+    "analysis": {
+      "business_model": "Korea Zinc is one of the world's largest zinc and lead producers, core revenue coming from zinc and lead smelting, mining, and trade of non-ferrous metals.",
+      "sentiment": "Bearish - no identifiable catalyst found in available coverage",
+      "why_moved": "No company-specific news, industry-wide zinc/lead policy, or supply-chain catalyst is present in the available coverage. The peer moves (Fortescue +6.5% on an iron ore deal, BHP +1.5% on copper smelting) are in different metal segments and do not explain an 8.3% drop in a zinc/lead stock; the move appears isolated and unexplained by the provided sources.",
+      "read_across": "The divergence—Fortescue up 6.5% and BHP up 1.5% while Korea Zinc falls 8.3%—suggests a zinc- or Korea-specific driver rather than a broad mining-sector shock, but no such driver is identified in the coverage provided.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
