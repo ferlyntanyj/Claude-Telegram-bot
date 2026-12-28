@@ -29607,5 +29607,45 @@
       "read_across": "EMS peers are split: Wiwynn and Quanta are down while HP (an EM rather than pure EMS) is up, suggesting the move is Pegatron-specific rather than a broad contract-manufacturing or AI-hardware flow.",
       "memory": "The only earlier item is HP's stock outperforming on 2026-12-21, which notes a strong trading day for HP but does not name a specific catalyst (guidance, product launch, or supply-chain event) that would mechanically drive Pegatron's price. No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T05:19:14.426423+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2379.TW",
+      "company": "Realtek",
+      "pct": 8.0722891566265,
+      "last": 897.0,
+      "prev": 830.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "688981.SS",
+        "company": "Semiconductor Manufacturing International Corporation",
+        "pct": -3.8961038961038974
+      },
+      {
+        "ticker": "000660.KS",
+        "company": "SK Hynix",
+        "pct": -3.4804753820034007
+      },
+      {
+        "ticker": "002049.SZ",
+        "company": "Unigroup Guoxin Microelectronics",
+        "pct": -2.6305704870407176
+      }
+    ],
+    "analysis": {
+      "business_model": "Realtek designs integrated circuits for audio, connectivity (Wi-Fi, Bluetooth, USB), and media applications in consumer electronics and PCs; revenue is driven by selling licensing and chip IP to contract manufacturers.",
+      "sentiment": "Bullish - no identifiable catalyst, possible idiosyncratic buying",
+      "why_moved": "No company-specific news, industry-wide policy/macro event, or supply-chain driver is present in the coverage to explain the +8.1% move. The price rose sharply while semiconductor peers (SMIC -3.9%, SK Hynix -3.5%, Unigroup -2.6%) all fell, suggesting an idiosyncratic or flow-driven move rather than a sector catalyst.",
+      "read_across": "The divergence is notable: Realtek, a connectivity/audio chip designer, is decoupling from foundry and memory peers. Since its product set (Wi-Fi, USB, audio controllers) has no direct overlap with HBM or foundry capacity, the peer declines do not read across to Realtek's near-term demand picture.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
