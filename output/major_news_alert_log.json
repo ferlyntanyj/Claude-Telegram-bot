@@ -29487,5 +29487,45 @@
       "read_across": "Hyundai's concurrent -5.1% move indicates pressure on Asia-Pacific auto names specifically, while BMW (+2.3%) and Mercedes-Benz (+2.0%) rising suggests the move is not a global auto-sector event but localized to Japanese/Korean OEMs.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T01:47:13.296292+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "6669.TW",
+      "company": "Wiwynn",
+      "pct": -7.164179104477608,
+      "last": 1555.0,
+      "prev": 1675.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "4938.TW",
+        "company": "Pegatron",
+        "pct": 3.34128319856255
+      },
+      {
+        "ticker": "HPQ",
+        "company": "HP Inc.",
+        "pct": 2.87319848779779
+      },
+      {
+        "ticker": "2382.TW",
+        "company": "Quanta",
+        "pct": -2.871621621621623
+      }
+    ],
+    "analysis": {
+      "business_model": "Wiwynn is a contract manufacturer (ODM) specializing in servers and networking equipment, primarily for hyperscale cloud and enterprise customers.",
+      "sentiment": "Bearish - large single-stock drop with no identifiable catalyst in provided data",
+      "why_moved": "No specific catalyst is identified in the provided coverage or headline; the move appears to be unexplained price action. Peers are mixed (Pegatron +3.3%, HP +2.9%, Quanta -2.9%), suggesting a company-specific driver rather than a sector-wide event.",
+      "read_across": "The divergence among peers (Wiwynn -7.2% vs. Quanta -2.9%, while Pegatron and HP are positive) indicates this is not a broad server-ODM or hardware-sector event, limiting clear read-across to other contract manufacturers.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
