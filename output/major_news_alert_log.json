@@ -29407,5 +29407,45 @@
       "read_across": "Unimicron (+5.5%) and Delta Electronics (+4.5%) moved in tandem, suggesting sector-level optimism in precision optical/electronic components, while Lens Technology (-4.2%), a direct camera-module competitor, underperformed, hinting at possible competitive-relative rotation.",
       "memory": "The Dec 22–23 coverage (Chosun Ilbo, Yonhap) on the 12g space camera module's successful Earth capture from space is the most likely root cause now showing up in price; it demonstrates a differentiated product capability (ultra-light, space-qualified optics) that could open a new high-value application segment, distinguishing LG Innotek from competitors focused on consumer/auto modules."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T00:49:24.091923+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "011070.KS",
+      "company": "LG Innotek",
+      "pct": -6.0975609756097615,
+      "last": 346500.0,
+      "prev": 369000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": 5.451127819548862
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 4.545454545454541
+      },
+      {
+        "ticker": "300433.SZ",
+        "company": "Lens Technology",
+        "pct": -4.4365888937190405
+      }
+    ],
+    "analysis": {
+      "business_model": "LG Innotek designs and manufactures electronic components, including camera modules, semiconductor packages, and passive components for consumer electronics, automotive, and industrial applications.",
+      "sentiment": "Bearish - no identifiable negative catalyst in available coverage",
+      "why_moved": "No specific company news, sector-wide policy event, or supply-chain catalyst is stated in the provided text. The move appears to be price-action-driven without a named fundamental trigger; peers are mixed (Unimicron +5.5%, Lens Technology -4.4%), ruling out a uniform sector shock.",
+      "read_across": "Peer moves are divergent (Unimicron and Delta up, Lens Technology down), suggesting an idiosyncratic rather than industry-wide driver; no clear signal for the broader camera-module or passive-component supply chain.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
