@@ -1,7 +1,7 @@
 # SGX Share Buy-Back Alert
 
-**Run date:** 2026-12-25
-**Latest trading day with buy-back filings:** 2026-12-24 (1 day(s) ago)
+**Run date:** 2026-12-28
+**Latest trading day with buy-back filings:** 2026-12-24 (4 day(s) ago)
 
 **Filter:** excluding 6 of 7 filer(s) whose prior buy-back was within 5 day(s) (routine daily programmes). Set `EXCLUDE_IF_PRIOR_BUYBACK_WITHIN_DAYS = 0` in `buyback_config.py` to show all.
 
