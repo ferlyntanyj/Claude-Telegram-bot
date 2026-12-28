@@ -29687,5 +29687,45 @@
       "read_across": "Peers in the internet infrastructure and digital identity space (GoDaddy, 360 Security) posted modest single-digit gains, indicating a mild sector-wide positive tone, but nothing in the provided coverage suggests a shared fundamental driver.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T23:32:12.188616+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Australia · ASX",
+    "primary": {
+      "ticker": "LYC.AX",
+      "company": "Lynas Rare Earths",
+      "pct": 6.083175078259306,
+      "last": 17.09000015258789,
+      "prev": 16.110000610351562,
+      "currency": "AUD"
+    },
+    "peers": [
+      {
+        "ticker": "603799.SS",
+        "company": "ZHEJIANG HUAYOU COBALT",
+        "pct": -1.8376792060569636
+      },
+      {
+        "ticker": "PLS.AX",
+        "company": "PLS Group",
+        "pct": -1.5845013815265707
+      },
+      {
+        "ticker": "MIN.AX",
+        "company": "Mineral Resources",
+        "pct": 1.485482428266427
+      }
+    ],
+    "analysis": {
+      "business_model": "Lynas Rare Earths mines, processes, and manufactures rare earth elements (such as neodymium and praseodymium) and is one of the few producers with significant processing capacity outside China.",
+      "sentiment": "Bullish - no identifiable company-specific or sector catalyst in available coverage",
+      "why_moved": "No company-specific news, industry-wide rare earth policy/macro event, or supply-chain catalyst appears in the provided coverage. The only peer item (Xinjiang gold deposit upgrade) is a gold story tied to Mineral Resources and does not map to rare earths. The +6.1% move appears to be driven by price action, investor positioning, or a catalyst not captured in the supplied headlines.",
+      "read_across": "Peers are mixed (Mineral Resources +1.5% on unrelated gold news, PLS Group -1.6%, Huayou Cobalt -1.8%), indicating no broad rare-earth or critical-minerals sector move; the rally is idiosyncratic to Lynas.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
