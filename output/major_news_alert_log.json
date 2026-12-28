@@ -29527,5 +29527,45 @@
       "read_across": "The divergence among peers (Wiwynn -7.2% vs. Quanta -2.9%, while Pegatron and HP are positive) indicates this is not a broad server-ODM or hardware-sector event, limiting clear read-across to other contract manufacturers.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T02:19:02.260008+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002821.SZ",
+      "company": "Asymchem Laboratories (Tianjin)",
+      "pct": -9.000858198097173,
+      "last": 127.69000244140625,
+      "prev": 140.32000732421875,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "0126Z0.KS",
+        "company": "Samsung Epis",
+        "pct": 8.626974483596594
+      },
+      {
+        "ticker": "068270.KS",
+        "company": "Celltrion",
+        "pct": 5.188679245283012
+      },
+      {
+        "ticker": "326030.KS",
+        "company": "SK Biopharm",
+        "pct": 4.342723004694826
+      }
+    ],
+    "analysis": {
+      "business_model": "Asymchem Laboratories (Tianjin) is a Chinese CDMO specializing in asymmetric synthesis and API (active pharmaceutical ingredient) manufacturing for pharmaceutical clients.",
+      "sentiment": "Bearish - no identified catalyst; sharp divergence from rising peers",
+      "why_moved": "No company-specific news (earnings, regulatory action, guidance) was found in the provided coverage. The only peer item — Celltrion's Truxima Japan approval — is sector-positive and does not explain a 9% decline. The move appears company-specific but no catalyst is stated in the available text.",
+      "read_across": "Korean biopharma peers (Samsung Epis +8.6%, Celltrion +5.2%, SK Biopharm +4.3%) are all rising on what appears to be sector-level tailwinds, suggesting Asymchem's decline is idiosyncratic rather than industry-wide. No supply-chain or input-cost driver linking the two is present in the coverage.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
