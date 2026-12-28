@@ -1,23 +1,23 @@
 # SGX Liquidity Momentum Screener — Weekly Summary
 
-**Run date (latest trading day):** 2026-12-21
+**Run date (latest trading day):** 2026-12-28
 
-**Compared against:** 2026-11-30
+**Compared against:** 2026-12-21
 
 ## New to the Top 10 (2)
-- **EB5.SI** (First Resources) — entered at #9, 3.10x surge
-- **D05.SI** (DBS) — entered at #10, 2.84x surge
+- **RE4.SI** (Geo Energy Res) — entered at #9, 1.60x surge
+- **H02.SI** (Haw Par) — entered at #10, 1.60x surge
 
 ## Dropped off the Top 10 (2)
-- **F9D.SI** (Boustead) — was #4 last week
-- **RE4.SI** (Geo Energy Res) — was #10 last week
+- **AGS.SI** (TheHourGlass) — was #7 last week
+- **D05.SI** (DBS) — was #10 last week
 
 ## Still in Top 10 (8)
-- **H22.SI** (Hong Leong Asia) — #1 (=), 14.36x
-- **5TP.SI** (CNMC Goldmine) — #2 (+1), 12.57x
-- **544.SI** (CSE Global) — #3 (+2), 7.42x
-- **U10.SI** (UOB Kay Hian) — #4 (-2), 4.21x
-- **P8Z.SI** (Bumitama Agri) — #5 (+3), 4.07x
-- **AWX.SI** (AEM SGD) — #6 (=), 3.99x
-- **AGS.SI** (TheHourGlass) — #7 (+2), 3.66x
-- **I07.SI** (ISDN) — #8 (-1), 3.39x
+- **5TP.SI** (CNMC Goldmine) — #1 (+1), 16.04x
+- **H22.SI** (Hong Leong Asia) — #2 (-1), 9.14x
+- **544.SI** (CSE Global) — #3 (=), 6.49x
+- **I07.SI** (ISDN) — #4 (+4), 4.83x
+- **P8Z.SI** (Bumitama Agri) — #5 (=), 3.62x
+- **U10.SI** (UOB Kay Hian) — #6 (-2), 3.09x
+- **AWX.SI** (AEM SGD) — #7 (-1), 2.48x
+- **EB5.SI** (First Resources) — #8 (+1), 2.38x
