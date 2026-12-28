@@ -29447,5 +29447,45 @@
       "read_across": "Peer moves are divergent (Unimicron and Delta up, Lens Technology down), suggesting an idiosyncratic rather than industry-wide driver; no clear signal for the broader camera-module or passive-component supply chain.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T01:02:35.136046+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Japan · TSE",
+    "primary": {
+      "ticker": "7201.T",
+      "company": "Nissan Motor Co., Ltd.",
+      "pct": -6.150013701991764,
+      "last": 264.0,
+      "prev": 281.29998779296875,
+      "currency": "JPY"
+    },
+    "peers": [
+      {
+        "ticker": "005380.KS",
+        "company": "Hyundai Motor",
+        "pct": -5.053598774885149
+      },
+      {
+        "ticker": "BMW.DE",
+        "company": "BMW",
+        "pct": 2.2838524360576207
+      },
+      {
+        "ticker": "MBG.DE",
+        "company": "Mercedes-Benz Group",
+        "pct": 1.9607827799977162
+      }
+    ],
+    "analysis": {
+      "business_model": "Nissan designs, manufactures, and sells passenger vehicles worldwide, with revenue primarily from automotive sales in Japan, North America, and other markets.",
+      "sentiment": "Bearish - no specific catalyst identified, unexplained 6.2% intraday drop",
+      "why_moved": "No specific news story, company event, or industry-wide regulatory/tariff catalyst was identified in the provided coverage for Nissan. The only observable pattern is that Hyundai (an Asia-Pacific auto peer) is also down 5.1%, while European peers BMW and Mercedes are positive, suggesting a flow-driven or Asia-specific auto selloff rather than a sector-wide fundamental catalyst.",
+      "read_across": "Hyundai's concurrent -5.1% move indicates pressure on Asia-Pacific auto names specifically, while BMW (+2.3%) and Mercedes-Benz (+2.0%) rising suggests the move is not a global auto-sector event but localized to Japanese/Korean OEMs.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
