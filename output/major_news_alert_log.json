@@ -29567,5 +29567,45 @@
       "read_across": "Korean biopharma peers (Samsung Epis +8.6%, Celltrion +5.2%, SK Biopharm +4.3%) are all rising on what appears to be sector-level tailwinds, suggesting Asymchem's decline is idiosyncratic rather than industry-wide. No supply-chain or input-cost driver linking the two is present in the coverage.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-28T03:04:49.692663+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "4938.TW",
+      "company": "Pegatron",
+      "pct": 6.085916811925607,
+      "last": 88.9000015258789,
+      "prev": 83.80000305175781,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "6669.TW",
+        "company": "Wiwynn",
+        "pct": -4.477611940298509
+      },
+      {
+        "ticker": "HPQ",
+        "company": "HP Inc.",
+        "pct": 2.87319848779779
+      },
+      {
+        "ticker": "2382.TW",
+        "company": "Quanta",
+        "pct": -2.871621621621623
+      }
+    ],
+    "analysis": {
+      "business_model": "Pegatron is an electronics manufacturing services (EMS) company that designs and contract-manufactures consumer electronics and IT products, with Apple as a key customer for devices such as iPads and MacBooks.",
+      "sentiment": "Bullish - +6.1% intraday with no identifiable negative catalyst",
+      "why_moved": "No specific news story or corporate event was found for Pegatron; the headline explicitly notes this is a price move only. The sector is mixed (Wiwynn -4.5%, Quanta -2.9%), so this is an idiosyncratic move rather than a sector-wide driver.",
+      "read_across": "EMS peers are split: Wiwynn and Quanta are down while HP (an EM rather than pure EMS) is up, suggesting the move is Pegatron-specific rather than a broad contract-manufacturing or AI-hardware flow.",
+      "memory": "The only earlier item is HP's stock outperforming on 2026-12-21, which notes a strong trading day for HP but does not name a specific catalyst (guidance, product launch, or supply-chain event) that would mechanically drive Pegatron's price. No earlier company/peer news was found that explains this move."
+    }
   }
 ]
