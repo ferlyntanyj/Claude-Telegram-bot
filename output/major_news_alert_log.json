@@ -30106,5 +30106,245 @@
       "read_across": "No peers or sector-level catalysts are identified in the provided text, so no read-across can be drawn from this data point.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824365+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2454.TW",
+      "company": "MediaTek",
+      "pct": 6.043165467625888,
+      "last": 3685.0,
+      "prev": 3475.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "2408.TW",
+        "company": "Nanya Technology",
+        "pct": 7.222222222222219
+      },
+      {
+        "ticker": "002049.SZ",
+        "company": "Unigroup Guoxin Microelectronics",
+        "pct": 6.175031068965975
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": 5.421686746987953
+      }
+    ],
+    "analysis": {
+      "business_model": "MediaTek is a fabless semiconductor company that designs chips (without manufacturing them) — its core revenue comes from selling mobile SoCs, connectivity (WiFi/BT) chipsets, and SoCs for IoT, automotive, and data-center applications.",
+      "sentiment": "Bullish - broad semiconductor sector bid with no single catalyst identified",
+      "why_moved": "No specific news story was found for MediaTek itself, and no industry policy or supply-chain catalyst is identified in the source text. The move appears to be a broad sector-wide bid, as all listed peers (Nanya +7.2%, Unigroup Guoxin +6.2%, ASE +5.4%) rose in tandem, suggesting a macro or flow-driven rally across semiconductor names rather than a company-specific catalyst.",
+      "read_across": "The simultaneous 5–7% gains across foundry (ASE), memory (Nanya), and packaging/testing peers point to a sector-wide bid rather than a MediaTek-specific story, implying the move likely originates from broader market sentiment or policy expectations affecting the entire chip supply chain.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824378+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2308.TW",
+      "company": "Delta Electronics",
+      "pct": 6.2200956937799035,
+      "last": 1110.0,
+      "prev": 1045.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": 9.945750452079572
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 8.866995073891616
+      },
+      {
+        "ticker": "002938.SZ",
+        "company": "Avary Holding (Shenzhen) Co",
+        "pct": 5.5500030517578125
+      }
+    ],
+    "analysis": {
+      "business_model": "Delta Electronics designs and manufactures power electronics and power management solutions (power supplies, thermal management, smart infrastructure systems) and is the world's largest power supply maker, with significant exposure to data center and industrial power needs.",
+      "sentiment": "Bullish - no news catalyst; sector-wide rally in electronics components",
+      "why_moved": "No specific company news, industry policy, or supply-chain catalyst was identified in the available text; the headline explicitly states 'no specific news story found — price move only.' The move appears to be part of a broad sector rally in electronics components suppliers, with multiple peers up 5–10% simultaneously on price action alone.",
+      "read_across": "Peers Unimicron (+9.9%), Largan (+8.9%), and Avary Holding (+5.6%) all moved sharply higher in the same session, indicating a sector-wide lift in PCB and electronics components names rather than an idiosyncratic Delta event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824383+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "688041.SS",
+      "company": "Hygon Information Technology",
+      "pct": 6.240421018156583,
+      "last": 187.10000610351562,
+      "prev": 176.11000061035156,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": 9.280742459396762
+      },
+      {
+        "ticker": "0992.HK",
+        "company": "Lenovo",
+        "pct": 8.44686215170749
+      },
+      {
+        "ticker": "4938.TW",
+        "company": "Pegatron",
+        "pct": 6.39013987965058
+      }
+    ],
+    "analysis": {
+      "business_model": "Hygon Information Technology designs and sells high-performance computing processors, including x86-compatible CPUs and DCUs (Deep Computing Units), primarily for enterprise and government data centers in China.",
+      "sentiment": "Bullish - sector-wide rally across computing and hardware peers",
+      "why_moved": "No specific news story, industry catalyst, or supply-chain event is identified in the provided text. The price move appears to be part of a broad sector rally, as all listed peers (Lite-On, Lenovo, Pegatron) are also surging 6–9% intraday.",
+      "read_across": "The synchronized gains across Lite-On, Lenovo, and Pegatron point to a broad bid in computing and hardware names rather than a Hygon-specific catalyst, suggesting a sector-wide flow or sentiment shift in the computing hardware complex.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824386+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2408.TW",
+      "company": "Nanya Technology",
+      "pct": 7.222222222222219,
+      "last": 289.5,
+      "prev": 270.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "002049.SZ",
+        "company": "Unigroup Guoxin Microelectronics",
+        "pct": 6.175031068965975
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": 6.043165467625888
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": 5.421686746987953
+      }
+    ],
+    "analysis": {
+      "business_model": "Nanya Technology is a DRAM (dynamic random-access memory) chip manufacturer, one of the smaller pure-play DRAM producers globally, generating revenue primarily from selling memory chips used in PCs, servers, networking, and mobile devices.",
+      "sentiment": "Bullish - broad semiconductor sector rally with no single named catalyst",
+      "why_moved": "No specific news story, corporate event, industry catalyst, or supply-chain trigger is stated in the provided text. The move appears to be a broad sector flow: four semiconductor/memory-linked names (Nanya, Unigroup Guoxin, MediaTek, ASE Group) all posted large gains simultaneously, suggesting a sector-wide bid rather than an idiosyncratic driver.",
+      "read_across": "The simultaneous multi-name rally across memory (Nanya, Unigroup Guoxin), fabless/ASIC (MediaTek), and OSAT (ASE Group) points to a broad semiconductor sector bid rather than a single-subsegment story, implying the move could extend to other TSMC-chain and memory names.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824389+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "3037.TW",
+      "company": "Unimicron",
+      "pct": 9.945750452079572,
+      "last": 608.0,
+      "prev": 553.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 8.866995073891616
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 6.2200956937799035
+      },
+      {
+        "ticker": "002938.SZ",
+        "company": "Avary Holding (Shenzhen) Co",
+        "pct": 5.5500030517578125
+      }
+    ],
+    "analysis": {
+      "business_model": "Unimicron is a precision manufacturing company producing electronic components — including RF parts, connectors, and vibration motors — primarily for smartphone and consumer electronics makers.",
+      "sentiment": "Bullish - broad sector rally, no specific catalyst identified",
+      "why_moved": "No specific news story, corporate event, or sector catalyst is identified in the available data. The +9.9% intraday surge, matched by large gains across multiple precision-electronics peers, points to broad sector-wide price flows rather than a company-specific or policy catalyst.",
+      "read_across": "Largan (+8.9%), Delta Electronics (+6.2%), and Avary Holding (+5.6%) all gapped up in the same session, indicating a coordinated rally across the precision electronics and components supply chain rather than an idiosyncratic move.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:48:25.824391+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002049.SZ",
+      "company": "Unigroup Guoxin Microelectronics",
+      "pct": 6.175031068965975,
+      "last": 53.9900016784668,
+      "prev": 50.849998474121094,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2408.TW",
+        "company": "Nanya Technology",
+        "pct": 7.222222222222219
+      },
+      {
+        "ticker": "2454.TW",
+        "company": "MediaTek",
+        "pct": 6.043165467625888
+      },
+      {
+        "ticker": "3711.TW",
+        "company": "ASE Group",
+        "pct": 5.421686746987953
+      }
+    ],
+    "analysis": {
+      "business_model": "Chinese semiconductor foundry that manufactures memory chips (DRAM and NAND flash) for domestic and international customers.",
+      "sentiment": "Bullish - broad semiconductor sector rally with no company-specific catalyst",
+      "why_moved": "No company-specific news, sector policy, or supply-chain catalyst is stated in the text. The move appears to be part of a broad intraday rally across memory and semiconductor names, with multiple peers posting gains of 5–7%.",
+      "read_across": "The simultaneous gains in Nanya (memory maker), MediaTek (chip designer), and ASE Group (packaging/OSAT) point to a broad-based semiconductor sector rally rather than a single-subsector or supply-chain-specific driver.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
