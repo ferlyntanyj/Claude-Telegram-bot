@@ -1833,7 +1833,7 @@
       "last_move_asof": "2026-12-28"
     }
   },
-  "last_run_utc": "2026-12-29T00:15:43.002079+00:00",
+  "last_run_utc": "2026-12-29T00:30:49.666621+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4447,6 +4447,9 @@
     },
     "single:300454.SZ": {
       "last_attempt_utc": "2026-12-28T02:18:25.582751+00:00"
+    },
+    "single:6920.T": {
+      "last_attempt_utc": "2026-12-29T00:32:47.187137+00:00"
     }
   },
   "ticker_alert_dates": {
