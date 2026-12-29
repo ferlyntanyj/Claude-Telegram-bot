@@ -29962,5 +29962,149 @@
       "read_across": "The synchronous rally across Lenovo, Lite-On, and Wiwynn suggests a sector-level driver (e.g., macro or fund-flow rotation into electronics manufacturing names) rather than a company-specific event, implying the move could extend to other EMS/OEM names not listed here.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T03:22:21.426308+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "6505.TW",
+      "company": "Formosa Petrochemical",
+      "pct": 7.366976359702737,
+      "last": 78.69999694824219,
+      "prev": 73.30000305175781,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "096770.KS",
+        "company": "SK Innovation",
+        "pct": 4.570184983677916
+      },
+      {
+        "ticker": "010950.KS",
+        "company": "S-Oil",
+        "pct": 1.869158878504673
+      },
+      {
+        "ticker": "267250.KS",
+        "company": "HD Hyundai",
+        "pct": 1.7728168089297336
+      }
+    ],
+    "analysis": {
+      "business_model": "Formosa Petrochemical is a Taiwanese integrated petrochemical company whose core revenue comes from producing and selling petrochemical intermediates (olefins, aromatics, plastics) derived from naphtha and other feedstocks, spanning its downstream refining-to-polymers complex.",
+      "sentiment": "Bullish - broad petrochemical/refining sector strength with no company-specific driver identified",
+      "why_moved": "No company-specific news, policy/tariff/macro print, or identifiable supply-chain catalyst is present in the provided coverage to explain the +7.4% move. The move appears to be a sector-wide lift in Asian petrochemical/refining names (SK Innovation +4.6%, S-Oil +1.9%, HD Hyundai +1.8%) without a single named driver; the most plausible read is broad sector bullish sentiment or technical/flow-driven action.",
+      "read_across": "The simultaneous gains across Korean refiners (SK Innovation, S-Oil) and integrated industrial (HD Hyundai) alongside Formosa suggest a cross-regional petrochemical/refining sector bid rather than a Japan- or Korea-specific catalyst. If oil-linked refining margins or petrochemical price spreads are improving broadly, this read-across would extend to other Asian naphtha-cracker and refinery operators.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:22:21.426331+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002938.SZ",
+      "company": "Avary Holding (Shenzhen) Co",
+      "pct": 6.40000343322753,
+      "last": 42.560001373291016,
+      "prev": 40.0,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "3037.TW",
+        "company": "Unimicron",
+        "pct": 9.945750452079572
+      },
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 6.896551724137923
+      },
+      {
+        "ticker": "2308.TW",
+        "company": "Delta Electronics",
+        "pct": 5.263157894736836
+      }
+    ],
+    "analysis": {
+      "business_model": "The provided text does not state Avary Holding's core business; peer group (Unimicron, Largan, Delta Electronics) places it within the electronics/electrical components sector.",
+      "sentiment": "Bullish - sector-wide price gains with no identifiable negative catalyst",
+      "why_moved": "No company-specific news, industry-level policy event, or supply-chain catalyst is identified in the provided text; the move appears to be sector-wide price action rather than a single named trigger.",
+      "read_across": "Unimicron (+9.9%), Largan (+6.9%), and Delta Electronics (+5.3%) all moved in the same direction, indicating a coordinated sector-wide gain in electronics/components rather than an idiosyncratic single-name event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:22:21.426336+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601360.SS",
+      "company": "360 Security Technology",
+      "pct": 6.376199693932372,
+      "last": 10.010000228881836,
+      "prev": 9.40999984741211,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "300454.SZ",
+        "company": "Sangfor Technologies",
+        "pct": 9.574853588720988
+      },
+      {
+        "ticker": "NTAP",
+        "company": "NetApp",
+        "pct": -2.6433199834342447
+      },
+      {
+        "ticker": "ORCL",
+        "company": "Oracle Corporation",
+        "pct": -1.9410211706798686
+      }
+    ],
+    "analysis": {
+      "business_model": "Chinese cybersecurity firm (peer-grouped with Sangfor Technologies) offering security products and services to enterprise and government customers.",
+      "sentiment": "Bullish - peer Sangfor also surging, China cyber sector in focus",
+      "why_moved": "No specific company news, policy/tariff/macro trigger, or supply-chain catalyst is stated in the provided coverage for this move. The price action (+6.4%, alongside Sangfor +9.6%) reads as a sector-level rally in Chinese cybersecurity stocks with no identifiable named catalyst in the available text.",
+      "read_across": "Sangfor Technologies co-moving at +9.6% confirms a broad Chinese cybersecurity sentiment shift, while Western IT-infrastructure names (NetApp -2.6%, Oracle -1.9%) traded lower, suggesting the move is geographically and sector-specific rather than a global IT/tech broadening.",
+      "memory": "No earlier company/peer news was found that explains this move. The Oracle earnings beat (cloud revenue jumping 80%) is a separate company and market and does not provide a direct causal link to a Chinese cybersecurity stock's intraday rally."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T03:22:21.426339+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "000938.SZ",
+      "company": "Unisplendour",
+      "pct": 7.553008118026461,
+      "last": 24.350000381469727,
+      "prev": 22.639999389648438,
+      "currency": "CNY"
+    },
+    "peers": [],
+    "analysis": {
+      "business_model": "Unisplendour is a Chinese solar thermal power company that develops, builds, and operates concentrated solar power (CSP) plants, generating electricity from concentrated solar heat.",
+      "sentiment": "Bullish - no identifiable news catalyst, pure price action",
+      "why_moved": "No company-specific news, industry-level catalyst, or supply-chain event is present in the provided text. The move appears to be unexplained price action with no identifiable driver in the source material.",
+      "read_across": "No peers or sector-level catalysts are identified in the provided text, so no read-across can be drawn from this data point.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
