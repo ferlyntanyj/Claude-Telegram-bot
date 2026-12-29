@@ -29922,5 +29922,45 @@
       "read_across": "Tongwei (600438.SS) fell 3.6% alongside Jinko, indicating a China solar-module sector-wide sell-off, while First Solar (FSLR) was down only 0.6%, implying the pressure is concentrated in domestic Chinese PV names rather than the global solar industry.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T02:47:15.887712+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "4938.TW",
+      "company": "Pegatron",
+      "pct": 7.511216151189282,
+      "last": 95.9000015258789,
+      "prev": 89.19999694824219,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "0992.HK",
+        "company": "Lenovo",
+        "pct": 8.50135931069358
+      },
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": 7.1925754060324865
+      },
+      {
+        "ticker": "6669.TW",
+        "company": "Wiwynn",
+        "pct": 3.785488958990535
+      }
+    ],
+    "analysis": {
+      "business_model": "Pegatron is a electronics manufacturing services (EMS) company that designs, assembles, and ships consumer electronics on contract for major brands, with Apple being its dominant customer.",
+      "sentiment": "Bullish - broad sector rally across EMS peers",
+      "why_moved": "No specific news story, corporate event, industry catalyst, or supply-chain trigger was identified for this move. The +7.5% advance appears to be a sector-wide flow, with all listed EMS peers rising in tandem (Lenovo +8.5%, Lite-On +7.2%, Wiwynn +3.8%).",
+      "read_across": "The synchronous rally across Lenovo, Lite-On, and Wiwynn suggests a sector-level driver (e.g., macro or fund-flow rotation into electronics manufacturing names) rather than a company-specific event, implying the move could extend to other EMS/OEM names not listed here.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
