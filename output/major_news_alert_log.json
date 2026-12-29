@@ -29807,5 +29807,45 @@
       "read_across": "All listed IT hardware and EMS peers (Lite-On, Pegatron, HP) are up in tandem, indicating the driver is likely a sector-level factor (e.g., macro or demand signal for PC/server hardware) rather than a single-company event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T02:17:26.659512+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2301.TW",
+      "company": "Lite-On",
+      "pct": 6.264501160092806,
+      "last": 229.0,
+      "prev": 215.5,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "0992.HK",
+        "company": "Lenovo",
+        "pct": 7.247955836824516
+      },
+      {
+        "ticker": "4938.TW",
+        "company": "Pegatron",
+        "pct": 5.8296017438812076
+      },
+      {
+        "ticker": "2357.TW",
+        "company": "Asus",
+        "pct": 2.9525032092426295
+      }
+    ],
+    "analysis": {
+      "business_model": "Lite-On is a Taiwanese contract electronics manufacturer best known historically for optical drives (CD/DVD/Blu-ray disc drives) and more recently for electronic components used in electric vehicles and AI servers.",
+      "sentiment": "Bullish - no specific catalyst, sector-wide price action",
+      "why_moved": "No specific catalyst was identified from company news, industry/government action, or supply-chain coverage; the headline explicitly states 'no specific news story found — price move only.' The move is best described as sector-wide price action, with multiple peers rising in tandem (Lenovo +7.2%, Pegatron +5.8%, Asus +3.0%).",
+      "read_across": "The broad participation across PC and electronics contract manufacturers (Lenovo, Pegatron, Asus, Lite-On) on the same day suggests a sector-level flow or sentiment shift rather than an idiosyncratic company event, potentially reflecting repositioning into hardware/contract-manufacturing names.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
