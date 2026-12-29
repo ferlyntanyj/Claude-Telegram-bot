@@ -29727,5 +29727,45 @@
       "read_across": "Peers are mixed (Mineral Resources +1.5% on unrelated gold news, PLS Group -1.6%, Huayou Cobalt -1.8%), indicating no broad rare-earth or critical-minerals sector move; the rally is idiosyncratic to Lynas.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T01:35:50.334482+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "006800.KS",
+      "company": "Mirae Asset Securities",
+      "pct": 7.326732673267333,
+      "last": 27100.0,
+      "prev": 25250.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "071050.KS",
+        "company": "Korea Investment",
+        "pct": 3.0716723549488067
+      },
+      {
+        "ticker": "601377.SS",
+        "company": "Industrial Securities",
+        "pct": -1.5503861641813277
+      },
+      {
+        "ticker": "HOOD",
+        "company": "Robinhood Markets",
+        "pct": 1.1615591718642904
+      }
+    ],
+    "analysis": {
+      "business_model": "Mirae Asset Securities is one of South Korea's largest retail brokerage and asset-management firms, generating revenue primarily from retail trading commissions, asset management fees, and investment advisory services.",
+      "sentiment": "Bullish - strong intraday gain with no identified catalyst",
+      "why_moved": "No specific catalyst is identified in the available coverage; the headline explicitly states 'no specific news story found — price move only.' Korea Investment's concurrent +3.1% gain suggests a sector-level flow into Korean retail brokerages rather than a Mirae Asset–specific event.",
+      "read_across": "Korea Investment's +3.1% move confirms a sector-level bid in Korean brokerages, while Industrial Securities (China) falling -1.6% and Robinhood's modest +1.2% indicate this is specific to the Korean retail brokerage segment, not a global brokerage rotation.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
