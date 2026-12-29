@@ -29767,5 +29767,45 @@
       "read_across": "Korea Investment's +3.1% move confirms a sector-level bid in Korean brokerages, while Industrial Securities (China) falling -1.6% and Robinhood's modest +1.2% indicate this is specific to the Korean retail brokerage segment, not a global brokerage rotation.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T02:04:05.046663+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "0992.HK",
+      "company": "Lenovo",
+      "pct": 6.430519240573829,
+      "last": 19.530000686645508,
+      "prev": 18.350000381469727,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "2301.TW",
+        "company": "Lite-On",
+        "pct": 4.872389791183296
+      },
+      {
+        "ticker": "4938.TW",
+        "company": "Pegatron",
+        "pct": 4.035881420045917
+      },
+      {
+        "ticker": "HPQ",
+        "company": "HP Inc.",
+        "pct": 2.87319848779779
+      }
+    ],
+    "analysis": {
+      "business_model": "Lenovo is a global manufacturer and seller of personal computers (laptops and desktops), servers, and related IT hardware, with significant enterprise and consumer end markets.",
+      "sentiment": "Bullish - entire IT hardware peer group rising together",
+      "why_moved": "No specific news story or company-specific catalyst was identified in the provided coverage; the headline explicitly notes 'price move only.' The move appears sector-wide, as Lite-On (+4.9%), Pegatron (+4.0%), and HP (+2.9%) all rose in the same session, pointing to a broad hardware/IT-OEM bid rather than a Lenovo-specific event.",
+      "read_across": "All listed IT hardware and EMS peers (Lite-On, Pegatron, HP) are up in tandem, indicating the driver is likely a sector-level factor (e.g., macro or demand signal for PC/server hardware) rather than a single-company event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
