@@ -29847,5 +29847,80 @@
       "read_across": "The broad participation across PC and electronics contract manufacturers (Lenovo, Pegatron, Asus, Lite-On) on the same day suggests a sector-level flow or sentiment shift rather than an idiosyncratic company event, potentially reflecting repositioning into hardware/contract-manufacturing names.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T02:33:32.950596+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "1326.TW",
+      "company": "Formosa Chemicals & Fibre",
+      "pct": 6.375844209807835,
+      "last": 63.400001525878906,
+      "prev": 59.599998474121094,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "002460.SZ",
+        "company": "Ganfeng Lithium",
+        "pct": -3.533025024531844
+      },
+      {
+        "ticker": "051910.KS",
+        "company": "LG Chem",
+        "pct": 3.171641791044766
+      },
+      {
+        "ticker": "000301.SZ",
+        "company": "Jiangsu Eastern Shenghong",
+        "pct": -2.152850485321678
+      }
+    ],
+    "analysis": {
+      "business_model": "Formosa Chemicals & Fibre is one of the world's largest integrated petrochemical producers, manufacturing basic chemicals, polymers (polyethylene, polypropylene), and related feedstocks on an integrated complex in Taiwan.",
+      "sentiment": "Bullish - no identifiable news catalyst, price-driven gain",
+      "why_moved": "No specific news story, corporate event, sector-level policy, or supply-chain catalyst is identified in the provided coverage. The move appears to be a price-driven rally with no confirmed fundamental trigger in the available text.",
+      "read_across": "Peer moves are mixed (LG Chem +3.2%, Ganfeng Lithium -3.5%, Jiangsu Eastern Shenghong -2.2%), indicating no uniform sector-wide signal; the gain is not clearly transmissible to other chemical or materials names.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-29T02:33:32.950618+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "688223.SS",
+      "company": "Jinko Solar",
+      "pct": -7.046070092993584,
+      "last": 3.430000066757202,
+      "prev": 3.690000057220459,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "600438.SS",
+        "company": "Tongwei Company",
+        "pct": -3.6458338507347476
+      },
+      {
+        "ticker": "FSLR",
+        "company": "First Solar",
+        "pct": -0.6170843959525496
+      }
+    ],
+    "analysis": {
+      "business_model": "Jinko Solar is a manufacturer of solar photovoltaic cells and modules, deriving revenue primarily from selling finished PV panels to utility-scale and residential customers worldwide.",
+      "sentiment": "Bearish - no identifiable catalyst for a sharp 7% intraday drop",
+      "why_moved": "No specific news story, corporate event, sector-wide policy, or supply-chain catalyst is identified in the provided coverage. The move appears to be a price action without an explicit named driver; the broader China solar sector also declined (Tongwei -3.6%) while First Solar was nearly flat (-0.6%), suggesting a China-domestic name flow or positioning move rather than a global solar-sector catalyst.",
+      "read_across": "Tongwei (600438.SS) fell 3.6% alongside Jinko, indicating a China solar-module sector-wide sell-off, while First Solar (FSLR) was down only 0.6%, implying the pressure is concentrated in domestic Chinese PV names rather than the global solar industry.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
