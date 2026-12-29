@@ -30346,5 +30346,45 @@
       "read_across": "The simultaneous gains in Nanya (memory maker), MediaTek (chip designer), and ASE Group (packaging/OSAT) point to a broad-based semiconductor sector rally rather than a single-subsector or supply-chain-specific driver.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-29T16:17:28.127752+00:00",
+    "type": "single_stock",
+    "headline": "Moderna wins US appeal, avoids $1.3 billion payment in Arbutus patent settlement",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "pct": 6.042920850021494,
+      "last": 249.00999450683594,
+      "prev": 234.82000732421875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "002821.SZ",
+        "company": "Asymchem Laboratories (Tianjin)",
+        "pct": -9.998578731737195
+      },
+      {
+        "ticker": "0126Z0.KS",
+        "company": "Samsung Epis",
+        "pct": 9.113001215066818
+      },
+      {
+        "ticker": "068270.KS",
+        "company": "Celltrion",
+        "pct": 4.716981132075482
+      }
+    ],
+    "analysis": {
+      "business_model": "Moderna develops and commercializes mRNA-based vaccines and therapeutics, with revenue driven primarily by its mRNA vaccine platform (including its COVID-19 vaccine) and an expanding pipeline of personalized cancer vaccines and other mRNA therapeutics.",
+      "sentiment": "Bullish - avoids $1.3B cash outflow from patent settlement",
+      "why_moved": "Primary driver is Moderna's own news: the company won a US appeal that avoids a $1.3 billion payment in an Arbutus patent settlement, removing a significant cash liability. No industry-wide policy/tariff/macro driver or supply-chain catalyst from the provided coverage explains this move.",
+      "read_across": "The patent settlement win is company-specific and does not directly read across to peers or supply-chain partners. Celltrion's separate Japanese approval for its blood cancer treatment Truxima is a positive datapoint for Korean biotech but is unrelated to Moderna's legal outcome.",
+      "memory": "The earlier coverage (FDA priority review for Moderna/Merck's personalized cancer vaccine on 2026-12-22 and the bladder cancer vaccine trial data on 2026-12-17) reflects positive pipeline momentum but does not explain or foreshadow the patent settlement win, which is a discrete legal event."
+    }
   }
 ]
