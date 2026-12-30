@@ -30426,5 +30426,45 @@
       "read_across": "Both China Railway Group and China Railway Construction are up alongside CCCC, indicating a broad lift in Chinese state-owned infrastructure/transportation construction stocks. Samsung C&T's -4.2% decline is in a separate market and offers no read-across for this sector move.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T03:18:20.895896+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601872.SS",
+      "company": "China Merchants Energy Shipping",
+      "pct": 6.018809088570154,
+      "last": 16.90999984741211,
+      "prev": 15.949999809265137,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "TRGP",
+        "company": "Targa Resources",
+        "pct": 1.4353250870148937
+      },
+      {
+        "ticker": "LNG",
+        "company": "Cheniere Energy",
+        "pct": 1.2605014670604708
+      },
+      {
+        "ticker": "KMI",
+        "company": "Kinder Morgan",
+        "pct": 1.0071095067887725
+      }
+    ],
+    "analysis": {
+      "business_model": "China Merchants Energy Shipping operates a fleet of oil and product tankers that transport crude oil, refined petroleum products, and other cargoes for energy producers and traders, generating revenue primarily from vessel chartering",
+      "sentiment": "Bullish, no company-specific catalyst identified, price led peers significantly",
+      "why_moved": "No company-specific news, industry-wide policy/tariff/macro driver, or supply-chain catalyst is stated in the coverage provided. The modest peer gains (TRGP +1.4%, LNG +1.3%, KMI +1.0%) vs. CME Shipping's +6% suggest a company-specific or China-regional factor not captured in the available text.",
+      "read_across": "Kinder Morgan's 2027 gas-infrastructure capex raise and Targa's Kinetik acquisition signal continued midstream investment on the US side, but the absence of a matching multi-day move among US peers suggests this is not a broad energy-shipping or midstream sector event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
