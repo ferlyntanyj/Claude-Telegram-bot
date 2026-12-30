@@ -30586,5 +30586,45 @@
       "read_across": "The simultaneous multi-stock rally across lithium and new-energy materials peers (Tianqi Lithium, Yunnan Energy New Material, Shanghai Putailai) points to a sector-level driver—likely sentiment or capital rotation into the lithium battery supply chain—rather than an isolated company event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T06:17:43.609993+00:00",
+    "type": "single_stock",
+    "headline": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
+    "source": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92dHVGaGdmYm1xZ1Rpa2hVa1hnWGRmZWJvd2tpZ2ZXM0ZEOTd1MmN5VUxDcHFUaU9LWndmZ3pfT1VIcGs4ZzhWWXZJdlRxMWdUT2l1ZlphR21mZw?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "047050.KS",
+      "company": "POSCO International",
+      "pct": 6.0109289617486406,
+      "last": 58200.0,
+      "prev": 54900.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "078930.KS",
+        "company": "GS",
+        "pct": -3.1636863823933936
+      },
+      {
+        "ticker": "000150.KS",
+        "company": "Doosan",
+        "pct": -2.7656477438136817
+      },
+      {
+        "ticker": "8031.T",
+        "company": "Mitsui & Co., Ltd.",
+        "pct": 1.7641025641025543
+      }
+    ],
+    "analysis": {
+      "business_model": "POSCO International is a global trading and resource development company with a core focus on energy resources, including LNG production and gas field development, alongside commodity trading.",
+      "sentiment": "Bullish - Hana Research highlights LNG expansion via Indonesian gas field acquisition",
+      "why_moved": "The move is driven by POSCO International's own news: Hana Research (하나) published a report framing the company's Indonesian gas field acquisition as a strengthening of its LNG business. No industry-wide or supply-chain catalyst appears in the peer coverage provided.",
+      "read_across": "The move is company-specific M&A in the LNG/energy space; peers GS (-3.2%) and Doosan (-2.8%) are down on unrelated news (volleyball results, charity donation), so no sector-wide read-across is evident from the coverage given.",
+      "memory": "The earlier 2026-12-23 한국경제 article '인도네시아 가스전 인수 계약에 불기둥' flagged potential issues with the same Indonesian gas field acquisition contract, meaning this move represents a positive re-rating of that deal after earlier concerns were raised."
+    }
   }
 ]
