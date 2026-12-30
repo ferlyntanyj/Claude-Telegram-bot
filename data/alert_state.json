@@ -1884,7 +1884,7 @@
       "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-30T14:45:39.459465+00:00",
+  "last_run_utc": "2026-12-30T15:00:48.096630+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -1899,7 +1899,7 @@
       "last_attempt_utc": "2026-10-30T18:34:19.398244+00:00"
     },
     "single:AKAM": {
-      "last_attempt_utc": "2026-12-18T20:47:05.223933+00:00"
+      "last_attempt_utc": "2026-12-30T15:05:06.674429+00:00"
     },
     "single:ORCL": {
       "last_attempt_utc": "2026-12-17T19:47:33.726704+00:00"
@@ -4483,6 +4483,9 @@
     },
     "single:688303.SS": {
       "last_attempt_utc": "2026-12-29T06:03:06.317293+00:00"
+    },
+    "single:OKTA": {
+      "last_attempt_utc": "2026-12-30T15:03:30.025165+00:00"
     }
   },
   "ticker_alert_dates": {
