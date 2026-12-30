@@ -30706,5 +30706,45 @@
       "read_across": "ServiceNow (+1.9%) and SAP (+1.2%) posted modest gains alongside DDOG while Cadence (-1.3%) underperformed, indicating a selective rotation within enterprise software rather than a uniform sector-wide move.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T15:32:56.365868+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "SKYD",
+      "company": "Skydance",
+      "pct": -6.105998479394925,
+      "last": 8.149999618530273,
+      "prev": 8.680000305175781,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "300413.SZ",
+        "company": "Mango Excellent Media",
+        "pct": 3.024991452050929
+      },
+      {
+        "ticker": "352820.KS",
+        "company": "Hybe",
+        "pct": 1.3233601841196707
+      },
+      {
+        "ticker": "NFLX",
+        "company": "Netflix",
+        "pct": -0.9281280276096204
+      }
+    ],
+    "analysis": {
+      "business_model": "Skydance is a large media and entertainment company whose portfolio includes film and television production and distribution; its balance sheet carries approximately $87 billion in debt following major acquisitions (including Harry Potter IP via Warner Bros. Discovery).",
+      "sentiment": "Bearish - no company-specific catalyst, sector-wide AI fears cited",
+      "why_moved": "No company-specific headline was found for this session. The industry-wide driver is 'Media stocks had their worst year since 2022 as AI fears grow' (The Edge Malaysia), pointing to broad sector de-rating on AI-disruption concerns. Peers were mixed (Hybe +1.3%, Netflix -0.9%, Mango Excellent Media +3.0%), so the move is not purely sector beta and likely also reflects Skydance's idiosyncratic leverage overhang.",
+      "read_across": "The AI-fear narrative on media stocks is a sector-wide theme, but the mixed peer tape (Hybe positive, Netflix mildly negative) suggests Skydance's move is more idiosyncratic than a uniform sector liquidation. No supply-chain or competitor catalyst was identified among the peers listed.",
+      "memory": "Barron's (2026-12-23) flagged that 'Not Even Harry Peter Can Make Skydance's $87 Billion Debt Disappear,' and Cramer (2026-12-14) said Skydance 'is not right for me right now'—both flag the company's leverage as a overhang that can pressure the stock in a risk-off or sector-wide de-rating environment like the current AI-fear selloff."
+    }
   }
 ]
