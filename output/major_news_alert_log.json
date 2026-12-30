@@ -30466,5 +30466,45 @@
       "read_across": "Kinder Morgan's 2027 gas-infrastructure capex raise and Targa's Kinetik acquisition signal continued midstream investment on the US side, but the absence of a matching multi-day move among US peers suggests this is not a broad energy-shipping or midstream sector event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T04:03:13.632138+00:00",
+    "type": "single_stock",
+    "headline": "삼성바이오 임단협 1년 만에 타결…임금 6.2% 인상",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSnhHQzhPeFJOM1lDMkdFLTlFWG56RzI3czIzbXRjNGkwUFlkbmIwM3gxYjZsMFVPeW5leGhpcloxODhpVHMtWTlyLXVTS1FCYzRQcHIyZUlMM1XSAWBBVV95cUxOenVwdmZiR2VNejJzVENDMXctTHp6SzFxMC1rOXhxSEJaeFhCVUlkRG42OTMxUkFGcmVrWExya1dza0J4bU02SnpaSHJmZkhYd0JJSUtQa1dFZ1R0N3RVYW8?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "207940.KS",
+      "company": "Samsung Biologics",
+      "pct": 6.6802999318336775,
+      "last": 1565000.0,
+      "prev": 1467000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "0126Z0.KS",
+        "company": "Samsung Epis",
+        "pct": 8.590308370044042
+      },
+      {
+        "ticker": "MRNA",
+        "company": "Moderna",
+        "pct": 6.890380790015627
+      },
+      {
+        "ticker": "068270.KS",
+        "company": "Celltrion",
+        "pct": 2.8953229398663627
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung Biologics is a contract development and manufacturing organization (CDMO) that manufactures biological drugs (including antibodies, CAR-T, and vaccines) on contract for pharma and biotech clients worldwide.",
+      "sentiment": "Bullish - year-long labor deadlock resolved, removing production disruption risk",
+      "why_moved": "The primary catalyst is the company's own news: Samsung Biologics reached a labor-management agreement after a one-year deadlock, with a 6.2% wage increase. This removes the overhang of unresolved labor dispute and potential production disruption at its CDMO facilities. No industry-wide policy/macro driver or supply-chain item in the provided coverage explains the move.",
+      "read_across": "Samsung Epis (0126Z0.KS, +8.6%) moved alongside as the related vaccine-manufacturing entity; Celltrion (+2.9%) and Moderna (+6.9%) gains reflect broader biotech sector positivity but are driven by their own distinct news (Celltrion IND filing, Moderna patent-case win), not by Samsung Biologics' labor deal.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
