@@ -30506,5 +30506,45 @@
       "read_across": "Samsung Epis (0126Z0.KS, +8.6%) moved alongside as the related vaccine-manufacturing entity; Celltrion (+2.9%) and Moderna (+6.9%) gains reflect broader biotech sector positivity but are driven by their own distinct news (Celltrion IND filing, Moderna patent-case win), not by Samsung Biologics' labor deal.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T05:33:05.230461+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "1211.HK",
+      "company": "BYD Company",
+      "pct": 6.373427627352157,
+      "last": 59.25,
+      "prev": 55.70000076293945,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "002594.SZ",
+        "company": "BYD",
+        "pct": 5.269560077434066
+      },
+      {
+        "ticker": "2015.HK",
+        "company": "Li Auto",
+        "pct": 3.434947211733208
+      },
+      {
+        "ticker": "601633.SS",
+        "company": "Great Wall Motor",
+        "pct": 3.2094603846593683
+      }
+    ],
+    "analysis": {
+      "business_model": "BYD is a Chinese manufacturer of electric vehicles, plug-in hybrids, and power batteries, with automotive sales and battery energy storage as its core revenue drivers.",
+      "sentiment": "Bullish - broad Chinese EV sector rally with no specific catalyst identified",
+      "why_moved": "No specific news story was found for BYD or the broader sector. The move appears to be a sector-wide flow, with all listed Chinese EV peers (BYD A-share, Li Auto, Great Wall Motor) rising in tandem, suggesting a broad bid in the group rather than a company-specific event.",
+      "read_across": "The coordinated gains across BYD (both listings), Li Auto, and Great Wall Motor point to a sector-level revaluation of Chinese EV names rather than an idiosyncratic catalyst, implying the move is not tied to any single supply-chain or competitive event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
