@@ -30626,5 +30626,45 @@
       "read_across": "The move is company-specific M&A in the LNG/energy space; peers GS (-3.2%) and Doosan (-2.8%) are down on unrelated news (volleyball results, charity donation), so no sector-wide read-across is evident from the coverage given.",
       "memory": "The earlier 2026-12-23 한국경제 article '인도네시아 가스전 인수 계약에 불기둥' flagged potential issues with the same Indonesian gas field acquisition contract, meaning this move represents a positive re-rating of that deal after earlier concerns were raised."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T11:33:51.454787+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "DD",
+      "company": "DuPont",
+      "pct": 9.391725,
+      "last": 167.61,
+      "prev": 153.12,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "002812.SZ",
+        "company": "Yunnan Energy New Material",
+        "pct": 10.012713072905033
+      },
+      {
+        "ticker": "002709.SZ",
+        "company": "Guangzhou Tinci Materials Technology",
+        "pct": 7.151823516244682
+      },
+      {
+        "ticker": "603659.SS",
+        "company": "Shanghai Putailai New Energy Technology",
+        "pct": 3.388892279730893
+      }
+    ],
+    "analysis": {
+      "business_model": "DuPont is a diversified science and materials company that develops advanced chemicals, polymers, and specialty materials for end markets including healthcare, electronics, industrial, and agricultural applications.",
+      "sentiment": "Bullish - $1.63B acquisition of Nelipak expands healthcare packaging footprint",
+      "why_moved": "Check #1 (company's own news): DuPont announced on 2026-12-21 it would acquire healthcare packaging firm Nelipak from Kohlberg for $1.63 billion, a strategic M&A event that explains the +9.4% intraday move. No separate tariff, macro, or supply-chain catalyst is stated in the provided coverage.",
+      "read_across": "Peers Yunnan Energy New Material, Guangzhou Tinci Materials, and Shanghai Putailai are Chinese advanced-materials/new-energy firms; their concurrent gains suggest a broader materials-science sector bid rather than a DuPont-specific competitive signal.",
+      "memory": "The WSJ/Reuters 2026-12-21 items reporting DuPont's $1.63B acquisition of Nelipak from Kohlberg are the direct catalyst now surfacing in the price; the deal was announced days before this move."
+    }
   }
 ]
