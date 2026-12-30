@@ -30386,5 +30386,45 @@
       "read_across": "The patent settlement win is company-specific and does not directly read across to peers or supply-chain partners. Celltrion's separate Japanese approval for its blood cancer treatment Truxima is a positive datapoint for Korean biotech but is unrelated to Moderna's legal outcome.",
       "memory": "The earlier coverage (FDA priority review for Moderna/Merck's personalized cancer vaccine on 2026-12-22 and the bladder cancer vaccine trial data on 2026-12-17) reflects positive pipeline momentum but does not explain or foreshadow the patent settlement win, which is a discrete legal event."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T02:02:22.720530+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601800.SS",
+      "company": "China Communications Construction Company",
+      "pct": 6.5015491302446105,
+      "last": 6.880000114440918,
+      "prev": 6.460000038146973,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "601390.SS",
+        "company": "China Railway Group Limited",
+        "pct": 4.377881348855817
+      },
+      {
+        "ticker": "028260.KS",
+        "company": "Samsung C&T",
+        "pct": -4.193548387096779
+      },
+      {
+        "ticker": "601186.SS",
+        "company": "China Railway Construction",
+        "pct": 3.9538676166540387
+      }
+    ],
+    "analysis": {
+      "business_model": "China Communications Construction Company is one of the world's largest state-owned infrastructure construction firms, generating revenue primarily from building ports, highways, railways, bridges, and other large-scale civil engineering projects in China and overseas.",
+      "sentiment": "Bullish - no news catalyst, sector-wide price strength",
+      "why_moved": "No specific news story was found; the headline explicitly notes this is a price move only. The move is accompanied by strong gains in domestic peers (China Railway Group +4.4%, China Railway Construction +4.0%), suggesting a sector-wide flow rather than a company-specific catalyst.",
+      "read_across": "Both China Railway Group and China Railway Construction are up alongside CCCC, indicating a broad lift in Chinese state-owned infrastructure/transportation construction stocks. Samsung C&T's -4.2% decline is in a separate market and offers no read-across for this sector move.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
