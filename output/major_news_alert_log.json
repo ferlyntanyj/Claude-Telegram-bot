@@ -30666,5 +30666,45 @@
       "read_across": "Peers Yunnan Energy New Material, Guangzhou Tinci Materials, and Shanghai Putailai are Chinese advanced-materials/new-energy firms; their concurrent gains suggest a broader materials-science sector bid rather than a DuPont-specific competitive signal.",
       "memory": "The WSJ/Reuters 2026-12-21 items reporting DuPont's $1.63B acquisition of Nelipak from Kohlberg are the direct catalyst now surfacing in the price; the deal was announced days before this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T15:17:19.306171+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "DDOG",
+      "company": "Datadog",
+      "pct": 6.316656966935352,
+      "last": 207.36000061035156,
+      "prev": 195.0399932861328,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "NOW",
+        "company": "ServiceNow",
+        "pct": 1.9003134278864797
+      },
+      {
+        "ticker": "CDNS",
+        "company": "Cadence Design Systems",
+        "pct": -1.3260633055475535
+      },
+      {
+        "ticker": "SAP.DE",
+        "company": "SAP",
+        "pct": 1.2114290192207333
+      }
+    ],
+    "analysis": {
+      "business_model": "Datadog is a cloud observability and monitoring platform that provides unified visibility into infrastructure, applications, and end-user experiences for engineering and IT teams.",
+      "sentiment": "Bullish - no identified catalyst yet strong intraday bid",
+      "why_moved": "No specific Datadog news, industry-level macro event, or supply-chain catalyst is stated in the provided coverage for the +6.3% move. Peers show mixed-to-mildly-positive action (NOW +1.9%, SAP +1.2%, CDNS -1.3%), suggesting a broad enterprise-software bid rather than a single named driver.",
+      "read_across": "ServiceNow (+1.9%) and SAP (+1.2%) posted modest gains alongside DDOG while Cadence (-1.3%) underperformed, indicating a selective rotation within enterprise software rather than a uniform sector-wide move.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
