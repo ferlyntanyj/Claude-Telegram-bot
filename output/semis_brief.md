@@ -1,18 +1,21 @@
-# Global Semiconductor Brief -- 30 Dec 2026, 15:01 SGT
+# Global Semiconductor Brief -- 31 Dec 2026, 01:54 SGT
 
 ## Policy & geopolitics
-- [Commentary: CXMT's Pentagon reprieve is no US-China chip thaw](https://www.digitimes.com/news/a20261230VL203/cxmt-dram-hesai-2027.html) — DIGITIMES
+- [China Set to Start With Measured Retaliation Over US Chip Curbs](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5) — Bloomberg.com
+- [(LEAD) Seoul shares sink over 1 pct on chip curbs, Cuba strikes on last trading day of year](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvREVlX1lJaDcyWUxubTNBaXU5c3B0TXAzVUh2czNhWHBIZndfandGQm1yYjJCeVRyY1FXMWhuU2RHLUFUcnM2M3BNTW5RVTNhNU9rYllXZ0lmQQ?oc=5) — Yonhap News Agency
+- [One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5) — Fortune
+- [Does Semiconductor Manufacturing International (SEHK:981) Trade At A Discount After Export Controls?](https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVUyaDNDeGpsdEMxcHZPWWFxMnVUTEhNWlItclR2WVJ4VVFWZUpRS1dpaFNJYmZEb21rZnVrSDl1dTVWaVd3eVl4emZHaTY1c2ZSVHdlRkNGelJQRHVkbmNLaGlqS1hRUWtHd2J6M21NQ3pjbzFnbGJkcVAzbzJTcHRvNFg2Z2YxbWF3cWFwTEFMZl9SaWR4aFBHdDVwNEZPTEFod3Z5TUpral95U3RnYU1sdFVLQ0k?oc=5) — Yahoo Finance
 
 ## Supply chain signals
-- [Techman Robot steps up cybersecurity as chip, defense customers seek certifications](https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html) — DIGITIMES
-- [Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand](https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html) — DIGITIMES
-- [Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI](https://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html) — DIGITIMES
-- [Samsung, SK Hynix favor NAND upgrades over expansion in 2027](https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html) — DIGITIMES
+- [Google could match Nvidia's AI chip output in 2027](https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html) — DIGITIMES
+- [[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5) — TrendForce
+- [China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps](https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps) — Tom's Hardware
+- [Hanmi Semiconductor readies hybrid bonder for next-gen HBM](https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips](https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html) — DIGITIMES
-- [India's northeastern state approves INR16.18 billion SiC wafer plant by newly formed Silwerk](https://www.digitimes.com/news/a20261230VL201/sic-plant-wafer-2026-production.html) — DIGITIMES
-- [Samsung orders chip tools for China plant as US license deadline looms](https://www.digitimes.com/news/a20261229VL213/samsung-plant-equipment-sk-hynix-2025.html) — DIGITIMES
-- [OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion](https://www.digitimes.com/news/a20261229VL224/openai-chips-sales-revenue-broadcom.html) — DIGITIMES
+- [Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5) — Reuters
+- [Nvidia's grip on AI market loosens as Huang's troubles persist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5) — Reuters
+- [Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5) — Barron's
+- [How China’s illicit Nvidia chip trade intersects with its AI industry](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5) — Financial Times
 
-_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (9 headlines, 13h window)._
+_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
