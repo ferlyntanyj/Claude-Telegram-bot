@@ -30546,5 +30546,45 @@
       "read_across": "The coordinated gains across BYD (both listings), Li Auto, and Great Wall Motor point to a sector-level revaluation of Chinese EV names rather than an idiosyncratic catalyst, implying the move is not tied to any single supply-chain or competitive event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-30T05:47:04.486359+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002709.SZ",
+      "company": "Guangzhou Tinci Materials Technology",
+      "pct": 7.193640001384849,
+      "last": 25.6299991607666,
+      "prev": 23.90999984741211,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "002812.SZ",
+        "company": "Yunnan Energy New Material",
+        "pct": 10.012713072905033
+      },
+      {
+        "ticker": "603659.SS",
+        "company": "Shanghai Putailai New Energy Technology",
+        "pct": 5.66666920979817
+      },
+      {
+        "ticker": "002466.SZ",
+        "company": "Tianqi Lithium Industries",
+        "pct": 3.583056829917064
+      }
+    ],
+    "analysis": {
+      "business_model": "Guangzhou Tinci Materials Technology is a Chinese manufacturer of coatings, resins, and other chemical materials that has expanded into lithium battery materials (including electrolyte additives and lithium salts), a growing revenue driver alongside its traditional coatings business.",
+      "sentiment": "Bullish - broad sector-wide rally in lithium and new-energy materials stocks",
+      "why_moved": "No specific news story or corporate event was found for Tinci itself. The move appears to be a sector-wide flow: all listed peers (Yunnan Energy New Material +10.0%, Shanghai Putailai +5.7%, Tianqi Lithium +3.6%) rose simultaneously, suggesting a broad lithium/new-energy materials rally rather than a company-specific catalyst.",
+      "read_across": "The simultaneous multi-stock rally across lithium and new-energy materials peers (Tianqi Lithium, Yunnan Energy New Material, Shanghai Putailai) points to a sector-level driver—likely sentiment or capital rotation into the lithium battery supply chain—rather than an isolated company event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
