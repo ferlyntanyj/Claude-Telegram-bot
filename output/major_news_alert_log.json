@@ -31085,5 +31085,85 @@
       "read_across": "Peers in networking hardware show modestly positive moves (ZTE +3.9%, Yealink +2.1%), consistent with a sector-level flow, though Zebra Technologies (-1.9%) diverges, indicating the rally is not uniform across the space.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T04:51:16.949818+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "1303.TW",
+      "company": "Nan Ya Plastics",
+      "pct": -6.185567010309279,
+      "last": 182.0,
+      "prev": 194.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "3008.TW",
+        "company": "Largan",
+        "pct": 4.631828978622332
+      },
+      {
+        "ticker": "002475.SZ",
+        "company": "Luxshare Precision Industry",
+        "pct": 4.103996153500011
+      },
+      {
+        "ticker": "2382.HK",
+        "company": "Sunny Optical",
+        "pct": 3.6842059372062863
+      }
+    ],
+    "analysis": {
+      "business_model": "Nan Ya Plastics is a major producer of PET (polyethylene terephthalate) resins and films, a core material used in beverage bottles, food packaging, and industrial applications.",
+      "sentiment": "Bearish - sharp single-day drop while listed peers all advanced",
+      "why_moved": "No specific corporate news, sector-wide regulatory/macro trigger, or supply-chain catalyst is identified in the provided text; the move appears to be a standalone price action without a named catalyst.",
+      "read_across": "Listed peers Largan, Luxshare, and Sunny Optical all rallied 3.7%–4.6% in the same session, indicating the -6.2% drop is company-specific rather than a sector or macro-driven move.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-31T04:51:16.949838+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "0126Z0.KS",
+      "company": "Samsung Epis",
+      "pct": 7.929515418502198,
+      "last": 490000.0,
+      "prev": 454000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "207940.KS",
+        "company": "Samsung Biologics",
+        "pct": 8.45262440354464
+      },
+      {
+        "ticker": "002821.SZ",
+        "company": "Asymchem Laboratories (Tianjin)",
+        "pct": 5.4275648438938395
+      },
+      {
+        "ticker": "2269.HK",
+        "company": "WuXi Biologics",
+        "pct": 3.996198514380467
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung Epis (Samsung Biopharmaceuticals) is a contract development and manufacturing organization (CDMO) that provides biologics development, manufacturing, and drug product services to global biopharmaceutical companies.",
+      "sentiment": "Bullish - broad biopharma CDMO sector rallying in unison",
+      "why_moved": "No specific news story was found for the primary mover itself, and no industry-level policy or macro catalyst is identified in the provided text. The simultaneous gains across Samsung Biologics (+8.5%), Asymchem (+5.4%), and WuXi Biologics (+4.0%) point to a sector-wide bid in the biologics CDMO space rather than a company-specific trigger.",
+      "read_across": "The coordinated move across Samsung Biologics, Asymchem Laboratories, and WuXi Biologics suggests a broad risk-on or thematic rotation into the global biologics CDMO/CRO sector, benefiting both Korean and Chinese/Asian players.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
