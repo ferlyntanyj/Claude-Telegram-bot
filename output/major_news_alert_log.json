@@ -31165,5 +31165,45 @@
       "read_across": "The coordinated move across Samsung Biologics, Asymchem Laboratories, and WuXi Biologics suggests a broad risk-on or thematic rotation into the global biologics CDMO/CRO sector, benefiting both Korean and Chinese/Asian players.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T05:47:31.944039+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601689.SS",
+      "company": "Ningbo Tuopu Group",
+      "pct": 6.070690387263955,
+      "last": 51.02000045776367,
+      "prev": 48.099998474121094,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "002920.SZ",
+        "company": "Huizhou Desay SV Automotive",
+        "pct": 4.521278808320983
+      },
+      {
+        "ticker": "APTV",
+        "company": "Aptiv",
+        "pct": -1.926166934535689
+      },
+      {
+        "ticker": "161390.KS",
+        "company": "Hankook",
+        "pct": -1.82648401826484
+      }
+    ],
+    "analysis": {
+      "business_model": "Ningbo Tuopu Group is a Chinese automotive components supplier providing chassis systems, interior/exterior parts, and intelligent-driving hardware to OEMs.",
+      "sentiment": "Bullish - Chinese auto-components sector bid, no company-specific catalyst identified",
+      "why_moved": "No company-specific news or catalyst is stated in the provided coverage. The simultaneous +4.5% move in Huizhou Desay SV Automotive suggests a sector-wide bid in Chinese automotive components, while no policy, tariff, or macro event is explicitly cited in the given text.",
+      "read_across": "Chinese auto-components names (Desay SV +4.5%) are bid in tandem while Western/Korean peers (Aptiv -1.9%, Hankook -1.8%) lag, indicating the driver is specific to the China auto-supply chain rather than a global industry catalyst.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
