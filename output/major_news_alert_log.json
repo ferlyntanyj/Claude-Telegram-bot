@@ -31205,5 +31205,40 @@
       "read_across": "Chinese auto-components names (Desay SV +4.5%) are bid in tandem while Western/Korean peers (Aptiv -1.9%, Hankook -1.8%) lag, indicating the driver is specific to the China auto-supply chain rather than a global industry catalyst.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T11:18:11.612198+00:00",
+    "type": "single_stock",
+    "headline": "Freeport-McMoRan Inc. stock outperforms competitors despite losses on the day",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZGM0ZUVWa0NoXzVQNl9CMmFuTmhSX3ZOZ3EtME9aV3hnMEZseERGandaeVd5dzhUa0ZkVjVmRHdVdlB0WTZ1T3VGSmdXclQ3VGV1ZndRVTI3UlFRbzctZ1kyazA0OGx4QjdWcHEzbmJKUjlna3VuMVRvVzVHb0xPRHVMc283Mk5qRTVmSlU3cFIxLXlGLUV0dWRpWXpfUlVTbGZ4cFJnWGJSNDJ6QkpCc0thX1pZTTFZbWhpekdsTjNwZVdLLWhYeUd4UkhySEVkVTNjMENxMFB1MHN4WHZXVzZUeWxBODROc2c?oc=5",
+    "market_name": "US · NYSE/Nasdaq (pre-market)",
+    "primary": {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "pct": 11.346595,
+      "last": 55.69,
+      "prev": 50.03,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "600362.SS",
+        "company": "Jiangxi Copper",
+        "pct": 9.562176961606239
+      },
+      {
+        "ticker": "SFR.AX",
+        "company": "Sandfire Resources",
+        "pct": 4.076233364971027
+      }
+    ],
+    "analysis": {
+      "business_model": "Freeport-McMoRan is a major copper (and gold) mining company whose core revenue is driven by the production and sale of refined and concentrate copper.",
+      "sentiment": "Bullish - US tariffs on refined copper driving copper prices higher",
+      "why_moved": "Industry-wide policy driver: Reuters reports the US imposed import tariffs on refined copper, and WSJ notes Trump drove a copper price jump. No company-specific news is cited; the +11.3% move is a sector-wide reaction to the tariff policy boosting copper prices.",
+      "read_across": "Copper peers are rallying in tandem — Jiangxi Copper +9.6% and Sandfire Resources +4.1% — confirming this is a broad copper-price re-rating driven by the US refined-copper tariff rather than a single-name event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
