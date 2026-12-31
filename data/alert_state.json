@@ -1905,7 +1905,7 @@
       "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-31T17:15:42.423128+00:00",
+  "last_run_utc": "2026-12-31T17:30:42.389421+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4486,6 +4486,9 @@
     },
     "single:000408.SZ": {
       "last_attempt_utc": "2026-12-31T05:17:39.563980+00:00"
+    },
+    "single:NCLH": {
+      "last_attempt_utc": "2026-12-31T17:32:49.937538+00:00"
     }
   },
   "ticker_alert_dates": {
