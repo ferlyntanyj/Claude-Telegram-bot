@@ -30786,5 +30786,29 @@
       "read_across": "Samsung Epis (+7.9%) and Celltrion (+3.6%) also rose, suggesting a sector-wide relief trade in Korean biopharma. Celltrion's separate Phase 1 IND filing for an autoimmune disease new drug adds an independent positive catalyst for that peer specifically.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T02:02:48.099887+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "000938.SZ",
+      "company": "Unisplendour",
+      "pct": 10.015768718640805,
+      "last": 27.899999618530273,
+      "prev": 25.360000610351562,
+      "currency": "CNY"
+    },
+    "peers": [],
+    "analysis": {
+      "business_model": "The provided source text contains no description of Unisplendour's core business or revenue driver.",
+      "sentiment": "Bullish - no identifiable catalyst, pure price action",
+      "why_moved": "No company-specific news, sector-level catalyst, or supply chain/competitive driver was identified in the source. The +10% move is unexplained by any stated fundamental trigger.",
+      "read_across": "No peers were identified and no sector, supply chain, or industry context was provided in the source material.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
