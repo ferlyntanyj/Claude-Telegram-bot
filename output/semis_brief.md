@@ -1,21 +1,20 @@
-# Global Semiconductor Brief -- 31 Dec 2026, 01:54 SGT
+# Global Semiconductor Brief -- 31 Dec 2026, 15:05 SGT
 
 ## Policy & geopolitics
 - [China Set to Start With Measured Retaliation Over US Chip Curbs](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5) — Bloomberg.com
-- [(LEAD) Seoul shares sink over 1 pct on chip curbs, Cuba strikes on last trading day of year](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvREVlX1lJaDcyWUxubTNBaXU5c3B0TXAzVUh2czNhWHBIZndfandGQm1yYjJCeVRyY1FXMWhuU2RHLUFUcnM2M3BNTW5RVTNhNU9rYllXZ0lmQQ?oc=5) — Yonhap News Agency
-- [One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect](https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5) — Fortune
-- [Does Semiconductor Manufacturing International (SEHK:981) Trade At A Discount After Export Controls?](https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVUyaDNDeGpsdEMxcHZPWWFxMnVUTEhNWlItclR2WVJ4VVFWZUpRS1dpaFNJYmZEb21rZnVrSDl1dTVWaVd3eVl4emZHaTY1c2ZSVHdlRkNGelJQRHVkbmNLaGlqS1hRUWtHd2J6M21NQ3pjbzFnbGJkcVAzbzJTcHRvNFg2Z2YxbWF3cWFwTEFMZl9SaWR4aFBHdDVwNEZPTEFod3Z5TUpral95U3RnYU1sdFVLQ0k?oc=5) — Yahoo Finance
+- [US chip curbs threaten to disrupt China's fab operations](https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html) — DIGITIMES
+- [US curbs on China's advanced packaging hinge on foreign suppliers](https://www.digitimes.com/news/a20261230PD241/packaging-equipment-2026.html) — DIGITIMES
 
 ## Supply chain signals
-- [Google could match Nvidia's AI chip output in 2027](https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html) — DIGITIMES
-- [[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ1RtU0ZWYnJibG9LSl9GR2FSUHJ6Qm5UT2tubTluTjJtczkyelo4eFRWbEV2bzBEYm9xcnZoeGZVbzhwalZ3RzhGRVZmU0dzVDJLTEwyeVdHS3hya3MzcGtGVVZhLTZTa1BZV2xGbXlJaEdQWWZvUFZPMmdiZ2NYbUVjdk50RTlOZkd1eW5scDNUdUg2RGpaZHVnRWVEb0VGNk10SThxc1lFMW52dWdlM3RXTDhUM1loT29aVUNPcDRIaDNqS2xMSmx2V203bjhtNmc?oc=5) — TrendForce
-- [China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps](https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps) — Tom's Hardware
-- [Hanmi Semiconductor readies hybrid bonder for next-gen HBM](https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html) — DIGITIMES
+- [AWS hikes Nvidia B200 reservation rates by 10%](https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html) — DIGITIMES
+- [SMIC-backed fund invests in former ASML employee's lithography startup](https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html) — DIGITIMES
+- [Samsung, SK Hynix could gain an edge in the 3D DRAM race](https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html) — DIGITIMES
+- [What our most-read chip stories of 2026 say about 2027](https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5) — Reuters
-- [Nvidia's grip on AI market loosens as Huang's troubles persist](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5) — Reuters
-- [Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem](https://news.google.com/rss/articles/CBMif0FVX3lxTE5sN25CQ0dabXhoUldER25QbFd6aDF5OWRoOXU5TWJkUks5SkV6Zzk4UDFCdGJtOVJvdDI5Nk9CSVJfRkVST2ZJeWQyYUM3bl8yOVI0ekx1NXlzaHpraThkWUJoX1BXOVVWUGJYQVlRM2lCZ05vNF9JVUQ0V2dNaEk?oc=5) — Barron's
-- [How China’s illicit Nvidia chip trade intersects with its AI industry](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5) — Financial Times
+- [[News] SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028, Pushing 2026 ASML Orders Past €13B](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXpNWU5fcjRwdkxVVXhReHVqMGlycEZPVFNYM19JWXpfclZLcHpRX0xmZDZHS29QTTFRcmxSRjlaOER6VFBEcnRqVWVEeElicWpyVEpVa0JINU5pYlEyTkJWSTVUaWpoc3lnUmdSLXFJUnAxUGcxR3puVDNKdnRhN2t2VWEyVmNqbzBUZkFpR1VXeGpuOU1vYllhMDlHQ0JTLWw5N1NoMXlNaGo2UDJEX3NuTHVZWnYxai1Cd3c0c2xkdFI3TDVrdUlnUHRoSGI5UkYxd0hvVFZRYjg?oc=5) — TrendForce
+- [OpenAI won't rule out building its own chip fab](https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html) — DIGITIMES
+- [Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply](https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html) — DIGITIMES
+- [Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers](https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html) — DIGITIMES
 
-_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
+_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (11 headlines, 13h window)._
