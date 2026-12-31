@@ -30890,5 +30890,45 @@
       "read_across": "All listed Chinese software/IT peers are elevated simultaneously, indicating the move is sector-wide rather than idiosyncratic, with the entire domestic software complex benefiting from a common macro or sentiment driver.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T03:10:13.176265+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "603993.SS",
+      "company": "China Molybdenum",
+      "pct": 6.743418627581077,
+      "last": 12.979999542236328,
+      "prev": 12.15999984741211,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "603799.SS",
+        "company": "ZHEJIANG HUAYOU COBALT",
+        "pct": 3.2155311252458185
+      },
+      {
+        "ticker": "FMG.AX",
+        "company": "Fortescue",
+        "pct": -1.8181818181818188
+      },
+      {
+        "ticker": "010130.KS",
+        "company": "Korea Zinc",
+        "pct": 1.7857142857142794
+      }
+    ],
+    "analysis": {
+      "business_model": "China Molybdenum is one of the world's largest molybdenum producers and a major diversified metals miner with significant copper and other mineral operations primarily in China.",
+      "sentiment": "Bullish - no identifiable company-specific catalyst for the move",
+      "why_moved": "No specific news story, industry-wide policy/tariff, or supply-chain event is identified in the provided coverage that explains this +6.7% move. The sector shows a broad positive tilt (Huayou Cobalt +3.2%, Korea Zinc +1.8%), suggesting a price-driven sector flow rather than a single named catalyst.",
+      "read_across": "The simultaneous positive moves in Huayou Cobalt and Korea Zinc alongside China Molybdenum points to a broad risk-on or sector-wide flow in mining/metals rather than a single supply-chain or policy event. Fortescue's decline (-1.8%) is directionally opposite, indicating the move is not a uniform global commodities signal.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
