@@ -1,20 +1,21 @@
-# Global Semiconductor Brief -- 31 Dec 2026, 15:05 SGT
+# Global Semiconductor Brief -- 1 Jan 2027, 02:01 SGT
 
 ## Policy & geopolitics
 - [China Set to Start With Measured Retaliation Over US Chip Curbs](https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5) — Bloomberg.com
-- [US chip curbs threaten to disrupt China's fab operations](https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html) — DIGITIMES
-- [US curbs on China's advanced packaging hinge on foreign suppliers](https://www.digitimes.com/news/a20261230PD241/packaging-equipment-2026.html) — DIGITIMES
+- [Congress Passes Chip Restrictions. Here’s How China Could Respond.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFBVTzdQMGt5LTg3RHVKdUVrb1U2RWJVcjRLbTZuNEx5NWV3RWczaUc2TmNnVk1abmd4VnhJRE41ZnREc3hTaG9tNk1YclVEZk5YM3lxU0puSXlyNTBvTUMxTlFDdld0bldfYjhXUjl1WlFYQWhJR3gwWDFCWGFwS0tmMTQzYUVMLTluaFdrTkRIbThjUWFFbncxLWo?oc=5) — Barron's
+- [Whistleblower claims Supermicro CEO knew about bribe in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’](https://news.google.com/rss/articles/CBMijgNBVV95cUxObGNVY2Jic3NuMHFtbmVFQTRRTkl2ZTRMZF9sRl9tS1JCb3BPdHpxNkNRLWVhMWluZUE4ZnlNVExlVUFTSURlOVdOa3B3aEVoLXFqVFJIc3lHSEMxVEljWlN1RUNhbjdHX3o5enVRRTVob3dET05HZVJtNHNPZjVGMWRsOVI1VThhYUdfa01iWEhUVDJHLWNWdEtreUt0czduQVpDQ0M2VFdhNTc5Y1dOZEF2NWFkWDFBNW1JNkIyZGdkdHRoU3FGNEg0dzdZdHA4cFVFcnhUOG5LNGZxSXFXTWZpUGszQko0NzFSUEdsNGxyTHVHSDJ5Tk53cG9KekxqbHpmbDJZeUtTMHptbzVrdFRBdGRKcDU0YU1XODlvcld4UUlsd2JoTGFkR1ExSGcwUkJqVlIxeVNud1pnb1EwTmFrYkFpUHN0MFdfVzhJVTdLLVNUcTVnanQyWVhxQzZ2TFpDeEZpenhSQjdNMDJxWnQ1aVM2aHhKODZmRDB0SEJNNFNJZGRfM2JRd2JyQQ?oc=5) — Tom's Hardware
+- [Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme](https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years) — Tom's Hardware
 
 ## Supply chain signals
-- [AWS hikes Nvidia B200 reservation rates by 10%](https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html) — DIGITIMES
-- [SMIC-backed fund invests in former ASML employee's lithography startup](https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html) — DIGITIMES
-- [Samsung, SK Hynix could gain an edge in the 3D DRAM race](https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html) — DIGITIMES
-- [What our most-read chip stories of 2026 say about 2027](https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html) — DIGITIMES
+- [What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?](https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html) — DIGITIMES
+- [[News] Samsung Reportedly Plans High-NA EUV Validation in 2027, Targets Industry-First DRAM Mass Production in 2028](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ0o4eTctUVpKcmJoR2Z3ZXR3bUhRV1JiTWhvVjZlY1FIMUhmTU81Y2RzZEpnSjVYUDRyMVFNM1NXZFBzbVp6aU5sZkdLa2JWNHhadHdINk5fVDdsZFNyUXlTUTg5aUFsRFdUSlpRSmNTaWM3ODlBdURTVTlwWmM2dmxBQ0VFWThpUlE1cHQyM3lQdUZGR0o2NkNseUQtaHJ0cEZaQS0zYzUzUElxeEZaQi1zTkE2ZVZFak9LRURDSXllVjBtUjVvaWhjM3h6dWJyVDZZVklWZFZ1OXA2X3FxanYzWkdpWFNIY04yMA?oc=5) — TrendForce
+- [After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZTBQZGR2WnNuQk9pT3VaQUR0dUlOT0YtajJiREN4TE5LQmRWQ2xrbTdWT2hqUDZNS0JlYjZaLVY5NHQxLW5lbEhXNDVNZE1IXzdLQ3YyYzVnS0lNTUJUeHFDcjdfelVUQXNtM0RNTXVpbTlaQVlMN0NaZzZFeThlcDdQeThDN1k4ZUNFSG1zSEZTTTI5dzhHYVVWYUZEVmhrYmk1X0RDWHFKdi1pSDdUdktzak5MbkF1YzluZGl4TEk2Ni1CYkVNdUIydzlLNDBCWnZCc18yVHBxZG1q?oc=5) — MarketWatch
+- [Thailand seeks US talks as AI chip shipments stall](https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html) — DIGITIMES
 
 ## News — M&A, capex, capacity, earnings
-- [[News] SK hynix Reportedly Orders €6.53B in DUV Tools Through 2028, Pushing 2026 ASML Orders Past €13B](https://news.google.com/rss/articles/CBMi2wFBVV95cUxONXpNWU5fcjRwdkxVVXhReHVqMGlycEZPVFNYM19JWXpfclZLcHpRX0xmZDZHS29QTTFRcmxSRjlaOER6VFBEcnRqVWVEeElicWpyVEpVa0JINU5pYlEyTkJWSTVUaWpoc3lnUmdSLXFJUnAxUGcxR3puVDNKdnRhN2t2VWEyVmNqbzBUZkFpR1VXeGpuOU1vYllhMDlHQ0JTLWw5N1NoMXlNaGo2UDJEX3NuTHVZWnYxai1Cd3c0c2xkdFI3TDVrdUlnUHRoSGI5UkYxd0hvVFZRYjg?oc=5) — TrendForce
-- [OpenAI won't rule out building its own chip fab](https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html) — DIGITIMES
-- [Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply](https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html) — DIGITIMES
-- [Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers](https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html) — DIGITIMES
+- [Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRzdfWWRxRUgzLVllcHF5Qkh5eUdPYXlONGxXcF9xTEZZUFpONGVScGRuMmFwamdvNE9GYkJCYkw1UVl6aGp3T25lOWd4UjlDaTVLcURQOXY5N2djMnpybWN4VHRvZmJPbVhLUGdja0wzQXR4OGZTWlpUeUh6bGV0T2dDSG0?oc=5) — Financial Times
+- [Micron Stock Set for Longest Losing Streak Since 2015. The Buyback Buzz Is Long Gone.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPbi14WUhBUkZtWUlHYXE2aVJ4OVlHR21uZFNMcXdfbFdCdUhtb3NrLXpRS19pOEF5eTllWjhyYXdYaTJQdDFxYTNhUW14OFJiS3ZvYVFhOTA5NGZtN0lLS1pTTkdXTUlKOHRkNjA5Z3llOFoxTFQ4TGpfZ1NjQnJoRjZB?oc=5) — Barron's
+- [High-NA EUV unlocks curved chip interconnects that improve chip frequencies](https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process) — Tom's Hardware
+- [Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth](https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/) — EE Times
 
-_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (11 headlines, 13h window)._
+_Sources: Google News + EE Times + Tom's Hardware + Reuters Tech feeds (12 headlines, 13h window)._
