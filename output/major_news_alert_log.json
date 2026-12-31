@@ -31045,5 +31045,45 @@
       "read_across": "Sandfire Resources is also up 5.0%, suggesting some shared copper-sector sentiment, but Freeport-McMoRan is down 1.5%, indicating the move is not uniform across all copper producers and may be more specific to Chinese or Asian-listed names.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T04:04:34.124806+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2345.TW",
+      "company": "Accton",
+      "pct": 9.97067448680351,
+      "last": 1875.0,
+      "prev": 1705.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "000063.SZ",
+        "company": "ZTE",
+        "pct": 3.851855242693869
+      },
+      {
+        "ticker": "300628.SZ",
+        "company": "Yealink Network Technology",
+        "pct": 2.0686801755139594
+      },
+      {
+        "ticker": "ZBRA",
+        "company": "Zebra Technologies",
+        "pct": -1.9385336404841635
+      }
+    ],
+    "analysis": {
+      "business_model": "Accton is a contract manufacturer of network switches and routing equipment, producing hardware for major telecom and enterprise networking customers.",
+      "sentiment": "Bullish - sharp intraday surge with no identifiable news catalyst",
+      "why_moved": "No corporate event, industry catalyst, or supply-chain news is present in the provided text; the headline explicitly states no specific news story was found. The move appears to be price action or sector flow, with peers ZTE (+3.9%) and Yealink (+2.1%) also positive, suggesting a broad networking-hardware rally rather than an Accton-specific driver.",
+      "read_across": "Peers in networking hardware show modestly positive moves (ZTE +3.9%, Yealink +2.1%), consistent with a sector-level flow, though Zebra Technologies (-1.9%) diverges, indicating the rally is not uniform across the space.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
