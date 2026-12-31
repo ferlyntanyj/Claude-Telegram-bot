@@ -1885,7 +1885,7 @@
       "last_move_asof": null
     }
   },
-  "last_run_utc": "2026-12-31T02:45:34.652956+00:00",
+  "last_run_utc": "2026-12-31T03:00:43.347805+00:00",
   "failed_analysis": {
     "single:GDDY": {
       "last_attempt_utc": "2026-10-30T18:04:34.346346+00:00"
@@ -4484,6 +4484,12 @@
     },
     "single:2345.TW": {
       "last_attempt_utc": "2026-12-31T01:49:47.366024+00:00"
+    },
+    "single:601689.SS": {
+      "last_attempt_utc": "2026-12-31T03:03:09.996564+00:00"
+    },
+    "single:002049.SZ": {
+      "last_attempt_utc": "2026-12-31T03:05:02.069893+00:00"
     }
   },
   "ticker_alert_dates": {
