@@ -30810,5 +30810,45 @@
       "read_across": "No peers were identified and no sector, supply chain, or industry context was provided in the source material.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T02:18:26.094929+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601360.SS",
+      "company": "360 Security Technology",
+      "pct": 9.960159400393408,
+      "last": 11.039999961853027,
+      "prev": 10.039999961853027,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "pct": 4.991989746876002
+      },
+      {
+        "ticker": "300454.SZ",
+        "company": "Sangfor Technologies",
+        "pct": 4.6659164928741115
+      },
+      {
+        "ticker": "AKAM",
+        "company": "Akamai Technologies",
+        "pct": 4.015686799989715
+      }
+    ],
+    "analysis": {
+      "business_model": "360 Security Technology is a Chinese cybersecurity firm providing threat detection, network security, cloud security, and AI-powered security products and services to enterprise and government customers.",
+      "sentiment": "Bullish - sector-wide cybersecurity rally across multiple geographies",
+      "why_moved": "No company-specific news or explicitly named catalyst appears in the provided coverage. The move is clearly sector-wide — all listed cybersecurity peers (Okta +5%, Sangfor +4.7%, Akamai +4%) rose simultaneously — indicating a broad industry flow or macro driver, but no specific policy, tariff, or macro print is stated in the text above.",
+      "read_across": "The simultaneous rally in both Chinese (360 Security, Sangfor) and US (Okta, Akamai) cybersecurity names suggests a global sector-level driver rather than a China-specific event, implying the positive impulse is relevant to the entire cybersecurity industry across markets.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
