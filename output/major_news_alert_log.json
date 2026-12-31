@@ -30930,5 +30930,120 @@
       "read_across": "The simultaneous positive moves in Huayou Cobalt and Korea Zinc alongside China Molybdenum points to a broad risk-on or sector-wide flow in mining/metals rather than a single supply-chain or policy event. Fortescue's decline (-1.8%) is directionally opposite, indicating the move is not a uniform global commodities signal.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T03:20:57.378636+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601899.SS",
+      "company": "Zijin Mining Group",
+      "pct": 7.568434578172645,
+      "last": 26.719999313354492,
+      "prev": 24.84000015258789,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2899.HK",
+        "company": "Zijin Mining",
+        "pct": 6.785138488068787
+      },
+      {
+        "ticker": "600489.SS",
+        "company": "Zhongjin Gold",
+        "pct": 3.232432403867036
+      },
+      {
+        "ticker": "600547.SS",
+        "company": "Shandong Gold-Mining",
+        "pct": 1.5939562010671926
+      }
+    ],
+    "analysis": {
+      "business_model": "Zijin Mining Group is a Chinese mining company whose core business is mineral extraction, with gold as a major focus given its peer set of gold miners.",
+      "sentiment": "Bullish - broad gold-mining sector rally with no single identified catalyst",
+      "why_moved": "No specific news story or corporate event was found; the headline explicitly notes 'no specific news story found — price move only.' The move appears to be a sector-wide flow, with all listed gold-mining peers rising in tandem.",
+      "read_across": "Zijin Mining (2899.HK) +6.8%, Zhongjin Gold +3.2%, and Shandong Gold-Mining +1.6% all moved up simultaneously, indicating a broad gold-mining sector rally rather than a company-specific event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-31T03:20:57.378657+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Hong Kong · HKEX",
+    "primary": {
+      "ticker": "2899.HK",
+      "company": "Zijin Mining",
+      "pct": 6.785138488068787,
+      "last": 26.440000534057617,
+      "prev": 24.760000228881836,
+      "currency": "HKD"
+    },
+    "peers": [
+      {
+        "ticker": "601899.SS",
+        "company": "Zijin Mining Group",
+        "pct": 7.568434578172645
+      },
+      {
+        "ticker": "600489.SS",
+        "company": "Zhongjin Gold",
+        "pct": 3.232432403867036
+      },
+      {
+        "ticker": "600547.SS",
+        "company": "Shandong Gold-Mining",
+        "pct": 1.5939562010671926
+      }
+    ],
+    "analysis": {
+      "business_model": "Zijin Mining is a Chinese mineral mining company whose core revenue comes from extracting gold and other metals, operating mines domestically and internationally.",
+      "sentiment": "Bullish - broad gold-mining sector rally with no single named catalyst",
+      "why_moved": "No specific company news, industry catalyst, or supply-chain event was identified in the coverage. The move appears to be a sector-wide bid in gold miners, with all listed peers rising simultaneously, suggesting broad risk appetite or a macro/gold-price tailwind rather than an idiosyncratic driver.",
+      "read_across": "All domestic gold-mining peers are in sync (Zijin A-shares +7.6%, Zhongjin Gold +3.2%, Shandong Gold +1.6%), pointing to a sector-level flow rather than a single-company story; international gold miners would likely see similar bid.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2026-12-31T03:20:57.378662+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "600362.SS",
+      "company": "Jiangxi Copper",
+      "pct": 6.549915548880159,
+      "last": 30.420000076293945,
+      "prev": 28.549999237060547,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "SFR.AX",
+        "company": "Sandfire Resources",
+        "pct": 5.029120135705489
+      },
+      {
+        "ticker": "FCX",
+        "company": "Freeport-McMoRan",
+        "pct": -1.4575569663081156
+      }
+    ],
+    "analysis": {
+      "business_model": "Jiangxi Copper is one of China's largest integrated copper producers, generating revenue from copper mining, refining, and processing of cathode copper and related products.",
+      "sentiment": "Bullish - no specific catalyst identified in available coverage",
+      "why_moved": "No specific news story was found for Jiangxi Copper; the headline explicitly notes 'price move only.' No industry-wide policy, tariff, or macro driver is stated in the coverage, and no supply-chain or peer-specific catalyst is named. The move appears to be a price/sector flow without a stated news trigger.",
+      "read_across": "Sandfire Resources is also up 5.0%, suggesting some shared copper-sector sentiment, but Freeport-McMoRan is down 1.5%, indicating the move is not uniform across all copper producers and may be more specific to Chinese or Asian-listed names.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
