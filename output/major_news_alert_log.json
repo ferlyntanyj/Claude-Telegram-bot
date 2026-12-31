@@ -30850,5 +30850,45 @@
       "read_across": "The simultaneous rally in both Chinese (360 Security, Sangfor) and US (Okta, Akamai) cybersecurity names suggests a global sector-level driver rather than a China-specific event, implying the positive impulse is relevant to the entire cybersecurity industry across markets.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T02:35:28.570485+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "600845.SS",
+      "company": "Baosight Software",
+      "pct": 6.360238333978296,
+      "last": 19.899999618530273,
+      "prev": 18.709999084472656,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "600570.SS",
+        "company": "Hundsun Technologies",
+        "pct": 5.252604001164607
+      },
+      {
+        "ticker": "002230.SZ",
+        "company": "Iflytek",
+        "pct": 4.869028904261841
+      },
+      {
+        "ticker": "688111.SS",
+        "company": "Beijing Kingsoft Office Software",
+        "pct": 3.551640888872698
+      }
+    ],
+    "analysis": {
+      "business_model": "Baosight Software provides industrial software and IT solutions for manufacturing, including manufacturing execution systems (MES), industrial cloud platforms, and digital transformation services for heavy-industry clients.",
+      "sentiment": "Bullish - broad Chinese software sector rally with no single catalyst",
+      "why_moved": "No specific news story or corporate event was identified for this move. The headline explicitly states 'no specific news story found — price move only,' and the sector-wide gains across peers (Hundsun +5.3%, Iflytek +4.9%, Kingsoft Office +3.6%) suggest a broad sector flow or macro-driven rally rather than a company-specific catalyst.",
+      "read_across": "All listed Chinese software/IT peers are elevated simultaneously, indicating the move is sector-wide rather than idiosyncratic, with the entire domestic software complex benefiting from a common macro or sentiment driver.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
