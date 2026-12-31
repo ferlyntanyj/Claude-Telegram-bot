@@ -30746,5 +30746,45 @@
       "read_across": "The AI-fear narrative on media stocks is a sector-wide theme, but the mixed peer tape (Hybe positive, Netflix mildly negative) suggests Skydance's move is more idiosyncratic than a uniform sector liquidation. No supply-chain or competitor catalyst was identified among the peers listed.",
       "memory": "Barron's (2026-12-23) flagged that 'Not Even Harry Peter Can Make Skydance's $87 Billion Debt Disappear,' and Cramer (2026-12-14) said Skydance 'is not right for me right now'—both flag the company's leverage as a overhang that can pressure the stock in a risk-off or sector-wide de-rating environment like the current AI-fear selloff."
     }
+  },
+  {
+    "alert_utc": "2026-12-31T00:34:23.693072+00:00",
+    "type": "sector",
+    "headline": "새해 앞두고 삼성바이오 노사 임단협 타결…'파업 리스크' 해소",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UOTlRSjJNczdOclQ1THlheHJHYndXLVRnZjNiU3d6amNoNTVSNVFJQXVISlNqLWZwSU5DT0tqc2dLbG0tS050LWtzc29LcXFka1h2UmFwRHF6WTTSAWBBVV95cUxOREVidm9taXdYQUROTndteURRZ0VGTW9WUWJhYV9iS0RHNlpnYkRnbS1XLVNCX2lOQ1diT3Y3a0paNGxWNGZGN0g5MkV3cDEyWmdqLXFmSGVBMHFzM0loNHI?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "207940.KS",
+      "company": "Samsung Biologics",
+      "pct": 8.45262440354464,
+      "last": 1591000.0,
+      "prev": 1467000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "0126Z0.KS",
+        "company": "Samsung Epis",
+        "pct": 7.929515418502198
+      },
+      {
+        "ticker": "068270.KS",
+        "company": "Celltrion",
+        "pct": 3.563474387527843
+      },
+      {
+        "ticker": "326030.KS",
+        "company": "SK Biopharm",
+        "pct": 2.130044843049328
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung Biologics is a biologics contract development and manufacturing organization (CDMO) that produces biological drugs on contract for pharmaceutical companies, with manufacturing capacity and site operations as its core revenue driver.",
+      "sentiment": "Bullish - labor-management dispute settled, removing strike risk ahead of New Year",
+      "why_moved": "Primary company's own news: per the Yonhap headline, Samsung Biologics labor-management collective bargaining was settled before New Year, explicitly removing the 'strike risk.' No industry-wide macro/policy driver or supply-chain catalyst is present in the provided coverage.",
+      "read_across": "Samsung Epis (+7.9%) and Celltrion (+3.6%) also rose, suggesting a sector-wide relief trade in Korean biopharma. Celltrion's separate Phase 1 IND filing for an autoimmune disease new drug adds an independent positive catalyst for that peer specifically.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
