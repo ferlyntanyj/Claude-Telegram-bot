@@ -31240,5 +31240,45 @@
       "read_across": "Copper peers are rallying in tandem — Jiangxi Copper +9.6% and Sandfire Resources +4.1% — confirming this is a broad copper-price re-rating driven by the US refined-copper tariff rather than a single-name event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T00:34:02.279579+00:00",
+    "type": "sector",
+    "headline": "새해 앞두고 삼성바이오 노사 임단협 타결…'파업 리스크' 해소",
+    "source": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UOTlRSjJNczdOclQ1THlheHJHYndXLVRnZjNiU3d6amNoNTVSNVFJQXVISlNqLWZwSU5DT0tqc2dLbG0tS050LWtzc29LcXFka1h2UmFwRHF6WTTSAWBBVV95cUxOREVidm9taXdYQUROTndteURRZ0VGTW9WUWJhYV9iS0RHNlpnYkRnbS1XLVNCX2lOQ1diT3Y3a0paNGxWNGZGN0g5MkV3cDEyWmdqLXFmSGVBMHFzM0loNHI?oc=5",
+    "market_name": "South Korea · KRX",
+    "primary": {
+      "ticker": "207940.KS",
+      "company": "Samsung Biologics",
+      "pct": 8.45262440354464,
+      "last": 1591000.0,
+      "prev": 1467000.0,
+      "currency": "KRW"
+    },
+    "peers": [
+      {
+        "ticker": "0126Z0.KS",
+        "company": "Samsung Epis",
+        "pct": 7.929515418502198
+      },
+      {
+        "ticker": "068270.KS",
+        "company": "Celltrion",
+        "pct": 3.563474387527843
+      },
+      {
+        "ticker": "326030.KS",
+        "company": "SK Biopharm",
+        "pct": 2.130044843049328
+      }
+    ],
+    "analysis": {
+      "business_model": "Samsung Biologics is a contract development and manufacturing organization (CDMO) that produces biologics such as monoclonal antibodies on behalf of global pharmaceutical companies, generating revenue from manufacturing and development service fees.",
+      "sentiment": "Bullish - labor-management agreement resolved, eliminating strike risk to production",
+      "why_moved": "The primary catalyst is the company's own news: Samsung Biologics reached a labor-management agreement (임단협) before New Year, resolving the strike risk that had been weighing on the stock. This is a corporate-level event directly tied to operational continuity, not a sector-wide or supply-chain driver.",
+      "read_across": "Peers Samsung Epis (+7.9%), Celltrion (+3.6%), and SK Biopharm (+2.1%) also rose, suggesting some broader Korean biopharma sector sentiment improvement, but the outsized move in Samsung Biologics is specific to its own labor dispute resolution rather than a shared industry catalyst.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
