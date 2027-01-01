@@ -31520,5 +31520,45 @@
       "read_across": "All listed Chinese gold miners moved in the same direction, with Zijin (A-share and H-share) leading and Aumou/Shandong Gold lagging, indicating a sector-wide trade rather than an idiosyncratic factor.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T06:17:39.568662+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300413.SZ",
+      "company": "Mango Excellent Media",
+      "pct": 6.170216012508312,
+      "last": 24.950000762939453,
+      "prev": 23.5,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "352820.KS",
+        "company": "Hybe",
+        "pct": 8.85860306643953
+      },
+      {
+        "ticker": "LYV",
+        "company": "Live Nation Entertainment",
+        "pct": -3.343861810771742
+      },
+      {
+        "ticker": "TKO",
+        "company": "TKO Group Holdings",
+        "pct": -1.8898223754811427
+      }
+    ],
+    "analysis": {
+      "business_model": "Chinese live-entertainment and artist-management company listed on the Shenzhen exchange, operating in the concert/live-events space alongside peers like Hybe, Live Nation, and TKO.",
+      "sentiment": "Bullish, no identifiable news catalyst behind the +6.2% move",
+      "why_moved": "No company-specific news, industry-wide policy/macro event, or supply-chain driver is present in the provided coverage. The price move appears to be unexplained by any of the three catalyst checks; it may reflect speculative or sector-rotation flows rather than a fundamental event.",
+      "read_across": "Peers moved in opposite directions (Hybe +8.9%, Live Nation -3.3%, TKO -1.9%), so there is no uniform sector catalyst. A isolated +6.2% with mixed peer action suggests idiosyncratic or flow-driven buying rather than an industry-wide re-rating.",
+      "memory": "No earlier company/peer news was found that explains this move. The only prior peer items are a minor Hybe debut-group fashion magazine feature (2026-12-29) and Live Nation outperforming despite losses (2026-12-28); neither provides a causal link to Mango Excellent Media's +6.2% move."
+    }
   }
 ]
