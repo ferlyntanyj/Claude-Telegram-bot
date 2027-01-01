@@ -31480,5 +31480,45 @@
       "read_across": "360 Security Technology (+10%) confirms a positive China-cybersecurity sector rotation; the divergence from Akamai (-2.2%) and the modest Trend Micro gain (+2.1%) suggest the flow is domestic-China driven rather than a global cybersecurity repricing.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T05:04:23.829945+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "601899.SS",
+      "company": "Zijin Mining Group",
+      "pct": 8.896936678329336,
+      "last": 27.049999237060547,
+      "prev": 24.84000015258789,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2899.HK",
+        "company": "Zijin Mining",
+        "pct": 6.54280661110449
+      },
+      {
+        "ticker": "600489.SS",
+        "company": "Zhongjin Gold",
+        "pct": 2.6167277315087167
+      },
+      {
+        "ticker": "600547.SS",
+        "company": "Shandong Gold-Mining",
+        "pct": 1.3422805905036084
+      }
+    ],
+    "analysis": {
+      "business_model": "Zijin Mining is a Chinese metals miner with a significant gold extraction business, as indicated by its direct comparison to Zhongjin Gold and Shandong Gold-Mining as sector peers.",
+      "sentiment": "Bullish - strong intraday outperformance across gold mining peers",
+      "why_moved": "No specific news story or catalyst was identified; this is a pure price move. The pattern — Zijin leading a broader upward move in Chinese gold miners (all four tickers positive) — suggests sector-level flow or a macro/gold-price driver rather than a company-specific event.",
+      "read_across": "All listed Chinese gold miners moved in the same direction, with Zijin (A-share and H-share) leading and Aumou/Shandong Gold lagging, indicating a sector-wide trade rather than an idiosyncratic factor.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
