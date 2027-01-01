@@ -31280,5 +31280,165 @@
       "read_across": "Peers Samsung Epis (+7.9%), Celltrion (+3.6%), and SK Biopharm (+2.1%) also rose, suggesting some broader Korean biopharma sector sentiment improvement, but the outsized move in Samsung Biologics is specific to its own labor dispute resolution rather than a shared industry catalyst.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T02:09:31.499526+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "000408.SZ",
+      "company": "ZANGGE MINING COMPANY",
+      "pct": 9.996861930313328,
+      "last": 70.19999694824219,
+      "prev": 63.81999969482422,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "1326.TW",
+        "company": "Formosa Chemicals & Fibre",
+        "pct": -5.485893482529858
+      },
+      {
+        "ticker": "051910.KS",
+        "company": "LG Chem",
+        "pct": 3.0411449016100267
+      },
+      {
+        "ticker": "002493.SZ",
+        "company": "Rongsheng Petro Chemical",
+        "pct": 2.6455042918707594
+      }
+    ],
+    "analysis": {
+      "business_model": "Zangge Mining is a Chinese company focused on tungsten ore mining, concentration, and processing, selling tungsten concentrates and downstream tungsten products as its core revenue drivers.",
+      "sentiment": "Bullish - no identifiable news catalyst, unexplained surge",
+      "why_moved": "No specific headline, corporate event, sector policy, or supply-chain catalyst is present in the provided information. The +10% move appears as a standalone price action with no stated driver.",
+      "read_across": "Peer moves are mixed and span unrelated sub-sectors (Formosa Chemicals -5.5%, Rongsheng Petro +2.6%, LG Chem +3.0%), indicating no broad chemicals/materials sector catalyst; the tungsten-specific spike appears isolated to Zangge.",
+      "memory": "The only earlier coverage provided is LG Chem's domestic sale of cardiovascular drug Concor, which is a pharmaceutical item with no connection to tungsten mining and does not explain this move."
+    }
+  },
+  {
+    "alert_utc": "2027-01-01T02:09:31.499538+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "002049.SZ",
+      "company": "Unigroup Guoxin Microelectronics",
+      "pct": 6.153851108713515,
+      "last": 56.58000183105469,
+      "prev": 53.29999923706055,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "2379.TW",
+        "company": "Realtek",
+        "pct": 4.580152671755733
+      },
+      {
+        "ticker": "2408.TW",
+        "company": "Nanya Technology",
+        "pct": -3.880070546737213
+      },
+      {
+        "ticker": "688981.SS",
+        "company": "Semiconductor Manufacturing International Corporation",
+        "pct": 2.886831953619562
+      }
+    ],
+    "analysis": {
+      "business_model": "Unigroup Guoxin Microelectronics is a Chinese semiconductor company that designs and manufactures memory ICs (primarily DRAM) and other integrated circuits, with revenue driven by sales of memory chips and related semiconductor products.",
+      "sentiment": "Bullish - no specific catalyst identified, price-driven move",
+      "why_moved": "The source explicitly states no specific news story was found; this is a price-only move. Peer data shows no uniform sector signal (Realtek +4.6%, SMIC +2.9%, Nanya -3.9%), so the driver cannot be attributed to a shared industry catalyst in the available text.",
+      "read_across": "Peers are directionally split — Realtek and SMIC are up while Nanya is down — indicating no broad sector-wide flow that cleanly explains the move; the +6.2% appears idiosyncratic or linked to flows not captured in the provided data.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2027-01-01T02:09:31.499541+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "Taiwan · TWSE",
+    "primary": {
+      "ticker": "2345.TW",
+      "company": "Accton",
+      "pct": 9.97067448680351,
+      "last": 1875.0,
+      "prev": 1705.0,
+      "currency": "TWD"
+    },
+    "peers": [
+      {
+        "ticker": "000063.SZ",
+        "company": "ZTE",
+        "pct": 4.407409385398586
+      },
+      {
+        "ticker": "300628.SZ",
+        "company": "Yealink Network Technology",
+        "pct": 2.399668687940637
+      },
+      {
+        "ticker": "601138.SS",
+        "company": "Foxconn Industrial Internet",
+        "pct": 1.108278543806751
+      }
+    ],
+    "analysis": {
+      "business_model": "Accton is a Tainan-based manufacturer of printed circuit boards (PCBs), servers, and networking components, with core revenue driven by supplying these hardware products to major technology and telecom customers.",
+      "sentiment": "Bullish - peers across networking hardware all up simultaneously",
+      "why_moved": "No specific catalyst is named in the provided text; the headline explicitly states no news story was found. The broad lift across networking/telecom hardware peers (ZTE +4.4%, Yealink +2.4%, Foxconn +1.1%) points to a sector-wide flow rather than an idiosyncratic event.",
+      "read_across": "The synchronized positive moves in ZTE, Yealink, and Foxconn Industrial Internet suggest a broad bid across the global networking and telecom hardware supply chain, which would benefit other PCB and server-component suppliers as well.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
+  },
+  {
+    "alert_utc": "2027-01-01T02:09:31.499543+00:00",
+    "type": "sector",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shanghai",
+    "primary": {
+      "ticker": "600845.SS",
+      "company": "Baosight Software",
+      "pct": 8.7119248951111,
+      "last": 20.34000015258789,
+      "prev": 18.709999084472656,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "600570.SS",
+        "company": "Hundsun Technologies",
+        "pct": 5.613470683845656
+      },
+      {
+        "ticker": "002230.SZ",
+        "company": "Iflytek",
+        "pct": 5.324609349245435
+      },
+      {
+        "ticker": "301269.SZ",
+        "company": "Empyrean Technology",
+        "pct": 4.860485855447183
+      }
+    ],
+    "analysis": {
+      "business_model": "Baosight Software provides industrial software and IT solutions (ERP, automation, digital transformation, industrial IoT) primarily to the steel and manufacturing sectors, operating as a subsidiary of Baowu Steel Group.",
+      "sentiment": "Bullish - broad Chinese software sector rally without identified catalyst",
+      "why_moved": "No specific company news, industry-level policy event, or supply-chain catalyst is stated in the provided text. The move appears to be a sector-wide flow: four Chinese software/IT names rose 4.9–8.7% simultaneously with no single identifiable trigger in the data above.",
+      "read_across": "Hundsun Technologies, Iflytek, and Empyrean Technology all posted 4.9–5.6% gains in the same session, indicating a broad bid in Chinese industrial/AI software names rather than an idiosyncratic Baosight-specific event.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
