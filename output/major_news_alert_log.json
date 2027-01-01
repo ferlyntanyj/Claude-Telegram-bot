@@ -31440,5 +31440,45 @@
       "read_across": "Hundsun Technologies, Iflytek, and Empyrean Technology all posted 4.9–5.6% gains in the same session, indicating a broad bid in Chinese industrial/AI software names rather than an idiosyncratic Baosight-specific event.",
       "memory": "No earlier company/peer news was found that explains this move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T04:09:32.744953+00:00",
+    "type": "single_stock",
+    "headline": "(no specific news story found — price move only)",
+    "source": "price data",
+    "url": "",
+    "market_name": "China · Shenzhen",
+    "primary": {
+      "ticker": "300454.SZ",
+      "company": "Sangfor Technologies",
+      "pct": 15.65974083877244,
+      "last": 205.99000549316406,
+      "prev": 178.10000610351562,
+      "currency": "CNY"
+    },
+    "peers": [
+      {
+        "ticker": "601360.SS",
+        "company": "360 Security Technology",
+        "pct": 9.960159400393408
+      },
+      {
+        "ticker": "AKAM",
+        "company": "Akamai Technologies",
+        "pct": -2.1544820897040684
+      },
+      {
+        "ticker": "4704.T",
+        "company": "Trend Micro Inc.",
+        "pct": 2.101810229619727
+      }
+    ],
+    "analysis": {
+      "business_model": "Sangfor Technologies is a Chinese cybersecurity and IT infrastructure vendor offering security appliances (firewalls, unified threat management), cloud computing, virtualization, and storage solutions primarily to domestic Chinese enterprises and government customers.",
+      "sentiment": "Bullish - strong intraday gain with concurrent sector-wide cybersecurity lift",
+      "why_moved": "No specific catalyst was identified across the three checks: no corporate event, no sector-level regulatory/macro item, and no supply-chain or competitive trigger appears in the provided coverage. The move appears to reflect broad China-cybersecurity sector flow, with 360 Security also up 10% on the same day, while the move is China-specific (Akamai fell 2.2%).",
+      "read_across": "360 Security Technology (+10%) confirms a positive China-cybersecurity sector rotation; the divergence from Akamai (-2.2%) and the modest Trend Micro gain (+2.1%) suggest the flow is domestic-China driven rather than a global cybersecurity repricing.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
