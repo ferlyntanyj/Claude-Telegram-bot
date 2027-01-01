@@ -31560,5 +31560,40 @@
       "read_across": "Peers moved in opposite directions (Hybe +8.9%, Live Nation -3.3%, TKO -1.9%), so there is no uniform sector catalyst. A isolated +6.2% with mixed peer action suggests idiosyncratic or flow-driven buying rather than an industry-wide re-rating.",
       "memory": "No earlier company/peer news was found that explains this move. The only prior peer items are a minor Hybe debut-group fashion magazine feature (2026-12-29) and Live Nation outperforming despite losses (2026-12-28); neither provides a causal link to Mango Excellent Media's +6.2% move."
     }
+  },
+  {
+    "alert_utc": "2027-01-01T15:02:26.343994+00:00",
+    "type": "single_stock",
+    "headline": "Freeport-McMoRan’s stock surges as copper prices climb on Trump’s new tariffs",
+    "source": "MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNMHNWbFIteFFOQ1c5YXgwZ3B0S0tESkxBTThtU09NWDNnWGtkN19Pal94dFRoMU5zZkJQSFdpTEFrMW1xZVNmTzFrNTdCNjZsRVJyV0JTWE5FdDJrbGt5elhRTDU1UF9ILUZYdWttNVpHYmFrU3RnN2gtaldibW1WWFBHVXJlYUxJb0FFVjEwVWxoMUIzZFBXYmtXSjFZWExXOFNvb2tHUUcxSExFbHJSUDItR283UmZ5ZTFTSFI0SUZWWDZUd1A1NmlDRUplY29kaUFZUmFobzlocW12aklKWXFIbEc3Qzd1cE5Ta3F6MVhXV2Z3eDJJcDE4RVBCT2NNSlBFcGMtQ0dSYVdFUkJ4Vk4wTEpZbjVKd0pyMW1zeEw0NGZ4Y1NUWTVmRWhZakFSSDBRc1dUVk13YkhLWmVqSGUtUQ?oc=5",
+    "market_name": "US · NYSE/Nasdaq",
+    "primary": {
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "pct": 12.532481732456668,
+      "last": 56.29999923706055,
+      "prev": 50.029998779296875,
+      "currency": "USD"
+    },
+    "peers": [
+      {
+        "ticker": "600362.SS",
+        "company": "Jiangxi Copper",
+        "pct": 9.562176961606239
+      },
+      {
+        "ticker": "SFR.AX",
+        "company": "Sandfire Resources",
+        "pct": 4.076233364971027
+      }
+    ],
+    "analysis": {
+      "business_model": "Freeport-McMoRan is a major copper and gold mining company whose revenue is driven by the production and sale of refined copper and other metals from large-scale mine operations.",
+      "sentiment": "Bullish - copper price spike on tariff policy lifts producer margins",
+      "why_moved": "Industry-wide driver: Trump's new tariffs caused copper prices to surge (confirmed by Bloomberg and Reuters), directly benefiting copper producers. No company-specific catalyst is stated in the headline or coverage; the move is a commodity price transmission, not an FCX-specific event.",
+      "read_across": "The move is clearly sector-wide: Jiangxi Copper (+9.6%) and Sandfire Resources (+4.1%) rallied in the same direction, confirming a broad copper-price tailwind from the tariff policy rather than a single-name story.",
+      "memory": "No earlier company/peer news was found that explains this move."
+    }
   }
 ]
